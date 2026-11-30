@@ -43,4 +43,13 @@ Small items the README only estimates (no link): M2/M3 screws, nuts and brass in
 
 ## Status
 
-Carts: not started.
+Nothing is ordered. Carts saved (items only; shipping and tax are added at checkout unless noted):
+
+| Supplier | Cart | Change vs table above |
+|---|---|---|
+| WowRobo | $370.74 (26 servos) | 2 x 10-pack + 1 x 5-pack + 1 single, saves $5.00 |
+| Waveshare | $49.96 | ESP32-S3 at $9.59, saves $0.80; shipping TBD |
+| VEVOR | $259.94 | free delivery; sale ends Dec 3 |
+| AliExpress | $107.10 incl. $55.74 shipping | shipping is high; a free-shipping rail + carriage listing ($7.92) may be cheaper. Bearings and CANable not yet added |
+
+Remaining: RobotDigg (signup pending, quote requested), Elegoo, Logitech, Adafruit, Pololu, Gotrax, SEQURE, Zoro, DayGreen, Friday Parts, PiShop, and the small estimate-only items.
