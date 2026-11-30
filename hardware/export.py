@@ -1,5 +1,6 @@
 """The files to make it from: the print files, each lying the way it is printed, the wood pieces as a drawing, the bar cuts and the whole robot as STEP."""
 import json
+import shutil
 import math
 import re
 from pathlib import Path
@@ -13,7 +14,7 @@ from OCP.BRepAdaptor import BRepAdaptor_Surface
 import robot as R
 
 HERE = Path(__file__).parent
-OUT = HERE / 'out'
+OUT, PRINTS = HERE / 'out', HERE / 'prints'
 THEIR_PRINTS = {'ShoulderMotorMount': 4, 'ShoulderMount': 8, 'ElbowMotorMount': 4, 'WristYaw': 2, 'WristRoll': 1, 'WristRoll_Mirrored': 1, 'Effector': 2, 'Finger': 2, 'FingerOppo': 2, 'Rack': 4, 'Gear': 2}
 SOLID = 0.55  # 4 walls and 40% fill weigh about 55% of solid
 
@@ -35,7 +36,7 @@ def stand(s, up):
 
 
 def prints():
-    (OUT / 'print').mkdir(parents=True, exist_ok=True)
+    PRINTS.mkdir(parents=True, exist_ok=True)
     P = {p.name: p.shape for p in R.build(0.5, arms=False) if p.kind == 'print'}
     w = R.wrist()[0]
     m = lambda s: s.mirror('YZ')
@@ -47,10 +48,11 @@ def prints():
     for n, (s, k, up) in ours.items():
         s, area = stand(s, up)
         assert area > 100 and len(s.Solids()) == 1, (n, area, len(s.Solids()))
-        cq.exporters.export(cq.Workplane(obj=s), str(OUT / 'print' / f'{n}.stl'), tolerance=0.05, angularTolerance=0.1)
+        cq.exporters.export(cq.Workplane(obj=s), str(PRINTS / f'{n}.stl'), tolerance=0.05, angularTolerance=0.1)
         rows.append((n, k, s.Volume(), round(area)))
     for n, k in THEIR_PRINTS.items():
         f = next(f for f in (R.THEIRS / 'STL').iterdir() if f.stem == n)
+        shutil.copyfile(f, PRINTS / f'{n}.stl')
         rows.append((f'theirs: {n}', k, volume(f), 0))
     return [(n, k, round(v * R.KG['print'] * 1000 * SOLID), a) for n, k, v, a in rows]
 

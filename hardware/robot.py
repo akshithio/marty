@@ -7,7 +7,7 @@ from pathlib import Path
 import cadquery as cq
 
 HERE = Path(__file__).parent
-THEIRS = HERE / 'theirs'
+THEIRS = HERE.parent / 'ref' / 'aharobot'
 
 PLY = 11.9  # 1/2 in plywood
 TWO = 2 * PLY

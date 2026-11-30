@@ -124,7 +124,7 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 | board panel | 1 | 1 | 240 x 215 mm |
 | lift board panel | 1 | 1 | 240 x 215 mm |
 
-**Print**, 1.8 kg of PETG-CF, 4 walls, 40% fill. Files in [out/print](hardware/out/print), each lying the way it prints strongest, and [theirs/STL](hardware/theirs/STL).
+**Print**, 1.8 kg of PETG-CF, 4 walls, 40% fill. All 31 are in [prints](hardware/prints) as STL, in millimeters. Ours each lie the way they print strongest. Print every file there the number of times below.
 
 | Ours | Qty | Each |
 |---|---:|---:|
@@ -224,9 +224,11 @@ Taken as given
 
 | Folder | What is in it |
 |---|---|
-| [hardware](hardware) | The robot on this page, its drawing, print files, cut files, software patches and checks |
+| [hardware](hardware) | The robot on this page, its drawing, cut files, software patches and checks |
+| [hardware/prints](hardware/prints) | Every part to print, as STL |
+| [ref](ref) | Reference, AhaRobot's own files in [ref/aharobot](ref/aharobot) and what was read in [ref/research](ref/research) |
 | [archive](archive) | Earlier designs of the base, the arms and the frame |
 
 ## License
 
-AhaRobot is [GPL-3 with no commercial use](hardware/theirs/LICENSE), and so is everything here that is drawn from it. [theirs](hardware/theirs) is a copy of [Astra_Hardwares](https://github.com/hilookas/Astra_Hardwares) at 27528e9.
+AhaRobot is [GPL-3 with no commercial use](ref/aharobot/LICENSE), and so is everything here that is drawn from it. [ref/aharobot](ref/aharobot) is a copy of [Astra_Hardwares](https://github.com/hilookas/Astra_Hardwares) at 27528e9.
