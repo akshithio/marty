@@ -28,7 +28,7 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 | Pull on a handle, one arm, steady | 27 N, 44 N nearly straight |
 | The same for a second or two | 33 N, 55 N nearly straight (a middle fridge takes 42, an oven 49) |
 | Pushed forward before it tips, at 1.05 m | 99 N |
-| Size | 556 wide, 588 long, 1.72 m tall |
+| Size | 556 mm wide, 588 mm long, 1.72 m tall |
 | Driving | forward, back and turning in place |
 | On a charge | 1.1 hours, both arms holding and driving a third of the time |
 
