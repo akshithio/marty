@@ -16,37 +16,21 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 
 ## At a glance
 
-| | This one | AhaRobot as published |
-|---|---|---|
-| Cost without a computer | $1,643 | ¥7,133 in China, $990 |
-| Weight | 53 kg | 51 kg |
-| Kitchen jobs reached | 14 of 16, both hands | 10 of 16 |
-| [34 places in a home](hardware/reach/places.py) | 87.1% one hand, 85.6% both | 81.9% and 81.4% |
-| Shoulder height | 0.30 to 1.59 m | 0.23 to 1.43 m |
-| Held level in one hand | 2.9 kg for minutes, 1.5 kg for hours | 0.6 kg |
-| Carried with the hand pointing down | 4.2 kg each, set by the lift motor | not published |
-| Pull on a handle, one arm, steady | 27 N, 44 N nearly straight | 26 N, 41 N |
-| The same for a second or two | 33 N, 55 N nearly straight (a middle fridge takes 42, an oven 49) | not published |
-| Pushed forward before it tips, at 1.05 m | 99 N | not published |
-| Size | 556 wide, 588 long, 1.72 m tall | 550 x 500 x 1550 mm |
-| Driving | forward, back and turning in place | same |
-| On a charge | 1.1 hours, both arms holding and driving a third of the time | not published |
-
-## What is theirs and what is changed
-
-| Part | Theirs | Here | Why |
-|---|---|---|---|
-| Arms, hands, servos | 12 STS3215 an arm, four at the shoulder and four at the elbow | same parts and files, and a 13th servo an arm at the wrist | tested on a real robot |
-| Shoulder spacing | 133 mm from the middle | 132.8 mm | their arm software carries over |
-| Wrist pitch | servo straight on the joint | two servos on one 20 to 40 tooth printed gear, four times the torque | holds 2.9 kg level where theirs holds 0.6, and a servo's one turn is the hand's whole 180 degrees |
-| Lift | two 1200 mm slides | 15 mm rails 1500 mm long on 2040 bars, 5M belt, same size motors | the shoulder goes up 16 cm higher |
-| Frame | 30 mm bars cut and drilled to order | five stock 2040 bars and two plywood panels | one angled cut |
-| Drive wheels | two hub motors | the two wheel motors out of a hoverboard | same motor board, same settings with a few numbers changed |
-| Rear | one caster | two casters, 380 mm apart | stands a 13% sideways shove at 1.5 m |
-| Weight at the back | a computer and a 600 Wh power station | 8 bricks, 16.6 kg | the same steadiness for $6 |
-| Head | pan and tilt, two servos | fixed camera | $43 less |
-| Power | 24 V | 36 V battery with its charger, 12 V for the servos | $91 against ¥384 |
-| Stop switch | cuts everything | cuts the wheels, arms and computer while the lift motors stay powered and hold | the arms stay where they are |
+|  | This one |
+|---|---|
+| Cost without a computer | $1,643 |
+| Weight | 53 kg |
+| Kitchen jobs reached | 14 of 16, both hands |
+| [34 places in a home](hardware/reach/places.py) | 87.1% one hand, 85.6% both |
+| Shoulder height | 0.30 to 1.59 m |
+| Held level in one hand | 2.9 kg for minutes, 1.5 kg for hours |
+| Carried with the hand pointing down | 4.2 kg each, set by the lift motor |
+| Pull on a handle, one arm, steady | 27 N, 44 N nearly straight |
+| The same for a second or two | 33 N, 55 N nearly straight (a middle fridge takes 42, an oven 49) |
+| Pushed forward before it tips, at 1.05 m | 99 N |
+| Size | 556 wide, 588 long, 1.72 m tall |
+| Driving | forward, back and turning in place |
+| On a charge | 1.1 hours, both arms holding and driving a third of the time |
 
 | <img src="hardware/media/wrist.jpg" width="400"> | <img src="hardware/media/lift.jpg" width="400"> | <img src="hardware/media/drive.jpg" width="400"> |
 |---|---|---|
@@ -60,47 +44,47 @@ The wrist pulled apart. The bracket is orange, the gear red, the two small gears
 
 Prices were read on November 30, 2026. `page` was read on the store's own page ($1,279 of the robot), `listing` in a list of search results ($37), and `estimate` is mine ($327).
 
-| | Part | Qty | Cost | Price read | In place of |
-|---|---|---:|---:|---|---|
-| **Arms** | STS3215 servo, 12 V 30 kg, pack of 10 | 2 | $279.80 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) | 26 STS3215 at ¥110 |
-|  | the same, one at a time | 6 | $95.94 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) | the arms use 26 |
-|  | Servo Driver with ESP32 | 2 | $30.78 | page, [Waveshare](https://www.waveshare.com/servo-driver-with-esp32.htm) | same |
-|  | MGN7C rail and block, 200 mm | 4 | $51.32 | page, [AliExpress](https://www.aliexpress.us/item/3256802330641420.html) | MGN7C2R200, two blocks on each rail |
-|  | the second MGN7C block for each rail | 4 | $24.28 | page, [AliExpress](https://www.aliexpress.us/item/3256802330641420.html) |  |
-|  | AXK2035 thrust bearings with washers, 10 | 1 | $10.05 | listing, [AliExpress](https://www.aliexpress.us/w/wholesale-AXK2035-10pcs.html) | same, 2 more for the wrist gears |
-|  | PETG-CF filament, 1 kg | 2 | $37.98 | page, [Elegoo](https://us.elegoo.com/products/petg-cf-filament-1-75mm-colored-1kg) | 3 kg |
-|  | C270 webcam, or any other with a clip | 3 | $59.97 | page, [Logitech](https://www.logitech.com/en-us/shop/p/c270-hd-webcam) | 3 Hikvision webcams |
-|  | M2 and M3 screws, nuts and brass inserts | 1 | $30.00 | estimate | same, plus the wrist gears’ M3s |
-|  | USB-C cables, 12 V plug leads, sleeve | 1 | $22.00 | estimate | same |
-|  | USB hub, 4 ports | 2 | $9.90 | page, [Adafruit](https://www.adafruit.com/product/2998) | 2 UGREEN hubs |
-| **Frame and lift** | 2040 bar, 5 x 1500 mm | 1 | $98.90 | page, [VEVOR](https://www.vevor.com/linear-guide-rail-c_10531/5pcs-59-in-1500-mm-t-slot-2040-aluminum-extrusion-anodized-linear-rail-p_010761559410) | the arm bars and most of the 3030 frame |
-|  | 15 mm rails, 2 x 1500 mm with 4 blocks | 1 | $107.90 | page, [VEVOR](https://www.vevor.com/linear-guide-rail-c_10531/15-1500mm-2-x-linear-guideway-rail-4-x-square-type-bearing-block-hgh-15ca-p_010407324347) | two GT45-1200 slides |
-|  | NEMA 23 motor, 112 mm, 3 N m, 8 mm shaft | 2 | $56.00 | page, [RobotDigg](https://www.robotdigg.com/product/1116/NEMA23-112mm-long-high-torque-stepper-motor) | same size, sold with the slides |
-|  | DM542 motor driver | 2 | $36.00 | page, [RobotDigg](https://www.robotdigg.com/product/1285/DM542,-DM556-or-DM860H-stepper-motor-driver) | same |
-|  | steel L bracket for NEMA 23, with screws | 2 | $19.90 | page, [Pololu](https://www.pololu.com/product/2258) | in the slides |
-|  | 5M 15 mm open belt, 10 m | 1 | $36.00 | page, [RobotDigg](https://www.robotdigg.com/product/598) | in the slides |
-|  | 5M 14 tooth pulley without a hub, 8 mm bore | 2 | $5.60 | page, [RobotDigg](https://www.robotdigg.com/product/1159) | in the slides |
-|  | 5M 16 tooth idler, 5 mm bore | 2 | $5.60 | page, [RobotDigg](https://www.robotdigg.com/product/1696) | in the slides |
-|  | T-nuts for 6 mm slots, 30 M4 and 130 M5 | 1 | $26.00 | estimate | 84 M5 and 30 M6 |
-|  | 1/2 in plywood, two 2 x 4 ft panels, glue | 1 | $48.00 | estimate, Hardware store | 3030, 3060 and 30120 bars |
-|  | M4, M5 and M6 screws, nuts, washers, wood screws | 1 | $32.00 | estimate, Hardware store | M8 screws and brackets |
-|  | ESP32-S3 board | 2 | $19.98 | page, [Waveshare](https://www.waveshare.com/esp32-s3-dev-kit-n8r8.htm) | same |
-|  | two bottom switches, two rubber feet, 2 mm rubber, grease | 1 | $10.00 | estimate | 2 light switches |
-| **Drive** | Gotrax Edge hoverboard, for its two wheel motors | 1 | $98.00 | page, [Gotrax](https://gotrax.com/products/edge-self-balancing-hoverboard) | two HB-139 hub motors |
-|  | ODESC 3.6, an ODrive 3.6 clone, 8 to 56 V | 1 | $59.99 | page, [SEQURE](https://sequremall.com/products/odesc-dual-drive) | ODrive 3.6 clone |
-|  | six 22 nF capacitors for the wheels’ hall wires | 1 | $2.00 | estimate |  |
-|  | CANable USB to CAN adapter | 1 | $9.45 | listing, [AliExpress](https://www.aliexpress.us/w/wholesale-canable-usb-to-can.html) | same |
-|  | 3 in swivel caster, 4 1/4 in tall, 275 lb | 2 | $17.50 | listing, [Zoro](https://www.zoro.com/zoro-select-plate-caster-3-wheel-dia-275-lb-gray-435x79/i/G5591457/) | one 5 in caster |
-|  | 8 bricks, 2 cam straps, 2 straps for the battery | 1 | $16.00 | estimate, Hardware store | the computer and its power station were the weight |
-| **Power** | 36 V 8 Ah battery with charger | 1 | $90.90 | page, [VEVOR](https://www.vevor.com/batteries-c_14008/vevor-36v-scooter-battery-pack-8ah-lithium-battery-for-imitation-m365-scooter-p_010621285232) | 24 V 20 Ah battery |
-|  | 36 V to 12 V, 40 A | 1 | $30.00 | page, [DayGreen](https://www.daygreen.com/products/36v-48v-to-12v-40a-480w-dc-dc-step-down-converter-voltage-regulator) | 24 V to 12 V, 30 A |
-|  | stop switch, 48 V 125 A | 1 | $24.15 | page, [Friday Parts](https://www.fridayparts.com/48v-125a-electric-pallet-truck-emergency-stop-switch-1115-510008-00-for-big-joe-forklift-ez30-e30-d40-ez40) | same idea |
-|  | fuses and holders, 12, 14, 16 and 18 AWG wire, plugs, terminal blocks, 12 V to 5 V 5 A | 1 | $56.00 | estimate | wire and plugs |
-| **Shipping** | all the stores that charge it | 1 | $85.00 | estimate |  |
-| | **The robot** | | **$1,642.89** | | |
-| **Computer** | Raspberry Pi 5, 4 GB | 1 | $110.00 | page, [PiShop](https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/) | RTX 5060 computer, left out of their price, “Can choose lower-spec computers like Raspberry Pi” |
-|  | 32 GB card | 1 | $19.95 | page, [PiShop](https://www.pishop.us/product/class-10-microsd-card-with-raspberry-pi-os-bookworm-32gb/) |  |
-| | **With the computer** | | **$1,772.84** | | |
+|  | Part | Qty | Cost | Price read |
+|---|---|---:|---:|---|
+| **Arms** | STS3215 servo, 12 V 30 kg, pack of 10 | 2 | $279.80 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) |
+|  | the same, one at a time | 6 | $95.94 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) |
+|  | Servo Driver with ESP32 | 2 | $30.78 | page, [Waveshare](https://www.waveshare.com/servo-driver-with-esp32.htm) |
+|  | MGN7C rail and block, 200 mm | 4 | $51.32 | page, [AliExpress](https://www.aliexpress.us/item/3256802330641420.html) |
+|  | the second MGN7C block for each rail | 4 | $24.28 | page, [AliExpress](https://www.aliexpress.us/item/3256802330641420.html) |
+|  | AXK2035 thrust bearings with washers, 10 | 1 | $10.05 | listing, [AliExpress](https://www.aliexpress.us/w/wholesale-AXK2035-10pcs.html) |
+|  | PETG-CF filament, 1 kg | 2 | $37.98 | page, [Elegoo](https://us.elegoo.com/products/petg-cf-filament-1-75mm-colored-1kg) |
+|  | C270 webcam, or any other with a clip | 3 | $59.97 | page, [Logitech](https://www.logitech.com/en-us/shop/p/c270-hd-webcam) |
+|  | M2 and M3 screws, nuts and brass inserts | 1 | $30.00 | estimate |
+|  | USB-C cables, 12 V plug leads, sleeve | 1 | $22.00 | estimate |
+|  | USB hub, 4 ports | 2 | $9.90 | page, [Adafruit](https://www.adafruit.com/product/2998) |
+| **Frame and lift** | 2040 bar, 5 x 1500 mm | 1 | $98.90 | page, [VEVOR](https://www.vevor.com/linear-guide-rail-c_10531/5pcs-59-in-1500-mm-t-slot-2040-aluminum-extrusion-anodized-linear-rail-p_010761559410) |
+|  | 15 mm rails, 2 x 1500 mm with 4 blocks | 1 | $107.90 | page, [VEVOR](https://www.vevor.com/linear-guide-rail-c_10531/15-1500mm-2-x-linear-guideway-rail-4-x-square-type-bearing-block-hgh-15ca-p_010407324347) |
+|  | NEMA 23 motor, 112 mm, 3 N m, 8 mm shaft | 2 | $56.00 | page, [RobotDigg](https://www.robotdigg.com/product/1116/NEMA23-112mm-long-high-torque-stepper-motor) |
+|  | DM542 motor driver | 2 | $36.00 | page, [RobotDigg](https://www.robotdigg.com/product/1285/DM542,-DM556-or-DM860H-stepper-motor-driver) |
+|  | steel L bracket for NEMA 23, with screws | 2 | $19.90 | page, [Pololu](https://www.pololu.com/product/2258) |
+|  | 5M 15 mm open belt, 10 m | 1 | $36.00 | page, [RobotDigg](https://www.robotdigg.com/product/598) |
+|  | 5M 14 tooth pulley without a hub, 8 mm bore | 2 | $5.60 | page, [RobotDigg](https://www.robotdigg.com/product/1159) |
+|  | 5M 16 tooth idler, 5 mm bore | 2 | $5.60 | page, [RobotDigg](https://www.robotdigg.com/product/1696) |
+|  | T-nuts for 6 mm slots, 30 M4 and 130 M5 | 1 | $26.00 | estimate |
+|  | 1/2 in plywood, two 2 x 4 ft panels, glue | 1 | $48.00 | estimate, Hardware store |
+|  | M4, M5 and M6 screws, nuts, washers, wood screws | 1 | $32.00 | estimate, Hardware store |
+|  | ESP32-S3 board | 2 | $19.98 | page, [Waveshare](https://www.waveshare.com/esp32-s3-dev-kit-n8r8.htm) |
+|  | two bottom switches, two rubber feet, 2 mm rubber, grease | 1 | $10.00 | estimate |
+| **Drive** | Gotrax Edge hoverboard, for its two wheel motors | 1 | $98.00 | page, [Gotrax](https://gotrax.com/products/edge-self-balancing-hoverboard) |
+|  | ODESC 3.6, an ODrive 3.6 clone, 8 to 56 V | 1 | $59.99 | page, [SEQURE](https://sequremall.com/products/odesc-dual-drive) |
+|  | six 22 nF capacitors for the wheels’ hall wires | 1 | $2.00 | estimate |
+|  | CANable USB to CAN adapter | 1 | $9.45 | listing, [AliExpress](https://www.aliexpress.us/w/wholesale-canable-usb-to-can.html) |
+|  | 3 in swivel caster, 4 1/4 in tall, 275 lb | 2 | $17.50 | listing, [Zoro](https://www.zoro.com/zoro-select-plate-caster-3-wheel-dia-275-lb-gray-435x79/i/G5591457/) |
+|  | 8 bricks, 2 cam straps, 2 straps for the battery | 1 | $16.00 | estimate, Hardware store |
+| **Power** | 36 V 8 Ah battery with charger | 1 | $90.90 | page, [VEVOR](https://www.vevor.com/batteries-c_14008/vevor-36v-scooter-battery-pack-8ah-lithium-battery-for-imitation-m365-scooter-p_010621285232) |
+|  | 36 V to 12 V, 40 A | 1 | $30.00 | page, [DayGreen](https://www.daygreen.com/products/36v-48v-to-12v-40a-480w-dc-dc-step-down-converter-voltage-regulator) |
+|  | stop switch, 48 V 125 A | 1 | $24.15 | page, [Friday Parts](https://www.fridayparts.com/48v-125a-electric-pallet-truck-emergency-stop-switch-1115-510008-00-for-big-joe-forklift-ez30-e30-d40-ez40) |
+|  | fuses and holders, 12, 14, 16 and 18 AWG wire, plugs, terminal blocks, 12 V to 5 V 5 A | 1 | $56.00 | estimate |
+| **Shipping** | all the stores that charge it | 1 | $85.00 | estimate |
+|  | **The robot** |  | **$1,642.89** |  |
+| **Computer** | Raspberry Pi 5, 4 GB | 1 | $110.00 | page, [PiShop](https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/) |
+|  | 32 GB card | 1 | $19.95 | page, [PiShop](https://www.pishop.us/product/class-10-microsd-card-with-raspberry-pi-os-bookworm-32gb/) |
+|  | **With the computer** |  | **$1,772.84** |  |
 
 ## Cut and print
 
@@ -124,9 +108,9 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 | board panel | 1 | 1 | 240 x 215 mm |
 | lift board panel | 1 | 1 | 240 x 215 mm |
 
-**Print**, 1.8 kg of PETG-CF, 4 walls, 40% fill. All 31 are in [prints](hardware/prints) as STL, in millimeters. Ours each lie the way they print strongest. Print every file there the number of times below.
+**Print**, 1.8 kg of PETG-CF, 4 walls, 40% fill. All 31 are in [prints](hardware/prints) as STL, in millimeters. The first 20 in the table lie the way they print strongest. The last 11 are the arms, hands and wrists.
 
-| Ours | Qty | Each |
+| Part | Qty | Each |
 |---|---:|---:|
 | wrist bracket left | 1 | 78 g |
 | wrist bracket right | 1 | 78 g |
@@ -148,9 +132,6 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 | switch holder right | 1 | 9 g |
 | camera mast | 1 | 17 g |
 | stop shelf | 1 | 59 g |
-
-| Theirs | Qty | Each |
-|---|---:|---:|
 | ShoulderMotorMount | 4 | 54 g |
 | ShoulderMount | 8 | 41 g |
 | ElbowMotorMount | 4 | 45 g |
@@ -163,7 +144,7 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 | Rack | 4 | 4 g |
 | Gear | 2 | 2 g |
 
-**Screws** of our parts. Their arms take the ones in [their guide](https://aharobot.readthedocs.io/en/latest/hardware_assembly.html), M2x6, M3x8, M3x16 and M5 with T-nuts.
+**Screws** for everything except AhaRobot's arm and hand parts, which take the ones in [their guide](https://aharobot.readthedocs.io/en/latest/hardware_assembly.html), M2x6, M3x8, M3x16 and M5 with T-nuts.
 
 | Where | Qty | Size | Goes into | By |
 |---|---:|---|---|---:|
