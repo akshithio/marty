@@ -60,7 +60,7 @@ Nothing is ordered. Carts saved (items only; shipping and tax are added at check
 | Gotrax | $98 (Edge, Black) | same as table; free shipping |
 | SEQURE | $59.99 (ODESC 3.6) | same as table |
 | DayGreen | $30 (CN variant) | US-warehouse variant is $38 |
-| Zoro | $16.98 (2 x plate caster G5591457, $8.49 each, guest cart) | caster is 4 1/4 in tall swivel polyurethane with brake, not the 3 in listed; shipping at checkout (free over $50 only) |
+| Zoro | $16.98 (2 x plate caster G5591457, $8.49 each, signed-in account) | caster is 4 1/4 in tall swivel polyurethane with brake, not the 3 in listed; shipping at checkout (free over $50 only) |
 | Friday Parts | $24.15 (stop switch) | same as table; free shipping, 2 to 5 days |
 | PiShop | $19.95 (32 GB SanDisk card, 64-bit OS) | same as table |
 | CanaKit | $110.00 (Raspberry Pi 5 4 GB) | PiShop, Adafruit and SparkFun are out of stock; CanaKit has it |
