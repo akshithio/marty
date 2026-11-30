@@ -1,0 +1,34 @@
+   pick up off the floor: both hands
+   dishwasher rack, pulled out: both hands
+   drawer handle: both hands
+   bottom of the sink: both hands
+   counter, front: both hands
+   counter, middle: both hands
+   counter, back: both hands
+   toaster slot, toaster pulled forward: both hands
+   stir a pot: both hands
+   pour into a pot: both hands
+   back burner: both hands
+   microwave over the stove: both hands
+   fridge, top shelf: both hands
+   cabinet, bottom shelf: both hands
+   cabinet, middle shelf: both hands
+   cabinet, top shelf: 10 cm short
+with a thin mast and a 0.5 m box, as before (15, 15) misses ['cabinet, top shelf']
+   pick up off the floor: both hands
+   dishwasher rack, pulled out: both hands
+   drawer handle: both hands
+   bottom of the sink: both hands
+   counter, front: both hands
+   counter, middle: both hands
+   counter, back: both hands
+   toaster slot, toaster pulled forward: both hands
+   stir a pot: both hands
+   pour into a pot: both hands
+   back burner: both hands
+   microwave over the stove: both hands
+   fridge, top shelf: both hands
+   cabinet, bottom shelf: both hands
+   cabinet, middle shelf: both hands
+   cabinet, top shelf: 10 cm short
+with the real base (15, 15) misses ['cabinet, top shelf']

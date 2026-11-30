@@ -1,0 +1,91 @@
+weights from the CAD, kg: {'frame': 67.04, 'carriage': 5.83, 'weight': 15.41, 'load': 7.74} frame middle, m: [-0.1, 0.015, 0.456]
+whole robot with 1 kg in each hand 100.1 kg, on the wheels {'fl': 252.0, 'fr': 234.0, 'rl': 257.0, 'rr': 239.0} N, rubber settles 0.43 mm
+if the battery is 8 kg as its page also says: {'fl': 261.0, 'fr': 234.0, 'rl': 271.0, 'rr': 242.0} N
+planted: 30 kg in each hand, more than the motor can lift: caught {'motor_nm': 0.0, 'belt_n': 326, 'off_mm': np.float64(2700.3), 'tilt': np.float64(0.04), 'imbalance_kg': 58.16, 'seconds': None}
+ok   speeds 0.5 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, 0.0], 11.9, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [0.0, 0.295, 0.0], 14.2, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, 0.0, 0.792], 10.4, 0.0], ['all three', [0.2, 0.2, 0.4], [0.201, 0.195, 0.397], 12.8, 0.03], ['forward 0.7 m/s', [0.7, 0, 0], [0.709, 0.0, -0.003], 12.2, 0.01]]
+ok   speeds 0.7 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, 0.0], 11.9, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [0.0, 0.295, 0.0], 16.2, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, 0.0, 0.792], 11.1, 0.0], ['all three', [0.2, 0.2, 0.4], [0.201, 0.195, 0.397], 13.9, 0.03], ['forward 0.7 m/s', [0.7, 0, 0], [0.709, 0.0, -0.003], 12.2, 0.01]]
+ok   speeds 0.9 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, 0.0], 11.9, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [0.0, 0.295, 0.0], 18.2, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, 0.0, 0.793], 11.8, 0.0], ['all three', [0.2, 0.2, 0.4], [0.202, 0.195, 0.398], 15.3, 0.03], ['forward 0.7 m/s', [0.7, 0, 0], [0.709, 0.0, -0.003], 12.2, 0.01]]
+ok   spin 0.7 {'turned': 3614.544359725906, 'counted': 3644.0468158203353, 'wander_mm': 0.06285779247630024}
+ok   square 0.7 {'end_mm': [-1.3, 1.1], 'turned_deg': -0.036947455508199355, 'wheels_say_mm': [-0.0, -0.3]}
+ok   bump ('strip', 6, (0.15, 0, 0)) {'went_m': [1.36, -0.0], 'peak_load': 688, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 0.92, 'amps': 29.8, 'fell': False}
+ok   bump ('strip', 6, (0.3, 0, 0)) {'went_m': [1.27, -0.0], 'peak_load': 852, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 1.35, 'amps': 26.8, 'fell': False}
+ok   bump ('strip', 10, (0.15, 0, 0)) {'went_m': [1.32, -0.01], 'peak_load': 791, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 1.45, 'amps': 35.4, 'fell': False}
+ok   bump ('strip', 10, (0.3, 0, 0)) {'went_m': [1.2, 0.01], 'peak_load': 951, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 2.18, 'amps': 27.6, 'fell': False}
+info bump ('strip', 14, (0.15, 0, 0)) {'went_m': [1.28, 0.0], 'peak_load': 841, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 2.01, 'amps': 36.1, 'fell': False}
+info bump ('strip', 14, (0.3, 0, 0)) {'went_m': [1.05, -0.02], 'peak_load': 1003, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 2.02, 'amps': 34.0, 'fell': False}
+ok   bump ('strip', 2, (0, 0.3, 0)) {'went_m': [-0.0, 1.28], 'peak_load': 845, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 0.29, 'amps': 29.2, 'fell': False}
+info bump ('strip', 4, (0, 0.3, 0)) {'went_m': [0.01, 0.26], 'peak_load': 1051, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 0.54, 'amps': 37.7, 'fell': False}
+ok   bump ('tile', 2, (0.3, 0, 0)) {'went_m': [0.86, -0.0], 'peak_load': 797, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 0.26, 'amps': 16.2, 'fell': False}
+ok   bump ('tile', 4, (0.3, 0, 0)) {'went_m': [0.85, -0.01], 'peak_load': 1030, 'standing': [252.0, 234.0, 257.0, 239.0], 'tilt': 0.57, 'amps': 20.2, 'fell': False}
+ok   lift (0.0, None) {'motor_nm': 0.96, 'belt_n': 146, 'off_mm': 0.96, 'tilt': 0.0, 'imbalance_kg': -1.84, 'seconds': None}
+ok   lift (1.0, None) {'motor_nm': 0.69, 'belt_n': 168, 'off_mm': 0.75, 'tilt': 0.0, 'imbalance_kg': 0.16, 'seconds': None}
+ok   lift (3.0, None) {'motor_nm': 1.39, 'belt_n': 211, 'off_mm': 1.46, 'tilt': 0.01, 'imbalance_kg': 4.16, 'seconds': None}
+ok   lift (0.0, 6.2) {'motor_nm': 1.05, 'belt_n': 196, 'off_mm': 1.06, 'tilt': 0.0, 'imbalance_kg': -1.74, 'seconds': None}
+ok   lift (2.0, 6.2) {'motor_nm': 1.24, 'belt_n': 240, 'off_mm': 1.27, 'tilt': 0.01, 'imbalance_kg': 2.26, 'seconds': None}
+ok   powercut (0.0, 0.9, True, None, None, False) {'moved_mm': 5, 'fastest_mm_s': 1, 'after_s': 4.0, 'imbalance_kg': -1.84}
+ok   powercut (0.0, 0.9, True, None, None, True) {'moved_mm': 38, 'fastest_mm_s': 10, 'after_s': 4.0, 'imbalance_kg': -1.84}
+ok   powercut (2.0, 1.4, True, None, None, False) {'moved_mm': -11, 'fastest_mm_s': 3, 'after_s': 4.0, 'imbalance_kg': 2.16}
+ok   powercut (2.0, 1.4, True, None, None, True) {'moved_mm': -53, 'fastest_mm_s': 13, 'after_s': 4.0, 'imbalance_kg': 2.16}
+ok   powercut (2.0, 1.4, True, 6.2, 4.54, False) {'moved_mm': -14, 'fastest_mm_s': 3, 'after_s': 4.0, 'imbalance_kg': 2.26}
+ok   powercut (2.0, 1.4, True, 6.2, 4.54, True) {'moved_mm': -57, 'fastest_mm_s': 14, 'after_s': 4.0, 'imbalance_kg': 2.26}
+info powercut (3.0, 1.4, True, None, None, True) {'moved_mm': -450, 'fastest_mm_s': 637, 'after_s': 2.5, 'imbalance_kg': 4.16}
+info powercut (2.0, 1.4, True, 6.2, None, True) {'moved_mm': -450, 'fastest_mm_s': 1068, 'after_s': 0.9, 'imbalance_kg': 6.82}
+info powercut (0.0, 0.6, True, 0.001, None, True) {'moved_mm': 451, 'fastest_mm_s': 1783, 'after_s': 0.5, 'imbalance_kg': -9.57}
+info powercut (0.0, 0.9, False, None, None, False) {'moved_mm': 14, 'fastest_mm_s': 3, 'after_s': 4.0, 'imbalance_kg': -1.84}
+info powercut (3.0, 1.4, False, None, None, False) {'moved_mm': -450, 'fastest_mm_s': 711, 'after_s': 1.2, 'imbalance_kg': 4.16}
+ok   push ('forward, arms out', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 3.87, 0.7) tips at 129 N
+ok   push ('backward, arms tucked', 1.45, 0.1, 0.0, 0.0, (-1, 0, 0), 1.45, 3.87, 0.7) tips at 135 N
+ok   push ('sideways', 1.45, 0.25, 0.0, 1.0, (0, 1, 0), 1.45, 3.87, 0.7) slides at 165 N
+ok   push ('other side', 1.45, 0.25, 0.0, 1.0, (0, -1, 0), 1.45, 3.87, 0.7) slides at 177 N
+ok   push ('sideways, both arms that way', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 3.87, 0.7) slides at 151 N
+ok   push ('door pull', 1.45, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 3.87, 0.7) slides at 231 N
+ok   push ('forward, arms out', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 3.87, 0.9) tips at 129 N
+ok   push ('backward, arms tucked', 1.45, 0.1, 0.0, 0.0, (-1, 0, 0), 1.45, 3.87, 0.9) tips at 135 N
+ok   push ('sideways', 1.45, 0.25, 0.0, 1.0, (0, 1, 0), 1.45, 3.87, 0.9) slides at 170 N
+ok   push ('other side', 1.45, 0.25, 0.0, 1.0, (0, -1, 0), 1.45, 3.87, 0.9) slides at 183 N
+ok   push ('sideways, both arms that way', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 3.87, 0.9) slides at 155 N
+ok   push ('door pull', 1.45, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 3.87, 0.9) slides at 233 N
+ok   push ('forward, arms out', 0.9, 0.6, 0.0, 2.0, (1, 0, 0), 0.9, 3.87, 0.7) tips at 203 N
+ok   push ('backward, arms tucked', 0.9, 0.1, 0.0, 0.0, (-1, 0, 0), 0.9, 3.87, 0.7) tips at 212 N
+ok   push ('sideways', 0.9, 0.25, 0.0, 1.0, (0, 1, 0), 0.9, 3.87, 0.7) slides at 228 N
+ok   push ('other side', 0.9, 0.25, 0.0, 1.0, (0, -1, 0), 0.9, 3.87, 0.7) slides at 237 N
+ok   push ('sideways, both arms that way', 0.9, 0.2, 0.45, 1.0, (0, 1, 0), 0.9, 3.87, 0.7) slides at 210 N
+ok   push ('door pull', 0.9, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 3.87, 0.7) slides at 231 N
+ok   push ('forward, arms out', 0.9, 0.6, 0.0, 2.0, (1, 0, 0), 0.9, 3.87, 0.9) tips at 203 N
+ok   push ('backward, arms tucked', 0.9, 0.1, 0.0, 0.0, (-1, 0, 0), 0.9, 3.87, 0.9) tips at 212 N
+ok   push ('sideways', 0.9, 0.25, 0.0, 1.0, (0, 1, 0), 0.9, 3.87, 0.9) slides at 239 N
+ok   push ('other side', 0.9, 0.25, 0.0, 1.0, (0, -1, 0), 0.9, 3.87, 0.9) slides at 249 N
+ok   push ('sideways, both arms that way', 0.9, 0.2, 0.45, 1.0, (0, 1, 0), 0.9, 3.87, 0.9) slides at 221 N
+ok   push ('door pull', 0.9, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 3.87, 0.9) slides at 233 N
+ok   push ('forward, arms out', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 6.2, 0.7) tips at 126 N
+ok   push ('backward, arms tucked', 1.45, 0.1, 0.0, 0.0, (-1, 0, 0), 1.45, 6.2, 0.7) tips at 157 N
+ok   push ('sideways', 1.45, 0.25, 0.0, 1.0, (0, 1, 0), 1.45, 6.2, 0.7) slides at 180 N
+ok   push ('other side', 1.45, 0.25, 0.0, 1.0, (0, -1, 0), 1.45, 6.2, 0.7) slides at 192 N
+ok   push ('sideways, both arms that way', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 6.2, 0.7) slides at 161 N
+ok   push ('door pull', 1.45, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 6.2, 0.7) slides at 233 N
+ok   push ('forward, arms out', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 6.2, 0.9) tips at 126 N
+ok   push ('backward, arms tucked', 1.45, 0.1, 0.0, 0.0, (-1, 0, 0), 1.45, 6.2, 0.9) tips at 157 N
+ok   push ('sideways', 1.45, 0.25, 0.0, 1.0, (0, 1, 0), 1.45, 6.2, 0.9) slides at 186 N
+ok   push ('other side', 1.45, 0.25, 0.0, 1.0, (0, -1, 0), 1.45, 6.2, 0.9) slides at 198 N
+ok   push ('sideways, both arms that way', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 6.2, 0.9) slides at 165 N
+ok   push ('door pull', 1.45, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 6.2, 0.9) slides at 234 N
+ok   push ('forward, arms out', 0.9, 0.6, 0.0, 2.0, (1, 0, 0), 0.9, 6.2, 0.7) tips at 197 N
+ok   push ('backward, arms tucked', 0.9, 0.1, 0.0, 0.0, (-1, 0, 0), 0.9, 6.2, 0.7) slides at 236 N
+ok   push ('sideways', 0.9, 0.25, 0.0, 1.0, (0, 1, 0), 0.9, 6.2, 0.7) slides at 246 N
+ok   push ('other side', 0.9, 0.25, 0.0, 1.0, (0, -1, 0), 0.9, 6.2, 0.7) slides at 254 N
+ok   push ('sideways, both arms that way', 0.9, 0.2, 0.45, 1.0, (0, 1, 0), 0.9, 6.2, 0.7) slides at 224 N
+ok   push ('door pull', 0.9, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 6.2, 0.7) slides at 233 N
+ok   push ('forward, arms out', 0.9, 0.6, 0.0, 2.0, (1, 0, 0), 0.9, 6.2, 0.9) tips at 197 N
+ok   push ('backward, arms tucked', 0.9, 0.1, 0.0, 0.0, (-1, 0, 0), 0.9, 6.2, 0.9) slides at 237 N
+ok   push ('sideways', 0.9, 0.25, 0.0, 1.0, (0, 1, 0), 0.9, 6.2, 0.9) slides at 258 N
+ok   push ('other side', 0.9, 0.25, 0.0, 1.0, (0, -1, 0), 0.9, 6.2, 0.9) slides at 269 N
+ok   push ('sideways, both arms that way', 0.9, 0.2, 0.45, 1.0, (0, 1, 0), 0.9, 6.2, 0.9) slides at 236 N
+ok   push ('door pull', 0.9, 0.3, 0.0, 0.0, (1, 0, 0), 0.9, 6.2, 0.9) slides at 234 N
+ok   brake ((0.7, 0, 0), 0.5) {'tilt': 0.02, 'least_wheel': 146, 'amps': 5.8}
+ok   brake ((0.7, 0, 0), 2.0) {'tilt': 0.08, 'least_wheel': 0, 'amps': 21.7}
+ok   brake ((-0.7, 0, 0), 2.0) {'tilt': 0.05, 'least_wheel': 72, 'amps': 20.8}
+ok   brake ((0, 0.5, 0), 2.0) {'tilt': 0.05, 'least_wheel': 0, 'amps': 20.7}
+ok   slope (2, 'up') {'went': [0.56, 0.0], 'tilt': 0.02, 'amps': 15.1, 'least': 158}
+ok   slope (4, 'up') {'went': [0.55, 0.0], 'tilt': 0.03, 'amps': 18.8, 'least': 129}
+ok   slope (4, 'side') {'went': [0.56, -0.0], 'tilt': 0.01, 'amps': 11.4, 'least': 137}
+78 judged, 0 failed

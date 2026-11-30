@@ -1,0 +1,45 @@
+872 parts and 362 screws
+weight by group, kg: {'frame': 67.04, 'wheel_fl': 0.56, 'wheel_fr': 0.56, 'wheel_rl': 0.56, 'wheel_rr': 0.56, 'carriage': 5.83, 'load': 7.74, 'weight': 15.41}
+screws with a problem: 0
+  ok   axle in its half of the wheel coupler: 9.60 mm (8.0 to 10.50)
+  ok   wheel motor shaft in its half: 9.25 mm (8.0 to 11.50)
+  ok   gap between axle and motor shaft: 2.15 mm (0.5 to 4.00)
+  ok   axle in the hub: 19.90 mm (18.0 to 22.00)
+  ok   lift motor shaft in its round half: 8.45 mm (7.5 to 10.50)
+  ok   pulley shaft in the other half: 10.05 mm (8.0 to 10.80)
+  ok   gap between lift shafts: 2.50 mm (0.3 to 6.00)
+  ok   hub screw heads clear the bearing: 2.00 mm (1.0 to 9.00)
+cut plates with a hole too near an edge or another hole: 0
+shoulders at 1000 mm, parts running into each other: 0
+shoulders at 1000 mm, parts running into each other: 0
+shoulders at 350 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 600 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 800 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 900 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1000 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1050 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1100 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1150 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1250 mm, weight pushed to the ends of its play, hits: 0
+shoulders at 1450 mm, weight pushed to the ends of its play, hits: 0
+smallest gaps between moving and still parts, mm:
+   2.07 stop switch | M5x35 #319
+   2.66 top home switch | weight home magnet
+   3.08 back stay l | M19.05x114.3 #321
+   3.5 top bar bumper l | weight guide top
+   3.5 top bar bumper r | weight guide top
+   3.61 pulley plate l | camera post
+   3.61 pulley plate r | camera post
+screws an L key cannot reach at their turn in the build order: 0
+plain nuts no wrench can reach at their turn: 0
+parts nothing holds: 0
+  planted: carriage plate slid 3 mm sideways: caught, 30 problems
+  planted: a wheel plate 3 mm low: caught, 8 problems
+  planted: a bracket 4 mm out: caught, 2 problems
+  planted: a wheel plate screw 30 mm long: caught, 1 problems
+  planted: a battery 60 mm wider: caught, 5 problems
+  planted: the lift motor 10 mm in: caught, 2 problems
+  planted: the weight 20 mm forward: caught, 8 problems
+  planted: a missing nut thread, screw too short: caught, 1 problems
+  planted: a tie rod 8 mm low, into the belt: caught, 1 problems
+  planted: no straps on the battery: caught, 1 problems
