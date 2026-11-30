@@ -51,5 +51,7 @@ Nothing is ordered. Carts saved (items only; shipping and tax are added at check
 | Waveshare | $49.96 | ESP32-S3 at $9.59, saves $0.80; shipping TBD |
 | VEVOR | $259.94 | free delivery; sale ends Dec 3 |
 | AliExpress | $107.10 incl. $55.74 shipping | shipping is high; a free-shipping rail + carriage listing ($7.92) may be cheaper. Bearings and CANable not yet added |
+| Pololu | $19.90 (2 x #2258, 66 in stock) | same as table; sale-period shipping TBD |
+| Adafruit | $9.90 (2 x hub 2998) | same as table; free shipping tier needs $139.10 more |
 
-Remaining: RobotDigg (signup pending, quote requested), Elegoo, Logitech, Adafruit, Pololu, Gotrax, SEQURE, Zoro, DayGreen, Friday Parts, PiShop, and the small estimate-only items.
+Remaining: RobotDigg (signup pending, quote requested), Elegoo, Logitech, Gotrax, SEQURE, Zoro, DayGreen, Friday Parts, PiShop, and the small estimate-only items.
