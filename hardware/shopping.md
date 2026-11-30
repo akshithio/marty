@@ -1,0 +1,46 @@
+# Shopping (instinct shopping)
+
+Scope for what to buy online. Nothing is ordered. Carts are saved per supplier and progress is logged in the PR comments.
+
+Left out on purpose:
+- Cut and print parts (aluminum bar cuts, plywood panels, the 31 printed parts). Only the filament to print them is bought.
+- Hardware store items: 1/2 in plywood and glue, M4/M5/M6 screws, nuts, washers and wood screws, 8 bricks and cam/battery straps.
+- Shipping: comes from each cart, replaces the README estimate.
+
+## Online parts, by supplier (README prices, Nov 30 2026)
+
+| Supplier | Part | Qty | README cost |
+|---|---|---|---|
+| WowRobo | STS3215 servo 12 V 30 kg, pack of 10 | 2 | $279.80 |
+| WowRobo | STS3215 servo, single | 6 | $95.94 |
+| Waveshare | Servo Driver with ESP32 | 2 | $30.78 |
+| Waveshare | ESP32-S3 board | 2 | $19.98 |
+| AliExpress | MGN7C 200 mm rail and block (item 3256802330641420) | 4 | $51.32 |
+| AliExpress | second MGN7C block per rail | 4 | $24.28 |
+| AliExpress | AXK2035 thrust bearings with washers, 10 | 1 | $10.05 |
+| AliExpress | CANable USB to CAN adapter | 1 | $9.45 |
+| Elegoo | PETG-CF filament 1 kg | 2 | $37.98 |
+| Logitech | C270 webcam | 3 | $59.97 |
+| Adafruit | USB hub, 4 ports (product 2998) | 2 | $9.90 |
+| VEVOR | 2040 bar, 5 x 1500 mm | 1 | $98.90 |
+| VEVOR | 15 mm rails 2 x 1500 mm with 4 blocks | 1 | $107.90 |
+| VEVOR | 36 V 8 Ah battery with charger | 1 | $90.90 |
+| RobotDigg | NEMA 23 motor 112 mm | 2 | $56.00 |
+| RobotDigg | DM542 driver | 2 | $36.00 |
+| RobotDigg | 5M 15 mm belt, 10 m | 1 | $36.00 |
+| RobotDigg | 5M 14T pulley | 2 | $5.60 |
+| RobotDigg | 5M 16T idler | 2 | $5.60 |
+| Pololu | NEMA 23 steel L bracket (2258) | 2 | $19.90 |
+| Gotrax | Edge hoverboard | 1 | $98.00 |
+| SEQURE | ODESC 3.6 | 1 | $59.99 |
+| Zoro | 3 in swivel caster | 2 | $17.50 |
+| DayGreen | 36 V to 12 V 40 A converter | 1 | $30.00 |
+| Friday Parts | stop switch 48 V 125 A | 1 | $24.15 |
+| PiShop | Raspberry Pi 5, 4 GB | 1 | $110.00 |
+| PiShop | 32 GB card | 1 | $19.95 |
+
+Small items the README only estimates (no link): M2/M3 screws, nuts and brass inserts ($30), USB-C cables and 12 V leads ($22), T-nuts ($26), bottom switches, feet, rubber, grease ($10), 22 nF capacitors ($2), fuses, wire, plugs, terminal blocks, 12 V to 5 V ($56). Sourcing is picked in later comments.
+
+## Status
+
+Carts: not started.
