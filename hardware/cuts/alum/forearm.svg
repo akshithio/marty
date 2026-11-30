@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="310" viewBox="0 0 440 310" font-family="Helvetica, Arial, sans-serif">
+<rect width="440" height="310" fill="white"/>
+<text x="60" y="40" font-size="26" fill="#111" text-anchor="start" font-weight="bold">Forearm</text><text x="60" y="66" font-size="15" fill="#111" text-anchor="start">Cut 2. Both ends square, 200 mm long. No holes and no taps.</text><rect x="60" y="110" width="320.0" height="96" fill="#e8ebef" stroke="#222" stroke-width="1.6"/><path d="M60 134.0H380.0M60 182.0H380.0" stroke="#999" stroke-dasharray="6 4"/><g stroke="#b00020" stroke-width="1.2" fill="none"><path d="M60 250H380.0M60 244V256M380.0 244V256"/></g><text x="220.0" y="245" font-size="15" text-anchor="middle" fill="#b00020">200</text><text x="60" y="290" font-size="13" fill="#444" text-anchor="start">Both ends must be square to within half a millimeter, because the arm bolts to them.</text>
+</svg>

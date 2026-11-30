@@ -88,7 +88,7 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 
 ## Cut and print
 
-**Bars**, from five of 1500 mm (6470 of 7500 mm used)
+**Bars**, from five of 1500 mm, with a drawing of each piece in [cuts/alum](hardware/cuts/alum) (6470 of 7500 mm used)
 
 | Piece | Qty | Length | Ends |
 |---|---:|---:|---|
@@ -97,7 +97,7 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 | upper arm | 2 | 300 mm | both ends square |
 | forearm | 2 | 200 mm | both ends square |
 
-**Plywood**, 1/2 in (11.9 mm), two 2 x 4 ft panels. Outlines, holes and pockets are in [out/wood.dxf](hardware/out/wood.dxf), in millimeters. Each pocket is on a layer named after the face it is cut from, with its width and depth written beside it.
+**Plywood**, 1/2 in (11.9 mm), two 2 x 4 ft panels. Each piece has its own drawing in [cuts/plywood](hardware/cuts/plywood), a DXF in millimeters seen from the outside of the robot. Holes are on the layer `cut`, and each pocket or countersink is on the layer of the face it is cut from, with its width and depth beside it. The carriage and the foot cheek have a left and a right drawing.
 
 | Piece | Qty | Layers | Size |
 |---|---:|---:|---|
@@ -207,6 +207,7 @@ Taken as given
 |---|---|
 | [hardware](hardware) | The robot on this page, its drawing, cut files, software patches and checks |
 | [hardware/prints](hardware/prints) | Every part to print, as STL |
+| [hardware/cuts](hardware/cuts) | The plywood and bar cutting drawings |
 | [ref](ref) | Reference, AhaRobot's own files in [ref/aharobot](ref/aharobot) and what was read in [ref/research](ref/research) |
 | [archive](archive) | Earlier designs of the base, the arms and the frame |
 
