@@ -1,0 +1,35 @@
+each servo: 0.2 A with nothing to do, 1.08 N m an amp, 2.7 A with the shaft held (Waveshare), so 0.91 A at its rated 0.98 N m
+MOTOR AMPS at 12 V, the arm 15% heavier, the pairs' push against each other included (0.05 N m a servo, est)
+  stretched out with 0 kg: turn 0.00 A each, lift 0.36 A each, elbow 0.20 A each, roll 0.00 A each, bend 0.06 A each, hand 0.01 A each, 1.5 A in all
+  stretched out with 1 kg: turn 0.00 A each, lift 0.62 A each, elbow 0.49 A each, roll 0.00 A each, bend 0.39 A each, hand 0.01 A each, 2.9 A in all
+  stretched out with 2 kg: turn 0.00 A each, lift 0.89 A each, elbow 0.79 A each, roll 0.00 A each, bend 0.72 A each, hand 0.01 A each, 4.4 A in all
+  a middle pose with 1 kg: 2.3 A
+WATTS FROM THE SUPPLY, one arm: holding 2 kg stretched 39 W (3.2 A), a middle pose with 1 kg 28 W (2.3 A), moving and working about 53 W (4.4 A). Every servo pushing as hard as it is set to, all at once, 17.8 A
+  the most a real move asks: lift and elbow at their limits, the rest at 1 A, 12.5 A for a second
+  ok   12 V converter (40 A, DayGreen), both arms holding 2 kg stretched: 6.48 A, limit 40, margin 6.2x (need 2.0x)
+  ok   12 V converter, both arms at their hardest real move: 25 A, limit 40, margin 1.6x (need 1.2x)
+  both arms with every servo at its limit at once would be 36 A, which the converter still gives
+  ok   fuse of one arm, its hardest real move: 12.5 A, limit 15, margin 1.2x (need 1.0x)
+  ok   wire of 16 AWG, the fuse: 15 A, limit 22, margin 1.5x (need 1.3x)
+VOLTS AT THE HAND. Servo leads of 26 AWG (est) run along the arm, with 16 AWG to the shoulder and a second 16 AWG feed into the elbow
+  holding 2 kg stretched: 11.90 V at the shoulder, 11.79 V at the hand
+  ok   volts at the hand, holding 2 kg stretched: 11.8 V, limit 10.5, margin 1.1x (need 1.0x)
+  hardest real move: 11.60 V at the shoulder, 10.92 V at the hand
+  ok   volts at the hand, hardest real move: 10.9 V, limit 10.5, margin 1.0x (need 1.0x)
+  ok   a servo lead, the current that goes past the wrist (bend, hand and grip): 3.2 A, limit 4.4, margin 1.4x (need 1.2x)
+THE BUS: one adapter for each arm, 10 servos, numbers 1 to 10
+  one round of reading and writing all ten: 1.68 + 0.78 ms on the wire and about 2.5 ms of waiting, 5.0 ms
+  ok   rounds a second: 202 Hz, limit 100, margin 2.0x (need 1.5x)
+  ok   bus length, adapter to grip servo. TTL at 1 Mbaud is fine to about 5 m, est: 2.25 m, limit 5, margin 2.2x (need 1.5x)
+HEAT
+  stretched with 0 kg for an hour: the lift servos settle at 31 C
+  stretched with 1 kg for an hour: the lift servos settle at 33 C
+  stretched with 2 kg for an hour: the lift servos settle at 37 C
+  ok   hottest servo, 2 kg stretched for an hour in a 24 C room, against PETG softening: 37.3 C, limit 70, margin 1.9x (need 1.2x)
+  ok   grip servo squeezing at its rating for an hour: 37.7 C, limit 60, margin 1.6x (need 1.2x)
+  ok   the same in a 35 C kitchen: 48.7 C, limit 60, margin 1.2x (need 1.0x)
+  70% of stall (the limit) would heat a servo to 67 C if it lasted, so the servos' own 70 C cutout and 2 s overload cutout stay on
+POWER OFF
+  stretched, 0 kg: the weight turns the joints with lift 4.1 N m against 0.6 of friction, elbow 2.2 N m against 0.6 of friction. It sinks when the power goes. How fast is in simulate.txt
+  stretched, 2 kg: the weight turns the joints with lift 10.0 N m against 0.6 of friction, elbow 9.0 N m against 0.6 of friction. It sinks when the power goes. How fast is in simulate.txt
+12 checks, 0 failed

@@ -1,2 +1,0 @@
-solid bar, end moves 2.302 mm, by hand 2.319; stress 20 mm out 53.7 MPa, by hand 54.0
-frame bar, end moves 2.319 mm, by hand 2.319; first shake 201.5 Hz, by hand 204.1

@@ -1,0 +1,223 @@
+{
+ "checks": [
+  {
+   "name": "each arm’s fuse, holding what the hand carries",
+   "gets": 4.5,
+   "takes": 15.0,
+   "times": 3.3,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A at 12 V"
+  },
+  {
+   "name": "each arm’s fuse, the arm as hard as its firmware lets it",
+   "gets": 16.452,
+   "takes": 16.5,
+   "times": 1.0,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A at 12 V, and the fuse carries that for good"
+  },
+  {
+   "name": "12 V converter, both arms holding and the computer",
+   "gets": 11.446,
+   "takes": 40.0,
+   "times": 3.5,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "12 V converter, both arms as hard as their firmware lets them and the computer",
+   "gets": 35.35,
+   "takes": 40.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "12 V converter, both arms’ fuses and the computer",
+   "gets": 32.446,
+   "takes": 40.0,
+   "times": 1.2,
+   "least": 1.2,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "motor board’s fuse, both wheels at the most current they’re told, battery near empty",
+   "gets": 4.761,
+   "takes": 15.0,
+   "times": 3.2,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "battery near empty, driving, both arms holding, lift still",
+   "gets": 8.073,
+   "takes": 24.0,
+   "times": 3.0,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "main fuse, driving, both arms holding, lift still",
+   "gets": 6.873,
+   "takes": 22.0,
+   "times": 3.2,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "battery near empty, driving, both arms holding, lift going up",
+   "gets": 10.54,
+   "takes": 24.0,
+   "times": 2.3,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "main fuse, driving, both arms holding, lift going up",
+   "gets": 6.873,
+   "takes": 22.0,
+   "times": 3.2,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "battery near empty, pulling a stiff door with one arm",
+   "gets": 16.133,
+   "takes": 24.0,
+   "times": 1.5,
+   "least": 1.1,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "main fuse, pulling a stiff door with one arm",
+   "gets": 14.933,
+   "takes": 22.0,
+   "times": 1.5,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "battery near empty, pulling with both arms as hard as their firmware lets them",
+   "gets": 21.33,
+   "takes": 24.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "main fuse, pulling with both arms as hard as their firmware lets them",
+   "gets": 20.13,
+   "takes": 22.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "battery near empty, the same, with the lift going up",
+   "gets": 23.797,
+   "takes": 24.0,
+   "times": 1.0,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "main fuse, the same, with the lift going up",
+   "gets": 20.13,
+   "takes": 22.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "each lift driver’s fuse, going up, battery near empty",
+   "gets": 1.833,
+   "takes": 5.0,
+   "times": 2.7,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "computer’s fuse",
+   "gets": 2.446,
+   "takes": 5.0,
+   "times": 2.0,
+   "least": 1.25,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "12 AWG behind the main fuse",
+   "gets": 20.0,
+   "takes": 41.0,
+   "times": 2.0,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "14 AWG behind the converter fuse",
+   "gets": 20.0,
+   "takes": 32.0,
+   "times": 1.6,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "14 AWG behind the motor fuse",
+   "gets": 15.0,
+   "takes": 32.0,
+   "times": 2.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "16 AWG behind the lift fuse",
+   "gets": 5.0,
+   "takes": 22.0,
+   "times": 4.4,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "16 AWG behind the arm fuse",
+   "gets": 15.0,
+   "takes": 22.0,
+   "times": 1.5,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  },
+  {
+   "name": "18 AWG behind the pi fuse",
+   "gets": 5.0,
+   "takes": 16.0,
+   "times": 3.2,
+   "least": 1.0,
+   "ok": true,
+   "unit": "A"
+  }
+ ],
+ "servos": 26,
+ "hours": 1.14,
+ "watts": 215
+}

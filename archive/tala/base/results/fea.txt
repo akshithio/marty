@@ -1,0 +1,6 @@
+solid bar, end moves 2.302 mm, by hand 2.319; stress 20 mm out 53.7 MPa, by hand 54.0
+frame bar, end moves 2.319 mm, by hand 2.319; first shake 201.5 Hz, by hand 204.1
+plate, middle sinks 1.132, by hand 1.135
+strip on edge, end sinks 2.056, by hand 2.073
+box twist 0.0009213, by hand 0.0009389
+box bend 1.823, by hand 1.791

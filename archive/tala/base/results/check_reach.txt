@@ -1,0 +1,33 @@
+348 points in 34 places. The arms alone, on a base of no size with any shoulder height: 99.0% with one hand, 99.0% with both. With this base: 96.2% and 95.2%
+other lift ranges on the same base, one hand and both, %:
+  0.47 to 1.25 m: 89.5 88.0
+  0.47 to 1.45 m: 91.5 90.3
+  0.47 to 1.55 m: 93.9 93.0
+  0.47 to 1.66 m: 96.2 95.2
+  0.55 to 1.66 m: 95.9 95.0
+  0.65 to 1.66 m: 92.3 92.3
+  0.15 to 1.85 m: 96.6 95.4
+places where either falls short, % with one hand, both, and one arm alone on no base:
+  floor, open: 100 67 100
+  upper cabinet: 87 87 100
+  oven, rack in: 50 50 100
+  bed: 75 75 100
+  top-load washer: 58 58 67
+   pick up off the floor: both hands
+   dishwasher rack, pulled out: both hands
+   drawer handle: both hands
+   bottom of the sink: both hands
+   counter, front: both hands
+   counter, middle: both hands
+   counter, back: both hands
+   toaster slot, toaster pulled forward: both hands
+   stir a pot: both hands
+   pour into a pot: both hands
+   back burner: both hands
+   microwave over the stove: both hands
+   fridge, top shelf: both hands
+   cabinet, bottom shelf: both hands
+   cabinet, middle shelf: both hands
+   cabinet, top shelf: 10 cm short
+the 16 kitchen jobs, with the arm moving there and back: 15 with one hand, 15 with both, misses ['cabinet, top shelf']
+pass

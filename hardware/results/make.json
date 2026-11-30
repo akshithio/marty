@@ -1,0 +1,550 @@
+{
+ "print": [
+  {
+   "part": "wrist bracket left",
+   "count": 1,
+   "grams_each": 78,
+   "on_the_bed_mm2": 820
+  },
+  {
+   "part": "wrist bracket right",
+   "count": 1,
+   "grams_each": 78,
+   "on_the_bed_mm2": 820
+  },
+  {
+   "part": "wrist gear",
+   "count": 2,
+   "grams_each": 33,
+   "on_the_bed_mm2": 1825
+  },
+  {
+   "part": "wrist pinion",
+   "count": 4,
+   "grams_each": 7,
+   "on_the_bed_mm2": 367
+  },
+  {
+   "part": "servo cover left",
+   "count": 1,
+   "grams_each": 10,
+   "on_the_bed_mm2": 2878
+  },
+  {
+   "part": "servo cover right",
+   "count": 1,
+   "grams_each": 10,
+   "on_the_bed_mm2": 2878
+  },
+  {
+   "part": "hand camera plate",
+   "count": 2,
+   "grams_each": 4,
+   "on_the_bed_mm2": 175
+  },
+  {
+   "part": "axle block top left",
+   "count": 1,
+   "grams_each": 55,
+   "on_the_bed_mm2": 3035
+  },
+  {
+   "part": "axle block top right",
+   "count": 1,
+   "grams_each": 55,
+   "on_the_bed_mm2": 3035
+  },
+  {
+   "part": "axle block low",
+   "count": 2,
+   "grams_each": 38,
+   "on_the_bed_mm2": 3035
+  },
+  {
+   "part": "belt clamp",
+   "count": 2,
+   "grams_each": 4,
+   "on_the_bed_mm2": 1136
+  },
+  {
+   "part": "belt clamp back",
+   "count": 2,
+   "grams_each": 4,
+   "on_the_bed_mm2": 1136
+  },
+  {
+   "part": "idler bracket left",
+   "count": 1,
+   "grams_each": 78,
+   "on_the_bed_mm2": 3808
+  },
+  {
+   "part": "idler bracket right",
+   "count": 1,
+   "grams_each": 78,
+   "on_the_bed_mm2": 3808
+  },
+  {
+   "part": "head bracket left",
+   "count": 1,
+   "grams_each": 33,
+   "on_the_bed_mm2": 5650
+  },
+  {
+   "part": "head bracket right",
+   "count": 1,
+   "grams_each": 33,
+   "on_the_bed_mm2": 5650
+  },
+  {
+   "part": "switch holder left",
+   "count": 1,
+   "grams_each": 9,
+   "on_the_bed_mm2": 696
+  },
+  {
+   "part": "switch holder right",
+   "count": 1,
+   "grams_each": 9,
+   "on_the_bed_mm2": 696
+  },
+  {
+   "part": "camera mast",
+   "count": 1,
+   "grams_each": 17,
+   "on_the_bed_mm2": 1232
+  },
+  {
+   "part": "stop shelf",
+   "count": 1,
+   "grams_each": 59,
+   "on_the_bed_mm2": 3084
+  },
+  {
+   "part": "theirs: ShoulderMotorMount",
+   "count": 4,
+   "grams_each": 54,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: ShoulderMount",
+   "count": 8,
+   "grams_each": 41,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: ElbowMotorMount",
+   "count": 4,
+   "grams_each": 45,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: WristYaw",
+   "count": 2,
+   "grams_each": 24,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: WristRoll",
+   "count": 1,
+   "grams_each": 19,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: WristRoll_Mirrored",
+   "count": 1,
+   "grams_each": 19,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: Effector",
+   "count": 2,
+   "grams_each": 41,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: Finger",
+   "count": 2,
+   "grams_each": 24,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: FingerOppo",
+   "count": 2,
+   "grams_each": 24,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: Rack",
+   "count": 4,
+   "grams_each": 4,
+   "on_the_bed_mm2": 0
+  },
+  {
+   "part": "theirs: Gear",
+   "count": 2,
+   "grams_each": 2,
+   "on_the_bed_mm2": 0
+  }
+ ],
+ "print_grams": 1804,
+ "wood": [
+  {
+   "piece": "deck",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    540.0,
+    450.0
+   ]
+  },
+  {
+   "piece": "foot cheek",
+   "count": 2,
+   "layers": 1,
+   "mm": [
+    150.0,
+    130.0
+   ]
+  },
+  {
+   "piece": "foot cleat",
+   "count": 2,
+   "layers": 1,
+   "mm": [
+    120.0,
+    30.0
+   ]
+  },
+  {
+   "piece": "carriage",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    210.0,
+    97.0
+   ]
+  },
+  {
+   "piece": "board panel",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    240.0,
+    215.0
+   ]
+  },
+  {
+   "piece": "lift board panel",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    240.0,
+    215.0
+   ]
+  }
+ ],
+ "bars": [
+  {
+   "piece": "column",
+   "count": 3,
+   "mm": 1500,
+   "ends": "both ends square"
+  },
+  {
+   "piece": "stay",
+   "count": 1,
+   "mm": 970,
+   "ends": "on its long edge, lower end cut 22 degrees"
+  },
+  {
+   "piece": "upper arm",
+   "count": 2,
+   "mm": 300,
+   "ends": "both ends square"
+  },
+  {
+   "piece": "forearm",
+   "count": 2,
+   "mm": 200,
+   "ends": "both ends square"
+  }
+ ],
+ "screws": [
+  {
+   "name": "three bars together",
+   "count": 6,
+   "d": 5,
+   "L": 65,
+   "grip": 60.0,
+   "into": "a thin nut",
+   "engaged": 5.0,
+   "least": 2.7,
+   "most": 6.0
+  },
+  {
+   "name": "rail to bar",
+   "count": 26,
+   "d": 4,
+   "L": 14,
+   "grip": 9.7,
+   "into": "a T-nut",
+   "engaged": 4.3,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "column to deck",
+   "count": 6,
+   "d": 5,
+   "L": 40,
+   "grip": 23.8,
+   "into": "the bar’s own bore, tapped",
+   "engaged": 16.2,
+   "least": 10.0,
+   "most": 20.0
+  },
+  {
+   "name": "axle block",
+   "count": 8,
+   "d": 6,
+   "L": 80,
+   "grip": 72.9,
+   "into": "a nut",
+   "engaged": 7.1,
+   "least": 5.0,
+   "most": 12.0
+  },
+  {
+   "name": "caster",
+   "count": 8,
+   "d": 6,
+   "L": 35,
+   "grip": 28.2,
+   "into": "a nut",
+   "engaged": 6.8,
+   "least": 5.0,
+   "most": 8.0
+  },
+  {
+   "name": "motor bracket to deck",
+   "count": 8,
+   "d": 4,
+   "L": 35,
+   "grip": 27.6,
+   "into": "a nut",
+   "engaged": 7.4,
+   "least": 3.2,
+   "most": 12.0
+  },
+  {
+   "name": "carriage to block",
+   "count": 16,
+   "d": 4,
+   "L": 25,
+   "grip": 21.3,
+   "into": "the block",
+   "engaged": 3.7,
+   "least": 3.0,
+   "most": 5.0
+  },
+  {
+   "name": "arm to carriage",
+   "count": 12,
+   "d": 5,
+   "L": 35,
+   "grip": 30.8,
+   "into": "a nut glued in the wood",
+   "engaged": 4.2,
+   "least": 4.0,
+   "most": 4.5
+  },
+  {
+   "name": "belt clamp",
+   "count": 8,
+   "d": 4,
+   "L": 35,
+   "grip": 31.3,
+   "into": "a nut glued in the wood",
+   "engaged": 3.7,
+   "least": 3.2,
+   "most": 7.0
+  },
+  {
+   "name": "idler",
+   "count": 2,
+   "d": 5,
+   "L": 40,
+   "grip": 34.0,
+   "into": "a lock nut",
+   "engaged": 6.0,
+   "least": 5.0,
+   "most": 12.0
+  },
+  {
+   "name": "idler bracket",
+   "count": 4,
+   "d": 5,
+   "L": 40,
+   "grip": 34.0,
+   "into": "a T-nut",
+   "engaged": 6.0,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "idler jack",
+   "count": 2,
+   "d": 5,
+   "L": 25,
+   "grip": 7.0,
+   "into": "a nut in the print",
+   "engaged": 18.0,
+   "least": 4.0,
+   "most": 25.0
+  },
+  {
+   "name": "foot cheek",
+   "count": 8,
+   "d": 5,
+   "L": 16,
+   "grip": 11.9,
+   "into": "a T-nut",
+   "engaged": 4.1,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "head bracket to stay",
+   "count": 8,
+   "d": 5,
+   "L": 10,
+   "grip": 5.0,
+   "into": "a T-nut",
+   "engaged": 5.0,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "head bracket to bars",
+   "count": 6,
+   "d": 5,
+   "L": 12,
+   "grip": 7.0,
+   "into": "a T-nut",
+   "engaged": 5.0,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "panel",
+   "count": 8,
+   "d": 5,
+   "L": 16,
+   "grip": 11.9,
+   "into": "a T-nut",
+   "engaged": 4.1,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "stop shelf",
+   "count": 2,
+   "d": 5,
+   "L": 12,
+   "grip": 7.0,
+   "into": "a T-nut",
+   "engaged": 5.0,
+   "least": 2.0,
+   "most": 6.1
+  },
+  {
+   "name": "camera mast",
+   "count": 2,
+   "d": 5,
+   "L": 16,
+   "grip": 6.0,
+   "into": "the bar’s own bore, tapped",
+   "engaged": 10.0,
+   "least": 8.0,
+   "most": 20.0
+  },
+  {
+   "name": "bottom switch",
+   "count": 4,
+   "d": 3,
+   "L": 20,
+   "grip": 15.3,
+   "into": "a nut",
+   "engaged": 4.7,
+   "least": 2.4,
+   "most": 8.0
+  },
+  {
+   "name": "gear hub",
+   "count": 8,
+   "d": 3,
+   "L": 45.0,
+   "grip": 42.1,
+   "into": "a nut in the gear",
+   "engaged": 2.9,
+   "least": 2.4,
+   "most": 6.0
+  },
+  {
+   "name": "pinion",
+   "count": 16,
+   "d": 3,
+   "L": 20.0,
+   "grip": 17.6,
+   "into": "the servo’s horn",
+   "engaged": 2.4,
+   "least": 2.0,
+   "most": 2.5
+  },
+  {
+   "name": "servo cover",
+   "count": 8,
+   "d": 3,
+   "L": 16.0,
+   "grip": 5.0,
+   "into": "a printed post",
+   "engaged": 11.0,
+   "least": 7.0,
+   "most": 12.0
+  },
+  {
+   "name": "cover, from the wall",
+   "count": 2,
+   "d": 3,
+   "L": 35.0,
+   "grip": 32.6,
+   "into": "a nut in the cover",
+   "engaged": 2.4,
+   "least": 2.4,
+   "most": 3.0
+  },
+  {
+   "name": "servo to cover",
+   "count": 16,
+   "d": 2,
+   "L": 6.0,
+   "grip": 2.8,
+   "into": "the servo",
+   "engaged": 3.2,
+   "least": 3.0,
+   "most": 4.5
+  },
+  {
+   "name": "hand camera",
+   "count": 4,
+   "d": 3,
+   "L": 8,
+   "grip": 5.0,
+   "into": "a brass insert",
+   "engaged": 3.0,
+   "least": 2.5,
+   "most": 4.0
+  }
+ ]
+}

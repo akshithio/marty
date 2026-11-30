@@ -1,0 +1,140 @@
+weights from the CAD, kg: {'frame': 24.82, 'carriage': 3.2, 'load': 7.74} frame middle, m: [0.027, 0.001, 0.566]
+whole robot with 1 kg in each hand 50.0 kg, on the wheels {'fl': 139.0, 'fr': 138.0, 'rl': 107.0, 'rr': 107.0} N, rubber settles 0.23 mm
+weight with two Maker Arms, 3.87 kg each, and 4 bricks, hands empty: 48.0 kg, without the arms 40.3 kg
+weight with two 6.7 kg arms, 6.7 kg each, and 8 bricks, hands empty: 61.7 kg, without the arms 48.3 kg
+taken as given: floor grip 0.7, 400 N/mm of rubber at a wheel, 0.15 N m of drag at a wheel, rolling takes 1.2% of the load, the lift motor holds 75% of what hangs on it and the friction in its gears the rest
+driving software: a stopped wheel gets 65% of full voltage at most. wheels that fall below 60% of what they were told have met a strip, and the next 0.75 m are taken at no more than 0.15 m/s. after 0.5 s of standing still it backs up for 1 s and takes the next 0.3 m at full speed
+lift speed 110 mm/s, 95 mm/s with arms over 5 kg, the motor allowed 25% of its stall torque
+planted: 25 kg in each hand, more than the motor can lift: caught {'motor_nm': 6.89, 'chain_n': 383, 'off_mm': 1613.5, 'duty': 24.23, 'amps': 8.3, 'tilt': 5.62, 'hangs_kg': 60.94, 'hold_a': 11.7, 'back_w': 1229.2}
+planted: a floor tilted 25 degrees: caught {'lean': 8.0, 'least_wheel': 0}
+ok   speeds 0.5 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, -0.0], 7.8, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [-0.0, 0.292, -0.0], 9.4, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, -0.0, 0.788], 7.2, 0.01], ['all three', [0.2, 0.2, 0.4], [0.202, 0.192, 0.394], 11.5, 0.02], ['forward 0.7 m/s', [0.7, 0, 0], [0.698, -0.0, 0.001], 9.6, 0.01]]
+ok   speeds 0.7 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, -0.0], 7.8, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [-0.0, 0.291, -0.0], 10.8, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, -0.0, 0.788], 7.8, 0.01], ['all three', [0.2, 0.2, 0.4], [0.201, 0.192, 0.394], 12.7, 0.02], ['forward 0.7 m/s', [0.7, 0, 0], [0.698, -0.0, 0.001], 9.6, 0.01]]
+ok   speeds 0.9 [['forward 0.4 m/s', [0.4, 0, 0], [0.399, 0.0, 0.0], 7.8, 0.01], ['sideways 0.3 m/s', [0, 0.3, 0], [-0.0, 0.291, -0.0], 12.5, 0.01], ['spin 0.8 rad/s', [0, 0, 0.8], [0.0, -0.0, 0.787], 8.5, 0.01], ['all three', [0.2, 0.2, 0.4], [0.201, 0.192, 0.394], 13.5, 0.02], ['forward 0.7 m/s', [0.7, 0, 0], [0.698, -0.0, 0.001], 9.6, 0.01]]
+ok   spin 0.7 {'scale': 0.9846047603022633, 'turned': -3521.117261925803, 'counted': -3520.2148612391097, 'wander_mm': 4.9050736634041145}
+ok   square 0.7 {'end_mm': [0.7, -1.0], 'turned_deg': 0.03364903745551785, 'wheels_say_mm': [0.0, -0.0]}
+ok   bump ('strip', 13, (0.15, 0, 0), 0.5, 0.25, 1.0, None) {'went_m': [2.16, 0.01], 'peak_load': 525, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.45, 'amps': 25.1, 'fell': False}
+ok   bump ('strip', 13, (0.3, 0, 0), 0.5, 0.25, 1.0, None) {'went_m': [3.56, -0.0], 'peak_load': 550, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.47, 'amps': 24.9, 'fell': False}
+ok   bump ('strip', 19, (0.15, 0, 0), 0.5, 0.25, 1.0, None) {'went_m': [2.16, -0.01], 'peak_load': 731, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 2.13, 'amps': 25.0, 'fell': False}
+ok   bump ('strip', 19, (0.3, 0, 0), 0.5, 0.25, 1.0, None) {'went_m': [3.56, 0.01], 'peak_load': 664, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 2.12, 'amps': 24.9, 'fell': False}
+ok   bump ('strip', 13, (0.15, 0, 0), 0.5, 0.25, 1.0, 6.7) {'went_m': [2.27, -0.0], 'peak_load': 609, 'standing': [170.0, 170.0, 143.0, 142.0], 'tilt': 1.45, 'amps': 25.8, 'fell': False}
+ok   bump ('strip', 13, (0.3, 0, 0), 0.5, 0.25, 1.0, 6.7) {'went_m': [3.47, 0.0], 'peak_load': 689, 'standing': [170.0, 170.0, 143.0, 142.0], 'tilt': 1.47, 'amps': 26.7, 'fell': False}
+ok   bump ('strip', 19, (0.15, 0, 0), 0.5, 0.25, 1.0, 6.7) {'went_m': [2.26, -0.01], 'peak_load': 794, 'standing': [170.0, 170.0, 143.0, 142.0], 'tilt': 2.13, 'amps': 25.8, 'fell': False}
+ok   bump ('strip', 19, (0.3, 0, 0), 0.5, 0.25, 1.0, 6.7) {'went_m': [3.39, -0.01], 'peak_load': 736, 'standing': [170.0, 170.0, 143.0, 142.0], 'tilt': 2.13, 'amps': 26.7, 'fell': False}
+ok   bump ('strip', 10, (0.15, 0, 0), 1.0, 0.25, 1.0, None) {'went_m': [2.2, 0.0], 'peak_load': 581, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.13, 'amps': 26.1, 'fell': False}
+ok   bump ('strip', 10, (0.3, 0, 0), 1.0, 0.25, 1.0, None) {'went_m': [3.41, 0.02], 'peak_load': 749, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.12, 'amps': 25.6, 'fell': False}
+ok   bump ('strip', 13, (0.15, 0, 0), 1.0, 0.25, 1.0, None) {'went_m': [0.89, 0.02], 'peak_load': 727, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.45, 'amps': 25.9, 'fell': False}
+info bump ('strip', 13, (0.3, 0, 0), 1.0, 0.25, 1.0, None) {'went_m': [0.27, -0.04], 'peak_load': 849, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.63, 'amps': 26.1, 'fell': False}
+ok   bump ('strip', 13, (0.15, 0, 0), 0.5, 0.6, 2.0, None) {'went_m': [1.91, -0.01], 'peak_load': 557, 'standing': [177.0, 177.0, 78.0, 78.0], 'tilt': 1.47, 'amps': 26.2, 'fell': False}
+ok   bump ('strip', 13, (0.3, 0, 0), 0.5, 0.6, 2.0, None) {'went_m': [3.27, -0.01], 'peak_load': 557, 'standing': [177.0, 177.0, 78.0, 78.0], 'tilt': 1.5, 'amps': 25.9, 'fell': False}
+info bump ('strip', 13, (0.15, 0, 0), 0.5, 0.6, 2.0, 6.7) {'went_m': [0.28, -0.0], 'peak_load': 488, 'standing': [217.0, 217.0, 106.0, 106.0], 'tilt': 0.22, 'amps': 26.5, 'fell': False}
+info bump ('strip', 13, (0.3, 0, 0), 0.5, 0.6, 2.0, 6.7) {'went_m': [0.27, -0.01], 'peak_load': 738, 'standing': [217.0, 217.0, 106.0, 106.0], 'tilt': 0.93, 'amps': 28.0, 'fell': False}
+ok   bump ('strip', 13, (-0.3, 0, 0), 0.5, 0.25, 1.0, None) {'went_m': [-4.54, -0.01], 'peak_load': 753, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.79, 'amps': 24.9, 'fell': False}
+ok   bump ('strip', 13, (-0.3, 0, 0), 0.5, 0.25, 1.0, 6.7) {'went_m': [-1.23, 0.0], 'peak_load': 962, 'standing': [170.0, 170.0, 143.0, 142.0], 'tilt': 1.46, 'amps': 26.3, 'fell': False}
+ok   bump ('strip', 6, (0, 0.15, 0), 0.5, 0.25, 1.0, None) {'went_m': [0.05, 2.2], 'peak_load': 807, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.71, 'amps': 25.3, 'fell': False}
+ok   bump ('strip', 6, (0, 0.3, 0), 0.5, 0.25, 1.0, None) {'went_m': [-0.01, 4.42], 'peak_load': 911, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.74, 'amps': 24.6, 'fell': False}
+info bump ('strip', 13, (0, 0.15, 0), 0.5, 0.25, 1.0, None) {'went_m': [0.07, 0.79], 'peak_load': 779, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 1.5, 'amps': 25.4, 'fell': False}
+ok   bump ('tile', 2, (0.3, 0, 0), 0, 0.25, 1.0, None) {'went_m': [2.0, 0.0], 'peak_load': 612, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.24, 'amps': 10.3, 'fell': False}
+ok   bump ('tile', 4, (0.3, 0, 0), 0, 0.25, 1.0, None) {'went_m': [1.99, 0.01], 'peak_load': 678, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.47, 'amps': 13.1, 'fell': False}
+ok   bump ('tile', 6, (0.3, 0, 0), 0, 0.25, 1.0, None) {'went_m': [1.97, 0.02], 'peak_load': 732, 'standing': [139.0, 138.0, 107.0, 107.0], 'tilt': 0.7, 'amps': 15.2, 'fell': False}
+ok   nudge ((50, 0), None) {'moved_mm': 3.8}
+ok   nudge ((50, 0), 6.7) {'moved_mm': 3.1}
+ok   nudge ((-50, 0), None) {'moved_mm': 3.6}
+ok   nudge ((-50, 0), 6.7) {'moved_mm': 3.3}
+ok   nudge ((0, 50), None) {'moved_mm': 3.6}
+ok   nudge ((0, 50), 6.7) {'moved_mm': 3.2}
+ok   stop ('up', None) {'rolled_mm': 5.3}
+ok   stop ('up', 6.7) {'rolled_mm': 6.5}
+ok   stop ('side', None) {'rolled_mm': 5.3}
+ok   stop ('side', 6.7) {'rolled_mm': 6.4}
+ok   lift (0.0, None) {'motor_nm': 2.25, 'chain_n': 125, 'off_mm': 0.3, 'duty': 0.92, 'amps': 3.3, 'tilt': 0.0, 'hangs_kg': 10.94, 'hold_a': 2.1, 'back_w': 10.3}
+ok   lift (1.0, None) {'motor_nm': 2.62, 'chain_n': 146, 'off_mm': 0.3, 'duty': 0.93, 'amps': 3.7, 'tilt': 0.01, 'hangs_kg': 12.94, 'hold_a': 2.48, 'back_w': 12.3}
+ok   lift (2.0, None) {'motor_nm': 3.0, 'chain_n': 167, 'off_mm': 0.3, 'duty': 0.94, 'amps': 4.1, 'tilt': 0.01, 'hangs_kg': 14.94, 'hold_a': 2.87, 'back_w': 14.3}
+ok   lift (3.0, None) {'motor_nm': 3.37, 'chain_n': 188, 'off_mm': 0.3, 'duty': 0.95, 'amps': 4.5, 'tilt': 0.01, 'hangs_kg': 16.94, 'hold_a': 3.25, 'back_w': 16.2}
+ok   lift (0.0, 6.7) {'motor_nm': 3.31, 'chain_n': 184, 'off_mm': 0.3, 'duty': 0.84, 'amps': 4.4, 'tilt': 0.0, 'hangs_kg': 16.6, 'hold_a': 3.19, 'back_w': 13.5}
+ok   lift (1.0, 6.7) {'motor_nm': 3.68, 'chain_n': 205, 'off_mm': 0.3, 'duty': 0.85, 'amps': 4.8, 'tilt': 0.01, 'hangs_kg': 18.6, 'hold_a': 3.57, 'back_w': 15.1}
+ok   lift (2.0, 6.7) {'motor_nm': 4.06, 'chain_n': 226, 'off_mm': 0.3, 'duty': 0.86, 'amps': 5.2, 'tilt': 0.01, 'hangs_kg': 20.6, 'hold_a': 3.95, 'back_w': 16.6}
+info powercut (0.0, 1.4, True, None, False) {'moved_mm': -33, 'fastest_mm_s': 8, 'after_s': 4.0, 'hangs_kg': 10.94}
+info powercut (0.0, 1.4, True, None, True) {'moved_mm': -62, 'fastest_mm_s': 16, 'after_s': 4.0, 'hangs_kg': 10.94}
+info powercut (2.0, 1.4, True, None, False) {'moved_mm': -46, 'fastest_mm_s': 12, 'after_s': 4.0, 'hangs_kg': 14.94}
+info powercut (2.0, 1.4, True, None, True) {'moved_mm': -86, 'fastest_mm_s': 22, 'after_s': 4.0, 'hangs_kg': 14.94}
+info powercut (3.0, 1.4, True, None, False) {'moved_mm': -53, 'fastest_mm_s': 13, 'after_s': 4.0, 'hangs_kg': 16.94}
+info powercut (3.0, 1.4, True, None, True) {'moved_mm': -97, 'fastest_mm_s': 25, 'after_s': 4.0, 'hangs_kg': 16.94}
+info powercut (2.0, 1.4, True, 6.7, False) {'moved_mm': -65, 'fastest_mm_s': 17, 'after_s': 4.0, 'hangs_kg': 20.6}
+info powercut (2.0, 1.4, True, 6.7, True) {'moved_mm': -119, 'fastest_mm_s': 30, 'after_s': 4.0, 'hangs_kg': 20.6}
+info powercut (2.0, 1.4, False, None, False) {'moved_mm': -451, 'fastest_mm_s': 2766, 'after_s': 0.3, 'hangs_kg': 14.94}
+info powercut (2.0, 1.4, False, 6.7, False) {'moved_mm': -450, 'fastest_mm_s': 2821, 'after_s': 0.3, 'hangs_kg': 20.6}
+ok   push ('opening a stiff door, 1.05 m', 1.2, 0.4, 0.0, 0.0, (1, 0, 0), 1.05, 3.87, 0.7, 74.75) {'what': 'tips', 'n': 114, 'share': 0.241}
+ok   push ('pushing a stiff door, 1.05 m', 1.2, 0.4, 0.0, 0.0, (-1, 0, 0), 1.05, 3.87, 0.7, 74.75) {'what': 'slides', 'n': 132, 'share': 0.28}
+ok   push ('opening a fridge, 1.4 m', 1.45, 0.4, 0.0, 0.0, (1, 0, 0), 1.4, 3.87, 0.7, 45.5) {'what': 'tips', 'n': 87, 'share': 0.185}
+ok   push ('shoved forward at 1.5 m, arms folded', 1.66, 0.1, 0.0, 0.0, (1, 0, 0), 1.5, 3.87, 0.7, 0.13) {'what': 'tips', 'n': 89, 'share': 0.189}
+ok   push ('shoved back', 1.66, 0.1, 0.0, 0.0, (-1, 0, 0), 1.5, 3.87, 0.7, 0.13) {'what': 'tips', 'n': 92, 'share': 0.196}
+ok   push ('shoved left', 1.66, 0.1, 0.0, 0.0, (0, 1, 0), 1.5, 3.87, 0.7, 0.13) {'what': 'slides', 'n': 78, 'share': 0.165}
+ok   push ('shoved right', 1.66, 0.1, 0.0, 0.0, (0, -1, 0), 1.5, 3.87, 0.7, 0.13) {'what': 'slides', 'n': 78, 'share': 0.165}
+info push ('shoved forward, arms 0.6 m out with 2 kg each', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 3.87, 0.7, None) {'what': 'tips', 'n': 66, 'share': 0.129}
+info push ('shoved left, both arms 0.45 m left with 1 kg each', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 3.87, 0.7, None) {'what': 'slides', 'n': 69, 'share': 0.14}
+ok   tilted (10, 0, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 58}
+ok   tilted (10, 45, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 41}
+ok   tilted (10, 90, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 58}
+ok   tilted (10, 135, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 45}
+ok   tilted (10, 180, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 63}
+ok   tilted (10, 225, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 45}
+ok   tilted (10, 270, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 58}
+ok   tilted (10, 315, 1.66, 0.1, 0.0, 0.0, 3.87) {'lean': 0.0, 'least_wheel': 42}
+ok   tilted (10, 0, 1.45, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 16}
+ok   tilted (10, 45, 1.45, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 6}
+ok   tilted (10, -45, 1.45, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 6}
+ok   tilted (10, 0, 1.66, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 11}
+ok   tilted (10, 45, 1.66, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 3}
+ok   tilted (10, -45, 1.66, 0.6, 0.0, 2.0, 3.87) {'lean': 0.0, 'least_wheel': 3}
+ok   tilted (10, 90, 1.45, 0.2, 0.45, 1.0, 3.87) {'lean': 0.0, 'least_wheel': 31}
+ok   push ('opening a stiff door, 1.05 m', 1.2, 0.4, 0.0, 0.0, (1, 0, 0), 1.05, 6.7, 0.7, 74.75) {'what': 'slides', 'n': 138, 'share': 0.229}
+ok   push ('pushing a stiff door, 1.05 m', 1.2, 0.4, 0.0, 0.0, (-1, 0, 0), 1.05, 6.7, 0.7, 74.75) {'what': 'slides', 'n': 151, 'share': 0.249}
+ok   push ('opening a fridge, 1.4 m', 1.45, 0.4, 0.0, 0.0, (1, 0, 0), 1.4, 6.7, 0.7, 45.5) {'what': 'tips', 'n': 112, 'share': 0.185}
+ok   push ('shoved forward at 1.5 m, arms folded', 1.66, 0.1, 0.0, 0.0, (1, 0, 0), 1.5, 6.7, 0.7, 0.13) {'what': 'tips', 'n': 117, 'share': 0.194}
+ok   push ('shoved back', 1.66, 0.1, 0.0, 0.0, (-1, 0, 0), 1.5, 6.7, 0.7, 0.13) {'what': 'tips', 'n': 112, 'share': 0.185}
+ok   push ('shoved left', 1.66, 0.1, 0.0, 0.0, (0, 1, 0), 1.5, 6.7, 0.7, 0.13) {'what': 'slides', 'n': 99, 'share': 0.164}
+ok   push ('shoved right', 1.66, 0.1, 0.0, 0.0, (0, -1, 0), 1.5, 6.7, 0.7, 0.13) {'what': 'slides', 'n': 99, 'share': 0.164}
+info push ('shoved forward, arms 0.6 m out with 2 kg each', 1.45, 0.6, 0.0, 2.0, (1, 0, 0), 1.45, 6.7, 0.7, None) {'what': 'tips', 'n': 86, 'share': 0.133}
+info push ('shoved left, both arms 0.45 m left with 1 kg each', 1.45, 0.2, 0.45, 1.0, (0, 1, 0), 1.45, 6.7, 0.7, None) {'what': 'slides', 'n': 83, 'share': 0.133}
+ok   tilted (10, 0, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 78}
+ok   tilted (10, 45, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 53}
+ok   tilted (10, 90, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 71}
+ok   tilted (10, 135, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 49}
+ok   tilted (10, 180, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 70}
+ok   tilted (10, 225, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 49}
+ok   tilted (10, 270, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 71}
+ok   tilted (10, 315, 1.66, 0.1, 0.0, 0.0, 6.7) {'lean': 0.0, 'least_wheel': 53}
+ok   tilted (10, 0, 1.45, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 25}
+ok   tilted (10, 45, 1.45, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 13}
+ok   tilted (10, -45, 1.45, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 13}
+ok   tilted (10, 0, 1.66, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 18}
+ok   tilted (10, 45, 1.66, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 6}
+ok   tilted (10, -45, 1.66, 0.6, 0.0, 2.0, 6.7) {'lean': 0.0, 'least_wheel': 6}
+ok   tilted (10, 90, 1.45, 0.2, 0.45, 1.0, 6.7) {'lean': 0.0, 'least_wheel': 37}
+ok   brake ((0.7, 0, 0), 1.0, 1.45) {'tilt': 0.02, 'least_wheel': 0, 'amps': 8.6}
+ok   brake ((-0.7, 0, 0), 1.0, 1.45) {'tilt': 0.02, 'least_wheel': 0, 'amps': 6.7}
+ok   brake ((0, 0.5, 0), 1.0, 1.45) {'tilt': 0.02, 'least_wheel': 0, 'amps': 8.1}
+ok   brake ((0.7, 0, 0), 2.0, 1.0) {'tilt': 0.03, 'least_wheel': 0, 'amps': 15.4}
+ok   slope (2.9, 'up') {'went': [0.56, 0.0], 'tilt': 0.01, 'amps': 11.8, 'least': 88}
+ok   slope (4.8, 'up') {'went': [0.55, 0.0], 'tilt': 0.01, 'amps': 14.3, 'least': 74}
+ok   slope (2.9, 'side') {'went': [0.56, -0.0], 'tilt': 0.01, 'amps': 7.9, 'least': 76}
+every strip it has to cross, laid in eight places over one roller pitch:
+ok   places ('strip', 13, (0.15, 0, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 659 N
+ok   places ('strip', 13, (0.3, 0, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 647 N
+ok   places ('strip', 19, (0.15, 0, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 878 N
+ok   places ('strip', 19, (0.3, 0, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 827 N
+ok   places ('strip', 13, (0.15, 0, 0), 0.5, 0.25, 1.0, 6.7) crossed 8 of 8, hardest hit 879 N
+ok   places ('strip', 13, (0.3, 0, 0), 0.5, 0.25, 1.0, 6.7) crossed 8 of 8, hardest hit 1001 N
+ok   places ('strip', 19, (0.15, 0, 0), 0.5, 0.25, 1.0, 6.7) crossed 8 of 8, hardest hit 886 N
+ok   places ('strip', 10, (0.15, 0, 0), 1.0, 0.25, 1.0, None) crossed 8 of 8, hardest hit 643 N
+ok   places ('strip', 13, (0.15, 0, 0), 0.5, 0.6, 2.0, None) crossed 8 of 8, hardest hit 662 N
+ok   places ('strip', 13, (-0.3, 0, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 930 N
+ok   places ('strip', 13, (-0.3, 0, 0), 0.5, 0.25, 1.0, 6.7) crossed 8 of 8, hardest hit 962 N
+ok   places ('strip', 6, (0, 0.15, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 927 N
+ok   places ('strip', 6, (0, 0.3, 0), 0.5, 0.25, 1.0, None) crossed 8 of 8, hardest hit 1010 N
+ok   places ('tile', 2, (0.3, 0, 0), 0, 0.25, 1.0, None) crossed 8 of 8, hardest hit 686 N
+ok   places ('tile', 4, (0.3, 0, 0), 0, 0.25, 1.0, None) crossed 8 of 8, hardest hit 825 N
+ok   places ('tile', 6, (0.3, 0, 0), 0, 0.25, 1.0, None) crossed 8 of 8, hardest hit 896 N
+in all 128 of 128 crossed, hardest hit 1010 N, 684 N in the middle of them
+hardest wheel load and amps over the strips it has to cross: {'wheel': 1010, 'amps': 27.7}
+109 judged, 0 failed

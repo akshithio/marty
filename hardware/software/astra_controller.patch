@@ -1,0 +1,86 @@
+diff --git a/astra_controller/arm_controller.py b/astra_controller/arm_controller.py
+index 0653215..27fe786 100644
+--- a/astra_controller/arm_controller.py
++++ b/astra_controller/arm_controller.py
+@@ -25,11 +25,13 @@ class ArmController:
+     COMM_TYPE_PIDTUNE = 0x08
+ 
+     GRIPPER_GEAR_R = 0.027 / 2
++    PITCH, PITCH_GEAR = 3, -20 / 40 # the wrist pitch servo turns the hand through a gear pair, which also turns it the other way
+ 
+     @staticmethod
+     def to_si_unit(arr):
+         arr = arr.copy()
+         arr = -(np.array(arr) - 2048) / 4096 * (2*math.pi)
++        arr[ArmController.PITCH] *= ArmController.PITCH_GEAR
+         arr[-1] *= ArmController.GRIPPER_GEAR_R
+         arr[-1] += 0.03 # 标定的时候，中点要设置为夹爪张开60mm的时候（左右各30mm）
+         return arr
+@@ -39,7 +41,8 @@ class ArmController:
+         arr = arr.copy()
+         arr[-1] -= 0.03
+         arr[-1] /= ArmController.GRIPPER_GEAR_R
+-        arr = (-np.array(arr) / (2*math.pi) * 4096 + 2048).astype(int)
++        arr[ArmController.PITCH] /= ArmController.PITCH_GEAR
++        arr = np.clip((-np.array(arr) / (2*math.pi) * 4096 + 2048).round(), 0, 4095).astype(int) # the pitch servo uses its whole turn
+         return arr
+ 
+     def __init__(self, name, do_init=False):
+diff --git a/astra_controller/base_controller.py b/astra_controller/base_controller.py
+index 0310b19..5965112 100644
+--- a/astra_controller/base_controller.py
++++ b/astra_controller/base_controller.py
+@@ -16,8 +16,8 @@ class BaseController:
+     LEFT_INSTALL_DIR = -1
+     RIGHT_INSTALL_DIR = 1
+ 
+-    WHEEL_BASE = 0.44 # in [m]
+-    WHEEL_D = 0.139 # in [m]
++    WHEEL_BASE = 0.509 # in [m]
++    WHEEL_D = 0.165 # in [m]
+ 
+     def __init__(self, name, use_legacy_v0_5_1=False): # NOTE: set here to Ture, if you use v0.5.1
+         logger.info(f"Using device {name}")
+diff --git a/astra_controller/lift_controller.py b/astra_controller/lift_controller.py
+index 0e9423f..271fa33 100644
+--- a/astra_controller/lift_controller.py
++++ b/astra_controller/lift_controller.py
+@@ -19,8 +19,8 @@ class LiftController:
+     COMM_TYPE_FEEDBACK = 0x03
+ 
+     STEPPER_PULSE_PER_REV = 800 # pulse/rev
+-    RAIL_MM_PER_REV = 75 # mm/rev
+-    RAIL_MAX_LENGTH_MM = 1190
++    RAIL_MM_PER_REV = 70 # mm/rev, 14 teeth of 5 mm
++    RAIL_MAX_LENGTH_MM = 1290
+     STEPPER_MAX_PULSE = (RAIL_MAX_LENGTH_MM / RAIL_MM_PER_REV * STEPPER_PULSE_PER_REV) # 80000
+ 
+     @staticmethod
+diff --git a/launch/start.launch.py b/launch/start.launch.py
+index bd5e851..869e55d 100644
+--- a/launch/start.launch.py
++++ b/launch/start.launch.py
+@@ -208,23 +208,6 @@ def generate_launch_description():
+         )
+     )
+ 
+-    # Head
+-    ld.add_action(
+-        Node(
+-            package=package_name,
+-            executable="head_node",
+-            namespace='head',
+-            parameters=[{
+-                'device': '/dev/tty_head',
+-            }],
+-            remappings=[
+-                ('joint_states', '/joint_states'),
+-            ],
+-            output='screen',
+-            emulate_tty=True,
+-        )
+-    )
+-
+     # Teleop (Web)
+     ld.add_action(
+         Node(

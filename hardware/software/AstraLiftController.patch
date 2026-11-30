@@ -1,0 +1,20 @@
+diff --git a/src/main.cpp b/src/main.cpp
+index b1d7c2d..786b45c 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -7,12 +7,12 @@
+ // #define STEPPER_CORRECT_DIR(x) (-(x)) // Reversed (left)
+ 
+ #define STEPPER_PULSE_PER_REV 800 // pulse/rev
+-#define RAIL_MM_PER_REV 75 // mm/rev
+-#define RAIL_MAX_LENGTH_MM 1200
++#define RAIL_MM_PER_REV 70 // mm/rev, 14 teeth of 5 mm
++#define RAIL_MAX_LENGTH_MM 1300
+ #define STEPPER_MAX_PULSE ((float)RAIL_MAX_LENGTH_MM / RAIL_MM_PER_REV * STEPPER_PULSE_PER_REV)
+ 
+ // Define some steppers and the pins the will use
+-AccelStepper stepper(AccelStepper::DRIVER, 20, 19);
++AccelStepper stepper(AccelStepper::DRIVER, 5, 4); // step, dir. 19 and 20 are this board's USB
+ 
+ bool reach_zero = false;
+ 

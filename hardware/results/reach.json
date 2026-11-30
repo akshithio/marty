@@ -1,0 +1,278 @@
+{
+ "AhaRobot as published": {
+  "lift": [
+   0.227,
+   1.427
+  ],
+  "places_one": 81.9,
+  "places_both": 81.4,
+  "jobs_one": 10,
+  "jobs_both": 10,
+  "jobs": {
+   "pick up off the floor": [
+    true,
+    true,
+    5.0
+   ],
+   "dishwasher rack, pulled out": [
+    true,
+    true,
+    5.0
+   ],
+   "drawer handle": [
+    true,
+    true,
+    0.8
+   ],
+   "bottom of the sink": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, front": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, middle": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, back": [
+    true,
+    true,
+    0.7
+   ],
+   "toaster slot, toaster pulled forward": [
+    false,
+    false,
+    0.0
+   ],
+   "stir a pot": [
+    true,
+    true,
+    3.1
+   ],
+   "pour into a pot": [
+    true,
+    true,
+    0.7
+   ],
+   "back burner": [
+    true,
+    true,
+    1.8
+   ],
+   "microwave over the stove": [
+    false,
+    false,
+    0.0
+   ],
+   "fridge, top shelf": [
+    false,
+    false,
+    0.0
+   ],
+   "cabinet, bottom shelf": [
+    false,
+    false,
+    0.0
+   ],
+   "cabinet, middle shelf": [
+    false,
+    false,
+    0.0
+   ],
+   "cabinet, top shelf": [
+    false,
+    false,
+    0.0
+   ]
+  },
+  "short": {
+   "microwave over the stove": [
+    0,
+    0
+   ],
+   "upper cabinet": [
+    7,
+    7
+   ],
+   "oven, rack in": [
+    50,
+    50
+   ],
+   "fridge shelves": [
+    78,
+    78
+   ],
+   "table": [
+    88,
+    88
+   ],
+   "bed": [
+    75,
+    75
+   ],
+   "bookcase": [
+    73,
+    73
+   ],
+   "top-load washer": [
+    33,
+    33
+   ],
+   "basket on the floor": [
+    100,
+    83
+   ],
+   "door handle, light switch, thermostat": [
+    80,
+    80
+   ],
+   "closet rod and shelf": [
+    0,
+    0
+   ],
+   "tall standing shelf or top of fridge": [
+    0,
+    0
+   ]
+  }
+ },
+ "this one": {
+  "lift": [
+   0.3,
+   1.591
+  ],
+  "places_one": 87.1,
+  "places_both": 85.6,
+  "jobs_one": 14,
+  "jobs_both": 14,
+  "jobs": {
+   "pick up off the floor": [
+    true,
+    true,
+    5.0
+   ],
+   "dishwasher rack, pulled out": [
+    true,
+    true,
+    5.0
+   ],
+   "drawer handle": [
+    true,
+    true,
+    3.3
+   ],
+   "bottom of the sink": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, front": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, middle": [
+    true,
+    true,
+    5.0
+   ],
+   "counter, back": [
+    true,
+    true,
+    3.3
+   ],
+   "toaster slot, toaster pulled forward": [
+    true,
+    true,
+    5.0
+   ],
+   "stir a pot": [
+    true,
+    true,
+    5.0
+   ],
+   "pour into a pot": [
+    true,
+    true,
+    3.3
+   ],
+   "back burner": [
+    true,
+    true,
+    5.0
+   ],
+   "microwave over the stove": [
+    true,
+    true,
+    3.1
+   ],
+   "fridge, top shelf": [
+    true,
+    true,
+    3.0
+   ],
+   "cabinet, bottom shelf": [
+    true,
+    true,
+    3.1
+   ],
+   "cabinet, middle shelf": [
+    false,
+    false,
+    0.0
+   ],
+   "cabinet, top shelf": [
+    false,
+    false,
+    0.0
+   ]
+  },
+  "short": {
+   "floor, open": [
+    100,
+    67
+   ],
+   "upper cabinet": [
+    40,
+    40
+   ],
+   "oven, rack in": [
+    50,
+    50
+   ],
+   "table": [
+    88,
+    88
+   ],
+   "bed": [
+    75,
+    75
+   ],
+   "bookcase": [
+    76,
+    76
+   ],
+   "top-load washer": [
+    33,
+    33
+   ],
+   "basket on the floor": [
+    100,
+    83
+   ],
+   "closet rod and shelf": [
+    0,
+    0
+   ],
+   "tall standing shelf or top of fridge": [
+    0,
+    0
+   ]
+  }
+ }
+}

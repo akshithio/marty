@@ -1,0 +1,860 @@
+{
+ "checks": [
+  {
+   "name": "column, both arms out with 4 kg each while pulling a fridge",
+   "gets": 14.472,
+   "takes": 145.0,
+   "times": 10.0,
+   "least": 3,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "how far the top leans for that",
+   "gets": 3.214,
+   "takes": 15.0,
+   "times": 4.7,
+   "least": 1.5,
+   "ok": true,
+   "unit": "mm"
+  },
+  {
+   "name": "stay, screws through each head bracket",
+   "gets": 57.595,
+   "takes": 600.0,
+   "times": 10.4,
+   "least": 2,
+   "ok": true,
+   "unit": "N each, four M5 in T-nuts by friction"
+  },
+  {
+   "name": "head bracket, its wall",
+   "gets": 1.814,
+   "takes": 15.0,
+   "times": 8.3,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "slowest sway, front to back",
+   "gets": 4.0,
+   "takes": 11.004,
+   "times": 2.8,
+   "least": 1.0,
+   "ok": true,
+   "unit": "Hz"
+  },
+  {
+   "name": "column, the same pull from the side",
+   "gets": 8.658,
+   "takes": 145.0,
+   "times": 16.7,
+   "least": 3,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "how far it leans sideways at 1.4 m",
+   "gets": 3.041,
+   "takes": 15.0,
+   "times": 4.9,
+   "least": 1.5,
+   "ok": true,
+   "unit": "mm"
+  },
+  {
+   "name": "bolts through the bars, sliding",
+   "gets": 239.309,
+   "takes": 600.0,
+   "times": 2.5,
+   "least": 1.5,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "screws in the bars’ ends, sideways pull",
+   "gets": 594.698,
+   "takes": 2200.0,
+   "times": 3.7,
+   "least": 2,
+   "ok": true,
+   "unit": "N each, M5 in the bars’ own 4.2 mm bores, tapped"
+  },
+  {
+   "name": "deck under the column, sideways pull",
+   "gets": 1.359,
+   "takes": 15.0,
+   "times": 11.0,
+   "least": 3,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "slowest sway, side to side",
+   "gets": 3.0,
+   "takes": 5.005,
+   "times": 1.7,
+   "least": 1.0,
+   "ok": true,
+   "unit": "Hz"
+  },
+  {
+   "name": "deck, bending between the wheels",
+   "gets": 1.309,
+   "takes": 15.0,
+   "times": 11.5,
+   "least": 3,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "lift motor, lifting one arm with 4 kg",
+   "gets": 0.977,
+   "takes": 1.5,
+   "times": 1.5,
+   "least": 1.5,
+   "ok": true,
+   "unit": "N m at 257 rpm"
+  },
+  {
+   "name": "lift motor, holding that still",
+   "gets": 0.806,
+   "takes": 1.5,
+   "times": 1.9,
+   "least": 1.5,
+   "ok": true,
+   "unit": "N m at half current"
+  },
+  {
+   "name": "belt",
+   "gets": 187.713,
+   "takes": 720.0,
+   "times": 3.8,
+   "least": 2,
+   "ok": true,
+   "unit": "N, 5M 15 mm glass cord belt breaks at about 2200 N, works at a third"
+  },
+  {
+   "name": "belt teeth on the pulley",
+   "gets": 87.713,
+   "takes": 280.0,
+   "times": 3.2,
+   "least": 2,
+   "ok": true,
+   "unit": "N, 40 N a tooth, half the teeth in mesh"
+  },
+  {
+   "name": "lift motor’s shaft, bent by the belt",
+   "gets": 80.134,
+   "takes": 250.0,
+   "times": 3.1,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "lift motor’s front bearing, turns before it wears out",
+   "gets": 20000000.0,
+   "takes": 873211814.605,
+   "times": 43.7,
+   "least": 5,
+   "ok": true,
+   "unit": "turns, 20 million is 2,000 hours of lifting"
+  },
+  {
+   "name": "idler bolt, held at both ends",
+   "gets": 230.708,
+   "takes": 640.0,
+   "times": 2.8,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "idler bracket, its block",
+   "gets": 1.926,
+   "takes": 15.0,
+   "times": 7.8,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa, held for months"
+  },
+  {
+   "name": "idler bracket, the lip over the bar",
+   "gets": 5.265,
+   "takes": 15.0,
+   "times": 2.8,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa, held for months"
+  },
+  {
+   "name": "idler bracket, its cheeks",
+   "gets": 1.081,
+   "takes": 15.0,
+   "times": 13.9,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa, held for months"
+  },
+  {
+   "name": "idler bracket’s screws, twisted by the belt",
+   "gets": 237.781,
+   "takes": 1000.0,
+   "times": 4.2,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "idler bracket’s screws, tipped by the belt",
+   "gets": 191.255,
+   "takes": 1000.0,
+   "times": 5.2,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "motor bracket’s screws",
+   "gets": 252.548,
+   "takes": 1000.0,
+   "times": 4.0,
+   "least": 2,
+   "ok": true,
+   "unit": "N each, M4 through the deck"
+  },
+  {
+   "name": "rail blocks, arm out and full",
+   "gets": 418.183,
+   "takes": 3793.333,
+   "times": 9.1,
+   "least": 3,
+   "ok": true,
+   "unit": "N, a 15 mm block is rated 11.4 kN"
+  },
+  {
+   "name": "rail screws, M4 every 120 mm",
+   "gets": 164.092,
+   "takes": 1500.0,
+   "times": 9.1,
+   "least": 3,
+   "ok": true,
+   "unit": "N"
+  },
+  {
+   "name": "carriage plate",
+   "gets": 4.372,
+   "takes": 15.0,
+   "times": 3.4,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa, across its pockets"
+  },
+  {
+   "name": "arm nuts, pressed into the wood",
+   "gets": 3.715,
+   "takes": 12.0,
+   "times": 3.2,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "axle in its block, wheel bump",
+   "gets": 3.276,
+   "takes": 21.0,
+   "times": 6.4,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "axle block, standing still",
+   "gets": 1.638,
+   "takes": 15.0,
+   "times": 9.2,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa, held for months"
+  },
+  {
+   "name": "axle block screws, wheel bump",
+   "gets": 291.234,
+   "takes": 4000.0,
+   "times": 13.7,
+   "least": 3,
+   "ok": true,
+   "unit": "N each, M6"
+  },
+  {
+   "name": "axle flat against the motor’s turning force",
+   "gets": 10.101,
+   "takes": 21.0,
+   "times": 2.1,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa at 10 N m"
+  },
+  {
+   "name": "casters",
+   "gets": 264.87,
+   "takes": 1223.75,
+   "times": 4.6,
+   "least": 1.5,
+   "ok": true,
+   "unit": "N, rated 275 lb each"
+  },
+  {
+   "name": "wheel motors, up a 1 in 12 ramp",
+   "gets": 3.179,
+   "takes": 5.2,
+   "times": 1.6,
+   "least": 1.5,
+   "ok": true,
+   "unit": "N m each at 10 A"
+  },
+  {
+   "name": "grip, up a 1 in 12 ramp",
+   "gets": 77.072,
+   "takes": 153.036,
+   "times": 2.0,
+   "least": 1.3,
+   "ok": true,
+   "unit": "N"
+  },
+  {
+   "name": "wrist pinion tooth, at the most torque allowed",
+   "gets": 18.709,
+   "takes": 42.0,
+   "times": 2.2,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "wrist pinion tooth, holding",
+   "gets": 13.364,
+   "takes": 15.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "gear hub, four M3 screws",
+   "gets": 294.0,
+   "takes": 1500.0,
+   "times": 5.1,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "gear’s hub, twisted by both servos",
+   "gets": 6.997,
+   "takes": 14.0,
+   "times": 2.0,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa between its layers"
+  },
+  {
+   "name": "wrist servo, 3 kg at the fingertips",
+   "gets": 1.53,
+   "takes": 2.058,
+   "times": 1.3,
+   "least": 1.2,
+   "ok": true,
+   "unit": "N m each, for a second or two"
+  },
+  {
+   "name": "servo cover screws, at the most torque allowed",
+   "gets": 193.765,
+   "takes": 600.0,
+   "times": 3.1,
+   "least": 2,
+   "ok": true,
+   "unit": "N each, 5 M3, 11 mm into printed posts or through to a nut"
+  },
+  {
+   "name": "wrist bracket, 3 kg at the fingertips",
+   "gets": 8.583,
+   "takes": 15.0,
+   "times": 1.7,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "servo cover, 3 kg at the fingertips",
+   "gets": 8.23,
+   "takes": 15.0,
+   "times": 1.8,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "cover posts, 3 kg at the fingertips",
+   "gets": 6.649,
+   "takes": 15.0,
+   "times": 2.3,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "a pinion pushed away from the gear, 3 kg at the fingertips",
+   "gets": 0.369,
+   "takes": 0.865,
+   "times": 2.3,
+   "least": 1.5,
+   "ok": true,
+   "unit": "mm before only one tooth at a time carries"
+  },
+  {
+   "name": "wrist bracket, both servos at the most torque allowed",
+   "gets": 11.547,
+   "takes": 42.0,
+   "times": 3.6,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "servo cover, both servos at the most torque allowed",
+   "gets": 11.073,
+   "takes": 42.0,
+   "times": 3.8,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "cover posts, bending",
+   "gets": 8.945,
+   "takes": 42.0,
+   "times": 4.7,
+   "least": 2,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "cover posts, bending while holding",
+   "gets": 6.389,
+   "takes": 15.0,
+   "times": 2.3,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "a pinion pushed away from the gear, both servos at the most torque allowed",
+   "gets": 0.497,
+   "takes": 0.865,
+   "times": 1.7,
+   "least": 1.5,
+   "ok": true,
+   "unit": "mm before only one tooth at a time carries"
+  },
+  {
+   "name": "a pinion pushed into the gear, both servos at the most torque allowed",
+   "gets": 0.136,
+   "takes": 0.275,
+   "times": 2.0,
+   "least": 1.5,
+   "ok": true,
+   "unit": "mm, the gap between their teeth"
+  },
+  {
+   "name": "screw: three bars together, 6 M5x65 in a thin nut",
+   "gets": 5.0,
+   "takes": [
+    2.7,
+    6.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: rail to bar, 26 M4x14 in a T-nut",
+   "gets": 4.3,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: column to deck, 6 M5x40 in the bar’s own bore, tapped",
+   "gets": 16.2,
+   "takes": [
+    10.0,
+    20.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: axle block, 8 M6x80 in a nut",
+   "gets": 7.1,
+   "takes": [
+    5.0,
+    12.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: caster, 8 M6x35 in a nut",
+   "gets": 6.8,
+   "takes": [
+    5.0,
+    8.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: motor bracket to deck, 8 M4x35 in a nut",
+   "gets": 7.4,
+   "takes": [
+    3.2,
+    12.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: carriage to block, 16 M4x25 in the block",
+   "gets": 3.7,
+   "takes": [
+    3.0,
+    5.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: arm to carriage, 12 M5x35 in a nut glued in the wood",
+   "gets": 4.2,
+   "takes": [
+    4.0,
+    4.5
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: belt clamp, 8 M4x35 in a nut glued in the wood",
+   "gets": 3.7,
+   "takes": [
+    3.2,
+    7.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: idler, 2 M5x40 in a lock nut",
+   "gets": 6.0,
+   "takes": [
+    5.0,
+    12.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: idler bracket, 4 M5x40 in a T-nut",
+   "gets": 6.0,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: idler jack, 2 M5x25 in a nut in the print",
+   "gets": 18.0,
+   "takes": [
+    4.0,
+    25.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: foot cheek, 8 M5x16 in a T-nut",
+   "gets": 4.1,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: head bracket to stay, 8 M5x10 in a T-nut",
+   "gets": 5.0,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: head bracket to bars, 6 M5x12 in a T-nut",
+   "gets": 5.0,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: panel, 8 M5x16 in a T-nut",
+   "gets": 4.1,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: stop shelf, 2 M5x12 in a T-nut",
+   "gets": 5.0,
+   "takes": [
+    2.0,
+    6.1
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: camera mast, 2 M5x16 in the bar’s own bore, tapped",
+   "gets": 10.0,
+   "takes": [
+    8.0,
+    20.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: bottom switch, 4 M3x20 in a nut",
+   "gets": 4.7,
+   "takes": [
+    2.4,
+    8.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: gear hub, 8 M3x45 in a nut in the gear",
+   "gets": 2.9,
+   "takes": [
+    2.4,
+    6.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: pinion, 16 M3x20 in the servo’s horn",
+   "gets": 2.4,
+   "takes": [
+    2.0,
+    2.5
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: servo cover, 8 M3x16 in a printed post",
+   "gets": 11.0,
+   "takes": [
+    7.0,
+    12.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: cover, from the wall, 2 M3x35 in a nut in the cover",
+   "gets": 2.4,
+   "takes": [
+    2.4,
+    3.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: servo to cover, 16 M2x6 in the servo",
+   "gets": 3.2,
+   "takes": [
+    3.0,
+    4.5
+   ],
+   "ok": true
+  },
+  {
+   "name": "screw: hand camera, 4 M3x8 in a brass insert",
+   "gets": 3.0,
+   "takes": [
+    2.5,
+    4.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "shoulder horns’ screws, 3 kg straight out",
+   "gets": 42.301,
+   "takes": 1500.0,
+   "times": 35.5,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "their shoulder mount, 3 kg straight out",
+   "gets": 24.779,
+   "takes": 42.0,
+   "times": 1.7,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, for minutes"
+  },
+  {
+   "name": "their shoulder mount, 3 kg straight out, held for hours",
+   "gets": 24.779,
+   "takes": 15.0,
+   "times": 0.6,
+   "least": 1.0,
+   "ok": false,
+   "unit": "MPa"
+  },
+  {
+   "name": "elbow horns’ screws, 3 kg straight out",
+   "gets": 23.228,
+   "takes": 1500.0,
+   "times": 64.6,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "their elbow mount, 3 kg straight out",
+   "gets": 12.75,
+   "takes": 42.0,
+   "times": 3.3,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, for minutes"
+  },
+  {
+   "name": "their elbow mount, 3 kg straight out, held for hours",
+   "gets": 12.75,
+   "takes": 15.0,
+   "times": 1.2,
+   "least": 1.0,
+   "ok": true,
+   "unit": "MPa"
+  },
+  {
+   "name": "wrist yaw’s thrust bearing, 3 kg straight out",
+   "gets": 443.229,
+   "takes": 46500.0,
+   "times": 104.9,
+   "least": 3,
+   "ok": true,
+   "unit": "N, an AXK2035 standing still"
+  },
+  {
+   "name": "its washer, pressed into the print",
+   "gets": 2.736,
+   "takes": 15.0,
+   "times": 5.5,
+   "least": 1.5,
+   "ok": true,
+   "unit": "MPa, held for hours"
+  },
+  {
+   "name": "wrist yaw horn’s screws, the same",
+   "gets": 148.035,
+   "takes": 1500.0,
+   "times": 10.1,
+   "least": 2,
+   "ok": true,
+   "unit": "N each"
+  },
+  {
+   "name": "holding a 1 kg thing level in one hand, steady",
+   "gets": 1.0,
+   "takes": 2.93,
+   "times": 2.9,
+   "least": 1.0,
+   "ok": true,
+   "unit": "kg"
+  },
+  {
+   "name": "pulling a fridge open, arm nearly straight, base pulling",
+   "gets": 41.8,
+   "takes": 55.0,
+   "times": 1.3,
+   "least": 1.0,
+   "ok": true,
+   "unit": "N for a second or two, a typical pose gives less, see hands"
+  },
+  {
+   "name": "pulling an oven open, arm nearly straight, base pulling",
+   "gets": 48.6,
+   "takes": 55.0,
+   "times": 1.1,
+   "least": 1.0,
+   "ok": true,
+   "unit": "N for a second or two, a typical pose gives less, see hands"
+  }
+ ],
+ "hands": {
+  "as published": {
+   "hold_kg": 0.61,
+   "pull_N": 26,
+   "pull_best_N": 41
+  },
+  "with the wrist gear": {
+   "hold_kg": 2.93,
+   "pull_N": 27,
+   "pull_best_N": 44
+  },
+  "with the wrist gear, at Feetech’s rating": {
+   "hold_kg": 1.9,
+   "pull_N": 18,
+   "pull_best_N": 29
+  },
+  "with the wrist gear, for a second or two": {
+   "hold_kg": 4.16,
+   "pull_N": 33,
+   "pull_best_N": 55
+  },
+  "hand pointing down, with the gear": {
+   "hold_kg": 20.0,
+   "note": "the wrist is not what limits it there"
+  },
+  "lift": {
+   "most_kg": 4.2
+  }
+ },
+ "joints": {
+  "shoulder": {
+   "out_m": 0.758,
+   "bend_Nm": 28.5,
+   "weight_N": 45.7,
+   "horns": 4,
+   "sideways_on_one_shaft_N": 169,
+   "mount_MPa": 24.8,
+   "kg_held_for_hours": 1.49
+  },
+  "elbow": {
+   "out_m": 0.46,
+   "bend_Nm": 15.6,
+   "weight_N": 38.3,
+   "horns": 4,
+   "sideways_on_one_shaft_N": 92,
+   "mount_MPa": 12.8,
+   "kg_held_for_hours": 3.61
+  },
+  "wrist yaw": {
+   "out_m": 0.195,
+   "bend_Nm": 6.1,
+   "weight_N": 34.5,
+   "pull_on_its_shaft_N": 478
+  }
+ }
+}

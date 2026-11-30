@@ -1,0 +1,16 @@
+{
+ "robot": 1642.89,
+ "computer": 129.95,
+ "total": 1772.84,
+ "by_group": {
+  "Arms": 652.02,
+  "Frame and lift": 501.88,
+  "Drive": 202.94,
+  "Power": 201.05,
+  "Shipping": 85.0,
+  "Computer": 129.95
+ },
+ "robot_read_on_the_page": 1278.89,
+ "robot_read_in_a_listing": 37.0,
+ "robot_estimated": 327.0
+}

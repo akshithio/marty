@@ -1,0 +1,364 @@
+{
+ "pieces": [
+  {
+   "piece": "deck",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    616.0,
+    577.8
+   ],
+   "grain_along": 577.8,
+   "kg": 2.35
+  },
+  {
+   "piece": "column-front",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    200.0,
+    1505.0
+   ],
+   "grain_along": 1505.0,
+   "kg": 2.15
+  },
+  {
+   "piece": "column-back",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    200.0,
+    1505.0
+   ],
+   "grain_along": 1505.0,
+   "kg": 2.14
+  },
+  {
+   "piece": "carriage-panel",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    423.7,
+    415.0
+   ],
+   "grain_along": 423.7,
+   "kg": 1.59
+  },
+  {
+   "piece": "column-side",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    116.2,
+    1505.0
+   ],
+   "grain_along": 1505.0,
+   "kg": 1.25
+  },
+  {
+   "piece": "column-side-r",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    116.2,
+    1505.0
+   ],
+   "grain_along": 1505.0,
+   "kg": 1.25
+  },
+  {
+   "piece": "long-brace",
+   "count": 2,
+   "layers": 1,
+   "mm": [
+    438.0,
+    250.0
+   ],
+   "grain_along": 250.0,
+   "kg": 1.1
+  },
+  {
+   "piece": "lid",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    165.0,
+    200.0
+   ],
+   "grain_along": 200.0,
+   "kg": 0.23
+  },
+  {
+   "piece": "camera-post",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    60,
+    500
+   ],
+   "grain_along": 500.0,
+   "kg": 0.21
+  },
+  {
+   "piece": "inner-rail",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    616.0,
+    48.0
+   ],
+   "grain_along": 616.0,
+   "kg": 0.83
+  },
+  {
+   "piece": "outer-rail",
+   "count": 2,
+   "layers": 1,
+   "mm": [
+    580.0,
+    48.0
+   ],
+   "grain_along": 580.0,
+   "kg": 0.39
+  },
+  {
+   "piece": "rib",
+   "count": 4,
+   "layers": 2,
+   "mm": [
+    410.0,
+    48.0
+   ],
+   "grain_along": 410.0,
+   "kg": 1.12
+  },
+  {
+   "piece": "inner-strip",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    423.0,
+    23.8
+   ],
+   "grain_along": 423.0,
+   "kg": 0.29
+  },
+  {
+   "piece": "rib-strip",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    362.0,
+    23.8
+   ],
+   "grain_along": 362.0,
+   "kg": 0.12
+  },
+  {
+   "piece": "middle-strip",
+   "count": 4,
+   "layers": 2,
+   "mm": [
+    336.0,
+    23.8
+   ],
+   "grain_along": 336.0,
+   "kg": 0.46
+  },
+  {
+   "piece": "foot-block-back",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    211.8,
+    23.8
+   ],
+   "grain_along": 211.8,
+   "kg": 0.14
+  },
+  {
+   "piece": "foot-block-front",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    206.4,
+    23.8
+   ],
+   "grain_along": 206.4,
+   "kg": 0.14
+  },
+  {
+   "piece": "cheek",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    106.0,
+    46.0
+   ],
+   "grain_along": 106.0,
+   "kg": 0.06
+  },
+  {
+   "piece": "cheek-r",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    106.0,
+    46.0
+   ],
+   "grain_along": 106.0,
+   "kg": 0.03
+  },
+  {
+   "piece": "chain-cleat",
+   "count": 1,
+   "layers": 1,
+   "mm": [
+    70,
+    60
+   ],
+   "grain_along": null,
+   "kg": 0.03
+  },
+  {
+   "piece": "bottom-stop",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    80.0,
+    38.6
+   ],
+   "grain_along": 80.0,
+   "kg": 0.04
+  },
+  {
+   "piece": "column-strip-front",
+   "count": 1,
+   "layers": 2,
+   "mm": [
+    128.2,
+    23.8
+   ],
+   "grain_along": 128.2,
+   "kg": 0.04
+  },
+  {
+   "piece": "column-strip",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    116.2,
+    23.8
+   ],
+   "grain_along": 116.2,
+   "kg": 0.08
+  },
+  {
+   "piece": "tie",
+   "count": 4,
+   "layers": 2,
+   "mm": [
+    48.2,
+    48.0
+   ],
+   "grain_along": 48.2,
+   "kg": 0.13
+  },
+  {
+   "piece": "bump-block",
+   "count": 2,
+   "layers": 2,
+   "mm": [
+    32,
+    40
+   ],
+   "grain_along": null,
+   "kg": 0.04
+  },
+  {
+   "piece": "corner",
+   "count": 4,
+   "layers": 2,
+   "mm": [
+    23.8,
+    23.8
+   ],
+   "grain_along": null,
+   "kg": 0.03
+  }
+ ],
+ "sizes_mm": {
+  "long": 618,
+  "wide": 578,
+  "tall": 1647,
+  "camera_post_above_shoulders": 440,
+  "deck_top": 83.9,
+  "under": 24.0,
+  "wheelbase": 520.0,
+  "wheels_apart": 509.4,
+  "shoulders_low": 470.0,
+  "shoulders_high": 1660.0,
+  "shoulders_apart": 280.0,
+  "shoulders_behind_front": 98.0,
+  "column": [
+   140.0,
+   200.0,
+   1505.0
+  ],
+  "lift_mm_s": [
+   110.0,
+   95.0
+  ]
+ },
+ "sheet_mm": [
+  2438.0,
+  1219.0
+ ],
+ "used_mm": 2340,
+ "counts": {
+  "1115-510008-00": 1,
+  "12 V converter": 1,
+  "1310-0016-4008": 4,
+  "1600-0722-0008": 5,
+  "3302-4008-0014": 1,
+  "3308-0008-1000": 2,
+  "3606-0000-0096": 4,
+  "5 V converter": 1,
+  "5204-8002-0027": 4,
+  "5304-8002-0139": 1,
+  "HGH15CA": 4,
+  "HGR15": 2,
+  "M4x12": 16,
+  "M4x30": 55,
+  "M5x35": 10,
+  "arm": 2,
+  "battery": 1,
+  "brake resistor": 1,
+  "brick": 4,
+  "cable chain": 3,
+  "corner brace": 1,
+  "foam": 1,
+  "fuses": 1,
+  "motor driver 0": 1,
+  "motor driver 1": 1,
+  "motor driver 2": 1,
+  "motor driver 3": 1,
+  "motor driver 4": 1,
+  "motor driver 5": 1,
+  "pi": 1,
+  "pico board": 1,
+  "plywood": 46,
+  "rubber foot": 4,
+  "spacer 8 x 20": 4,
+  "strap": 2,
+  "tee nut M4": 19,
+  "tee nut M5": 10,
+  "usb hub": 1,
+  "washer M4 11 mm": 16,
+  "washer M4 8 mm": 20,
+  "weight 1 lb": 1,
+  "wood screw 32": 177,
+  "wood screw 44": 4,
+  "wood screw 50": 24
+ }
+}

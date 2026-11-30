@@ -1,0 +1,28 @@
+{
+ "parts": 513,
+ "positions": 76,
+ "overlaps": 0,
+ "found": {},
+ "touches_where_theirs_does": {
+  "pitch -90 roll 90": [
+   16925,
+   21712
+  ],
+  "pitch -75 roll 90": [
+   9910,
+   16738
+  ],
+  "pitch -60 roll 90": [
+   4260,
+   8312
+  ],
+  "pitch -45 roll 90": [
+   1191,
+   2507
+  ],
+  "pitch -30 roll 90": [
+   86,
+   175
+  ]
+ }
+}

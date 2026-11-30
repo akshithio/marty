@@ -1,0 +1,12 @@
+base: 0.724 kg, middle [ -36.5   -0.  -131.6]
+head: 0.892 kg, middle [  0.2   0.  -35. ]
+upper: 0.432 kg, middle [104.3   7.3   0.2]
+crank: 0.176 kg, middle [  5.3 -37.7  -1.1]
+link: 0.121 kg, middle [150.  -24.2  -0. ]
+fore: 0.238 kg, middle [ 71.8 -10.   17. ]
+roll: 0.284 kg, middle [154.4   2.3   0. ]
+cradle: 0.169 kg, middle [ 1.   6.5 -6.1]
+hand: 0.217 kg, middle [53.3 -4.2 -0.4]
+finger l: 0.044 kg, middle [80.   7.5  3.5]
+finger r: 0.051 kg, middle [73.3 -9.3  7.1]
+moving up and down 1.73 kg, the whole arm 3.35 kg

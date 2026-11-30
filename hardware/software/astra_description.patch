@@ -1,0 +1,40 @@
+diff --git a/urdf/astra_description_rel.urdf b/urdf/astra_description_rel.urdf
+index 5173085..74ca3e5 100644
+--- a/urdf/astra_description_rel.urdf
++++ b/urdf/astra_description_rel.urdf
+@@ -85,7 +85,7 @@
+     name="joint_r1"
+     type="prismatic">
+     <origin
+-      xyz="-0.0405 -0.065 0.227"
++      xyz="-0.0200 -0.065 0.3005"
+       rpy="0 0 -1.5708" />
+     <parent
+       link="base_link" />
+@@ -95,7 +95,7 @@
+       xyz="0 0 1" />
+     <limit
+       lower="0"
+-      upper="1.2"
++      upper="1.29"
+       effort="0"
+       velocity="0" />
+   </joint>
+@@ -608,7 +608,7 @@
+     name="joint_l1"
+     type="prismatic">
+     <origin
+-      xyz="-0.0405 0.065 0.227"
++      xyz="-0.0200 0.065 0.3005"
+       rpy="0 0 1.5708" />
+     <parent
+       link="base_link" />
+@@ -618,7 +618,7 @@
+       xyz="0 0 1" />
+     <limit
+       lower="0"
+-      upper="1.2"
++      upper="1.29"
+       effort="0"
+       velocity="0" />
+   </joint>

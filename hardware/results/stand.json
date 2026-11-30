@@ -1,0 +1,142 @@
+{
+ "kg": 53.2,
+ "bricks": 8,
+ "on_drive_wheels_kg": [
+  30.7,
+  26.6
+ ],
+ "checks": [
+  {
+   "name": "opening a stiff door at 1.05 m",
+   "got": 98.8,
+   "need": 74.8,
+   "ok": true
+  },
+  {
+   "name": "pushing a stiff door at 1.05 m",
+   "got": 109.3,
+   "need": 74.8,
+   "ok": true
+  },
+  {
+   "name": "opening a fridge at 1.4 m",
+   "got": 74.1,
+   "need": 45.5,
+   "ok": true
+  },
+  {
+   "name": "shoved forward at 1.5 m, arms folded and up",
+   "got": 72.9,
+   "need": 67.8,
+   "ok": true
+  },
+  {
+   "name": "shoved back at 1.5 m, arms folded and up",
+   "got": 72.8,
+   "need": 67.8,
+   "ok": true
+  },
+  {
+   "name": "shoved left at 1.5 m, arms folded and up",
+   "got": 71.9,
+   "need": 67.8,
+   "ok": true
+  },
+  {
+   "name": "shoved right at 1.5 m, arms folded and up",
+   "got": 72.1,
+   "need": 67.8,
+   "ok": true
+  },
+  {
+   "name": "holding 2 kg in each hand at full reach, pushed forward at that height",
+   "got": 65.0,
+   "need": 10.0,
+   "ok": true
+  },
+  {
+   "name": "carrying 4 kg in each hand at full reach, pushed forward at that height",
+   "got": 40.8,
+   "need": 10.0,
+   "ok": true
+  },
+  {
+   "name": "holding 1.5 kg in each hand at full reach, high up",
+   "got": 49.2,
+   "need": 10.0,
+   "ok": true
+  },
+  {
+   "name": "both arms left with 1 kg each, pushed left",
+   "got": 88.0,
+   "need": 10.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 0 degrees round, arms up and folded",
+   "got": 121.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 45 degrees round, arms up and folded",
+   "got": 147.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 90 degrees round, arms up and folded",
+   "got": 115.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 135 degrees round, arms up and folded",
+   "got": 127.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 180 degrees round, arms up and folded",
+   "got": 121.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 225 degrees round, arms up and folded",
+   "got": 128.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 270 degrees round, arms up and folded",
+   "got": 116.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor, 315 degrees round, arms up and folded",
+   "got": 147.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "10 degree floor facing down, hands 0.4 m out with 1 kg each",
+   "got": 97.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "5 degree floor facing down, hands 0.6 m out with 2 kg each",
+   "got": 96.0,
+   "need": 0.0,
+   "ok": true
+  },
+  {
+   "name": "stopping at 1 m/s each second, hands 0.4 m out with 1 kg each",
+   "got": 131.0,
+   "need": 0.0,
+   "ok": true
+  }
+ ]
+}

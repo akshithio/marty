@@ -1,0 +1,57 @@
+every part here is stiff and no tooth has play. How far the arm bends and how much play it has are in check_strength
+LIFTING 1 kg, the arm 1 times as heavy as drawn: up 0.45 m at 0.15 m/s, then straight out and held
+  shares of what the servos are set to: up turn 0%, lift 39%, elbow 33%, roll 0%, bend 24%, hand 0%; out turn 0%, lift 35%, elbow 42%, roll 0%, bend 26%, hand 1%
+  holding it out, shares of the rating: turn 0%, lift 64%, elbow 50%, roll 0%, bend 44%, hand 1%
+  ok   off the straight line at the worst moment: 0.104 mm (at most 12)
+  ok   off the target when it stops: 0.0265 mm (at most 2)
+  ok   off the target at full stretch: 0.0164 mm (at most 2)
+  ok   most of a rating used at full stretch: 0.644 of 1 (at most 1)
+LIFTING 2 kg, the arm 1 times as heavy as drawn: up 0.45 m at 0.15 m/s, then straight out and held
+  shares of what the servos are set to: up turn 0%, lift 53%, elbow 53%, roll 0%, bend 41%, hand 0%; out turn 0%, lift 49%, elbow 61%, roll 0%, bend 43%, hand 5%
+  holding it out, shares of the rating: turn 0%, lift 93%, elbow 83%, roll 0%, bend 72%, hand 1%
+  ok   off the straight line at the worst moment: 0.161 mm (at most 12)
+  ok   off the target when it stops: 0.0317 mm (at most 2)
+  ok   off the target at full stretch: 0.0164 mm (at most 2)
+  ok   most of a rating used at full stretch: 0.926 of 1 (at most 1)
+LIFTING 2 kg, the arm 1.15 times as heavy as drawn: up 0.45 m at 0.15 m/s, then straight out and held
+  shares of what the servos are set to: up turn 0%, lift 55%, elbow 55%, roll 0%, bend 42%, hand 5%; out turn 0%, lift 52%, elbow 63%, roll 0%, bend 43%, hand 1%
+  holding it out, shares of the rating: turn 0%, lift 89%, elbow 86%, roll 0%, bend 82%, hand 1%
+  ok   off the straight line at the worst moment: 0.156 mm (at most 12)
+  ok   off the target when it stops: 0.033 mm (at most 2)
+  ok   off the target at full stretch: 0.0168 mm (at most 2)
+  ok   most of a rating used at full stretch: 0.887 of 1 (at most 1)
+FASTEST STRAIGHT MOVES with 1 kg, 6 mm off the line allowed
+  up: 0.21 m/s at its fastest point, 0.35 m in 2.5 s, 0.1 mm off the line
+  ok   fastest up: 0.21 m/s (at least 0.15)
+  out: 0.21 m/s at its fastest point, 0.28 m in 2.0 s, 0.1 mm off the line
+  ok   fastest out: 0.21 m/s (at least 0.15)
+  sideways: 0.36 m/s at its fastest point, 0.35 m in 1.5 s, 0.3 mm off the line
+  ok   fastest sideways: 0.36 m/s (at least 0.15)
+DRAWER that needs 14.6 N, pulled 0.28 m at 0.15 m/s: shares of what the servos are set to turn 0%, lift 34%, elbow 43%, roll 0%, bend 10%, hand 5%
+  ok   the drawer came out: 280 mm (at least 270)
+  ok   most of what a servo is set to: 0.434 of 1 (at most 0.9)
+DRAWER that needs 26.9 N, pulled 0.28 m at 0.15 m/s: shares of what the servos are set to turn 0%, lift 39%, elbow 47%, roll 5%, bend 10%, hand 5%
+  ok   the drawer came out: 280 mm (at least 270)
+  ok   most of what a servo is set to: 0.467 of 1 (at most 0.9)
+DOOR with a seal that takes 13.2 N at its handle: shares of what the servos are set to turn 3%, lift 24%, elbow 36%, roll 5%, bend 13%, hand 6%
+  ok   the door opened: 25 deg (at least 23)
+  ok   most of what a servo is set to: 0.356 of 1 (at most 1)
+DOOR with a seal that takes 41.8 N at its handle: shares of what the servos are set to turn 5%, lift 41%, elbow 55%, roll 10%, bend 13%, hand 6%
+  ok   the door opened: 25 deg (at least 23)
+  ok   most of what a servo is set to: 0.547 of 1 (at most 1)
+DOOR with a seal that takes 54.5 N at its handle: shares of what the servos are set to turn 5%, lift 46%, elbow 62%, roll 12%, bend 13%, hand 6%
+  ok   the door opened: 25 deg (at least 23)
+  ok   most of what a servo is set to: 0.62 of 1 (at most 1)
+DOOR with a seal that takes 68.8 N at its handle: shares of what the servos are set to turn 6%, lift 54%, elbow 70%, roll 15%, bend 13%, hand 6%
+  ok   the door opened: 25 deg (at least 23)
+  ok   most of what a servo is set to: 0.698 of 1 (at most 1)
+  ok   pushed sideways with 20 N for half a second, the servos alone give: 5.27 mm (at most 15)
+  ok   pushed down with 20 N for half a second, the servos alone give: 1.08 mm (at most 15)
+  ok   pushed backward with 20 N for half a second, the servos alone give: 0.299 mm (at most 15)
+POWER OFF, straight out with 0 kg: the hand takes 0.93 s to drop 0.30 m and reaches 0.86 m/s
+POWER OFF, straight out with 1 kg: the hand takes 0.58 s to drop 0.30 m and reaches 1.32 m/s
+POWER OFF, straight out with 2 kg: the hand takes 0.48 s to drop 0.30 m and reaches 1.55 m/s
+  ok   power off with 2 kg, the hand reaches: 1.55 m/s (at most 2.5)
+LINK BROKEN, the forearm hangs free, straight out with 0 kg: the hand drops 281 mm in 1.6 s, 2.78 m/s at most
+LINK BROKEN, the forearm hangs free, straight out with 2 kg: the hand drops 190 mm in 1.6 s, 2.43 m/s at most
+31 checks, 0 failed

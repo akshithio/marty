@@ -1,0 +1,134 @@
+taken as given: plywood 11.9 mm thick, 7000 MPa stiff along the face grain and 5000 across it, breaking at 25 MPa, glue at 1 MPa, the motor shaft at 450 MPa, the outer wheel bearings within 0.1 mm of the shaft's line
+THE WHOLE BASE AS MESHED PANELS, with two Maker Arms, 2 kg in each hand, arms straight out 0.6 m, shoulders at 1660 mm
+  3345 points, 6436 triangles, 49.2 kg, on the wheels fl 165, fr 165, rl 77, rr 77 N
+  standing: highest stress 4.7 MPa in the carriage panel; shoulders move 0.0 mm; wheels carry fl 165, fr 165, rl 77, rr 77 N
+  shoved forward 120 N at the shoulders: highest stress 5.2 MPa in the carriage panel; shoulders move 5.9 mm; wheels carry fl 356, fr 356, rl -115, rr -115 N
+  shoved back: highest stress 4.5 MPa in the carriage panel; shoulders move 5.9 mm; wheels carry fl -27, fr -27, rl 269, rr 269 N
+  shoved sideways: highest stress 5.3 MPa in the carriage panel; shoulders move 6.7 mm; wheels carry fl 382, fr -53, rl 251, rr -97 N
+  a front wheel hits a strip: highest stress 6.8 MPa in the carriage panel; shoulders move 27.9 mm; wheels carry fl 382, fr -53, rl 251, rr -97 N
+  the same, shoved sideways until the wheel slides: highest stress 7.1 MPa in the carriage panel; shoulders move 28.0 mm; wheels carry fl 382, fr -53, rl 251, rr -97 N
+  pulling a door twice as hard as the stiffest, 1.05 m up: highest stress 2.3 MPa in the carriage panel
+  stresses below are divided by 1.6 where the load lasts only seconds
+  ok   carriage panel, stress (standing, at [ 134.  -84. 1588.]): 4.74 MPa, limit 25, margin 5.3x (need 1.5x)
+  ok   deck, stress (the same, shoved sideways until the wheel slides, at [224.  94.  78.]): 3.3 MPa, limit 25, margin 7.6x (need 1.5x)
+  ok   outer rail l, stress (the same, shoved sideways until the wheel slides, at [205. 283.  78.]): 3.21 MPa, limit 25, margin 7.8x (need 1.5x)
+  ok   rib 2, stress (the same, shoved sideways until the wheel slides, at [224.  81.  24.]): 3.13 MPa, limit 25, margin 8.0x (need 1.5x)
+  ok   inner rail l, stress (the same, shoved sideways until the wheel slides, at [182. 217.  24.]): 2.56 MPa, limit 25, margin 9.8x (need 1.5x)
+  ok   glue, rib 2 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.555 MPa, limit 1, margin 1.8x (need 1.5x)
+  ok   glue, rib 3 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.531 MPa, limit 1, margin 1.9x (need 1.5x)
+  ok   glue, inner rail l to the deck, at the wheels, pulled and pried open (a front wheel hits a strip): 0.512 MPa, limit 1, margin 2.0x (need 1.5x)
+  ok   glue, rib 3 to the deck, pulled and pried open (the same, shoved sideways until the wheel slides): 0.482 MPa, limit 1, margin 2.1x (need 1.5x)
+  ok   glue, rib 1 to the deck, pulled and pried open (shoved sideways): 0.45 MPa, limit 1, margin 2.2x (need 1.5x)
+  ok   glue, front tie l to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.448 MPa, limit 1, margin 2.2x (need 1.5x)
+  ok   glue, rib 0 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.443 MPa, limit 1, margin 2.3x (need 1.5x)
+  ok   glue, long brace l to the deck, pulled and pried open (the same, shoved sideways until the wheel slides): 0.394 MPa, limit 1, margin 2.5x (need 1.5x)
+  ok   glue, rib 2 to the deck, past its strip, sliding (a front wheel hits a strip): 0.277 MPa, limit 2, margin 7.2x (need 1.5x)
+  ok   shoulders at 1450 mm move under 50 N fore and aft: 1.91 mm, limit 3.5, margin 1.8x (need 1.0x)
+  ok   shoulders at 1450 mm move under 50 N sideways: 2.15 mm, limit 3.5, margin 1.6x (need 1.0x)
+  at 1450 mm it shakes at, Hz: [ 5.4  5.7 19.2 20.4]
+  ok   slowest shake with the arms out and loaded at 1450 mm: 5.45 Hz, limit 4, margin 1.4x (need 1.0x)
+  ok   shoulders at 1660 mm move under 50 N fore and aft: 2.48 mm, limit 3.5, margin 1.4x (need 1.0x)
+  ok   shoulders at 1660 mm move under 50 N sideways: 2.8 mm, limit 3.5, margin 1.2x (need 1.0x)
+  at 1660 mm it shakes at, Hz: [ 4.9  5.2 20.4 21.3]
+  ok   slowest shake with the arms out and loaded at 1660 mm: 4.94 Hz, limit 4, margin 1.2x (need 1.0x)
+  ok   2 kg more in one hand 600 mm out, the base lets that hand drop: 3.14 mm, limit 8, margin 2.5x (need 1.0x)
+  ok   20 N sideways on one hand 600 mm out, it moves: 3.73 mm, limit 8, margin 2.1x (need 1.0x)
+  with wheel rubber at 300 N/mm instead of 400: 2.2 mm under 50 N at 1450 mm, slowest shake 5.0 Hz
+  with wheel rubber at 200 N/mm instead of 400: 2.9 mm under 50 N at 1450 mm, slowest shake 4.4 Hz
+  a wheel gives way 266 N/mm against the middle of the base, simulate.py uses 260
+  ok   bump under one wheel before another hangs: 2.67 mm, limit 1.5, margin 1.8x (need 1.0x)
+SHAFTS, BEARINGS, CHAIN, SCREWS, with 3.87 kg arms
+  ok   motor shaft bending where the hub lets go, a 1010 N bump: 397 MPa, limit 450, margin 1.1x (need 1.1x)
+  ok   motor shaft bending, standing, turning over and over: 64.6 MPa, limit 160, margin 2.5x (need 1.5x)
+  ok   the same with the outer bearing 0.1 mm off line: 87 MPa, limit 160, margin 1.8x (need 1.2x)
+  ok   outer wheel bearing (608), 1010 N bump: 690 N, limit 1.37e+03, margin 2.0x (need 1.5x)
+  ok   outer wheel bearing, driving all day: 169 N, limit 3.3e+03, margin 19.6x (need 3.0x)
+  ok   gearbox bearing, standing, against what a 36 mm planetary gearbox is sold for (120 N at 12 mm out, est): 69.3 N, limit 120, margin 1.7x (need 1.3x)
+  ok   epoxy under the outer bearing, bump: 3.88 MPa, limit 20, margin 5.2x (need 1.5x)
+  ok   outer rail pushed out by a wheel sliding sideways, its two ties' four screws pulling out: 138 N, limit 700, margin 5.1x (need 1.5x)
+  ok   motor screws in the rail, stalled motor twisting it: 1.73 MPa, limit 15, margin 8.7x (need 1.5x)
+  ok   hub screws pulling, each (side load at the floor): 173 N, limit 3.7e+03, margin 21.4x (need 1.5x)
+  ok   lift chain, caught at twice the load with 3 kg in each hand, against its working load: 332 N, limit 1.18e+03, margin 3.5x (need 1.5x)
+  ok   lift chain, the motor stalled by a jam with the software limit gone, against what snaps it: 1.53e+03 N, limit 4.4e+03, margin 2.9x (need 2.0x)
+  ok   lift chain, carriage dropped 10 mm onto it, 2 kg in each hand: 861 N, limit 4.4e+03, margin 5.1x (need 2.0x)
+  ok   pull on the loose end so the chain can't climb the sprocket, at twice the load with 2 kg in each hand: 4.41 N, limit 2.65, margin 1.7x (need 1.0x)
+  ok   connecting link pin in the corner brace, the jam at the software limit: 83.3 MPa, limit 350, margin 4.2x (need 1.5x)
+  ok   corner brace screw, the jam at the software limit prying on it: 806 N, limit 1.5e+03, margin 1.9x (need 1.5x)
+  ok   lift motor going up with 2 kg in each hand, against its stall: 3.06 N m, limit 27.6, margin 9.0x (need 3.0x)
+  ok   lift motor, the same against its rated torque for a quarter of the time: 2.92 N m, limit 4.95, margin 1.7x (need 1.1x)
+  ok   lift shaft bending, the jam at the software limit: 125 MPa, limit 450, margin 3.6x (need 1.5x)
+  ok   lift bearing (608), the same: 192 N, limit 1.37e+03, margin 7.1x (need 3.0x)
+  ok   two bump blocks against the lid, the jam: the lid's screws pulling out of the column, ten of them: 38.3 N, limit 500, margin 13.0x (need 1.5x)
+  ok   rail block load from the arms tipping forward at twice their weight, each: 383 N, limit 3.39e+03, margin 8.9x (need 1.5x)
+  ok   block screws, M4 in the block, pulling: 191 N, limit 1.9e+03, margin 9.9x (need 1.5x)
+  ok   rail screws near the top block, M4 tee nuts pulling through the wood: 383 N, limit 1.5e+03, margin 3.9x (need 1.2x)
+  ok   arm screws, M5 tee nuts pulling through the carriage panel: 394 N, limit 1.8e+03, margin 4.6x (need 1.5x)
+  ok   adhesive under the bricks, hard stop at 1 g: 0.00264 MPa, limit 0.2, margin 75.7x (need 1.5x)
+THE WHOLE BASE AS MESHED PANELS, with two 6.7 kg arms, 2 kg in each hand, arms straight out 0.6 m, shoulders at 1660 mm
+  3345 points, 6436 triangles, 62.9 kg, on the wheels fl 202, fr 202, rl 106, rr 106 N
+  standing: highest stress 6.5 MPa in the carriage panel; shoulders move 0.0 mm; wheels carry fl 202, fr 202, rl 106, rr 106 N
+  shoved forward 120 N at the shoulders: highest stress 6.9 MPa in the carriage panel; shoulders move 5.9 mm; wheels carry fl 394, fr 394, rl -85, rr -85 N
+  shoved back: highest stress 6.2 MPa in the carriage panel; shoulders move 5.9 mm; wheels carry fl 11, fr 11, rl 298, rr 298 N
+  shoved sideways: highest stress 7.0 MPa in the carriage panel; shoulders move 6.7 mm; wheels carry fl 419, fr -15, rl 280, rr -68 N
+  a front wheel hits a strip: highest stress 8.9 MPa in the carriage panel; shoulders move 28.8 mm; wheels carry fl 419, fr -15, rl 280, rr -68 N
+  the same, shoved sideways until the wheel slides: highest stress 9.3 MPa in the carriage panel; shoulders move 29.0 mm; wheels carry fl 419, fr -15, rl 280, rr -68 N
+  pulling a door twice as hard as the stiffest, 1.05 m up: highest stress 3.6 MPa in the carriage panel
+  stresses below are divided by 1.6 where the load lasts only seconds
+  ok   carriage panel, stress (standing, at [ 134.  -84. 1588.]): 6.46 MPa, limit 25, margin 3.9x (need 1.5x)
+  ok   deck, stress (the same, shoved sideways until the wheel slides, at [224.  94.  78.]): 3.31 MPa, limit 25, margin 7.6x (need 1.5x)
+  ok   outer rail l, stress (the same, shoved sideways until the wheel slides, at [205. 283.  78.]): 3.27 MPa, limit 25, margin 7.6x (need 1.5x)
+  ok   rib 2, stress (the same, shoved sideways until the wheel slides, at [224.  81.  24.]): 3.17 MPa, limit 25, margin 7.9x (need 1.5x)
+  ok   inner rail l, stress (the same, shoved sideways until the wheel slides, at [182. 217.  24.]): 2.62 MPa, limit 25, margin 9.5x (need 1.5x)
+  ok   glue, rib 3 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.578 MPa, limit 1, margin 1.7x (need 1.5x)
+  ok   glue, rib 2 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.57 MPa, limit 1, margin 1.8x (need 1.5x)
+  ok   glue, inner rail l to the deck, at the wheels, pulled and pried open (a front wheel hits a strip): 0.519 MPa, limit 1, margin 1.9x (need 1.5x)
+  ok   glue, rib 3 to the deck, pulled and pried open (the same, shoved sideways until the wheel slides): 0.489 MPa, limit 1, margin 2.0x (need 1.5x)
+  ok   glue, rib 1 to the deck, pulled and pried open (shoved sideways): 0.476 MPa, limit 1, margin 2.1x (need 1.5x)
+  ok   glue, front tie l to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.449 MPa, limit 1, margin 2.2x (need 1.5x)
+  ok   glue, rib 0 to the inner rail, pulled and pried open (the same, shoved sideways until the wheel slides): 0.397 MPa, limit 1, margin 2.5x (need 1.5x)
+  ok   glue, long brace l to the deck, pulled and pried open (the same, shoved sideways until the wheel slides): 0.391 MPa, limit 1, margin 2.6x (need 1.5x)
+  ok   glue, rib 2 to the deck, past its strip, sliding (a front wheel hits a strip): 0.281 MPa, limit 2, margin 7.1x (need 1.5x)
+  ok   shoulders at 1450 mm move under 50 N fore and aft: 1.91 mm, limit 3.5, margin 1.8x (need 1.0x)
+  ok   shoulders at 1450 mm move under 50 N sideways: 2.15 mm, limit 3.5, margin 1.6x (need 1.0x)
+  at 1450 mm it shakes at, Hz: [ 4.8  5.  16.3 17.2]
+  ok   slowest shake with the arms out and loaded at 1450 mm: 4.8 Hz, limit 4, margin 1.2x (need 1.0x)
+  ok   shoulders at 1660 mm move under 50 N fore and aft: 2.48 mm, limit 3.5, margin 1.4x (need 1.0x)
+  ok   shoulders at 1660 mm move under 50 N sideways: 2.8 mm, limit 3.5, margin 1.2x (need 1.0x)
+  at 1660 mm it shakes at, Hz: [ 4.3  4.6 17.3 18.2]
+  ok   slowest shake with the arms out and loaded at 1660 mm: 4.33 Hz, limit 4, margin 1.1x (need 1.0x)
+  ok   2 kg more in one hand 600 mm out, the base lets that hand drop: 3.14 mm, limit 8, margin 2.5x (need 1.0x)
+  ok   20 N sideways on one hand 600 mm out, it moves: 3.73 mm, limit 8, margin 2.1x (need 1.0x)
+  with wheel rubber at 300 N/mm instead of 400: 2.2 mm under 50 N at 1450 mm, slowest shake 4.4 Hz
+  with wheel rubber at 200 N/mm instead of 400: 2.9 mm under 50 N at 1450 mm, slowest shake 3.9 Hz
+  a wheel gives way 266 N/mm against the middle of the base, simulate.py uses 260
+  ok   bump under one wheel before another hangs: 3.63 mm, limit 1.5, margin 2.4x (need 1.0x)
+SHAFTS, BEARINGS, CHAIN, SCREWS, with 6.7 kg arms
+  ok   motor shaft bending where the hub lets go, a 1010 N bump: 397 MPa, limit 450, margin 1.1x (need 1.1x)
+  ok   motor shaft bending, standing, turning over and over: 79.4 MPa, limit 160, margin 2.0x (need 1.5x)
+  ok   the same with the outer bearing 0.1 mm off line: 102 MPa, limit 160, margin 1.6x (need 1.2x)
+  ok   outer wheel bearing (608), 1010 N bump: 690 N, limit 1.37e+03, margin 2.0x (need 1.5x)
+  ok   outer wheel bearing, driving all day: 207 N, limit 3.3e+03, margin 15.9x (need 3.0x)
+  ok   gearbox bearing, standing, against what a 36 mm planetary gearbox is sold for (120 N at 12 mm out, est): 81.2 N, limit 120, margin 1.5x (need 1.3x)
+  ok   epoxy under the outer bearing, bump: 3.88 MPa, limit 20, margin 5.2x (need 1.5x)
+  ok   outer rail pushed out by a wheel sliding sideways, its two ties' four screws pulling out: 170 N, limit 700, margin 4.1x (need 1.5x)
+  ok   motor screws in the rail, stalled motor twisting it: 1.73 MPa, limit 15, margin 8.7x (need 1.5x)
+  ok   hub screws pulling, each (side load at the floor): 212 N, limit 3.7e+03, margin 17.4x (need 1.5x)
+  ok   lift chain, caught at twice the load with 3 kg in each hand, against its working load: 443 N, limit 1.18e+03, margin 2.7x (need 1.5x)
+  ok   lift chain, the motor stalled by a jam with the software limit gone, against what snaps it: 1.53e+03 N, limit 4.4e+03, margin 2.9x (need 2.0x)
+  ok   lift chain, carriage dropped 10 mm onto it, 2 kg in each hand: 1.05e+03 N, limit 4.4e+03, margin 4.2x (need 2.0x)
+  ok   pull on the loose end so the chain can't climb the sprocket, at twice the load with 2 kg in each hand: 4.41 N, limit 3.66, margin 1.2x (need 1.0x)
+  ok   connecting link pin in the corner brace, the jam at the software limit: 83.3 MPa, limit 350, margin 4.2x (need 1.5x)
+  ok   corner brace screw, the jam at the software limit prying on it: 806 N, limit 1.5e+03, margin 1.9x (need 1.5x)
+  ok   lift motor going up with 2 kg in each hand, against its stall: 4.1 N m, limit 27.6, margin 6.7x (need 3.0x)
+  ok   lift motor, the same against its rated torque for a quarter of the time: 3.92 N m, limit 4.95, margin 1.3x (need 1.1x)
+  ok   lift shaft bending, the jam at the software limit: 125 MPa, limit 450, margin 3.6x (need 1.5x)
+  ok   lift bearing (608), the same: 192 N, limit 1.37e+03, margin 7.1x (need 3.0x)
+  ok   two bump blocks against the lid, the jam: the lid's screws pulling out of the column, ten of them: 38.3 N, limit 500, margin 13.0x (need 1.5x)
+  ok   rail block load from the arms tipping forward at twice their weight, each: 525 N, limit 3.39e+03, margin 6.5x (need 1.5x)
+  ok   block screws, M4 in the block, pulling: 263 N, limit 1.9e+03, margin 7.2x (need 1.5x)
+  ok   rail screws near the top block, M4 tee nuts pulling through the wood: 525 N, limit 1.5e+03, margin 2.9x (need 1.2x)
+  ok   arm screws, M5 tee nuts pulling through the carriage panel: 528 N, limit 1.8e+03, margin 3.4x (need 1.5x)
+  ok   adhesive under the bricks, hard stop at 1 g: 0.00454 MPa, limit 0.2, margin 44.1x (need 1.5x)
+  planted: braces left off, shoulders move 7.70 and 5.48 mm instead of 2.48 and 2.80: caught
+  planted: square strips left out, glue pried open with 5.1 MPa: caught
+102 checks, 0 failed

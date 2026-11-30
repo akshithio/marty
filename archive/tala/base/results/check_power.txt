@@ -1,0 +1,35 @@
+AT 12 V: driving forward 4.0 A, sideways 7.0 A, speeding up 7.8 A, over a 13 mm strip 26.7 A for a moment, all four wheels stalled 36.8 A; the lift going up with 2 kg in each hand 4.1 A, holding empty 2.1 A, jammed at the software limit 7.5 A
+  ok   12 V converter, over a strip with the lift holding: 28.8 A, limit 40, margin 1.4x (need 1.2x)
+  ok   12 V converter, all four wheels held still at the 65% the software allows, lift going up: 28 A, limit 40, margin 1.4x (need 1.2x)
+  ok   a wheel's board, its motor stalled at full voltage: 9.2 A, limit 43, margin 4.7x (need 1.2x)
+  ok   the lift's board, its motor stalled at full voltage with the software limit gone: 30 A, limit 43, margin 1.4x (need 1.2x)
+  ok   lift fuse, going up with the hardest load of both arms: 5.2 A, limit 10, margin 1.9x (need 1.5x)
+  ok   lift fuse, jammed at the software limit: 7.5 A, limit 10, margin 1.3x (need 1.2x)
+  ok   10 AWG pair past all six boards, four wheels stalled at 65% and the lift going up: 28 A, limit 55, margin 2.0x (need 1.5x)
+  ok   the same, the most the converter gives: 40 A, limit 55, margin 1.4x (need 1.0x)
+  ok   12 AWG pair from the battery, its fuse: 30 A, limit 41, margin 1.4x (need 1.2x)
+  ok   18 AWG leads of a wheel motor, stalled at full voltage: 9.2 A, limit 14, margin 1.5x (need 1.5x)
+  ok   18 AWG leads of the lift motor, its fuse: 10 A, limit 14, margin 1.4x (need 1.2x)
+  ok   motor, steady against a quarter of stall: 1.01 A, limit 2.3, margin 2.3x (need 1.2x)
+  ok   converter input, full battery: 54.6 V, limit 60, margin 1.1x (need 1.05x)
+  ok   fuse holders, full battery: 54.6 V, limit 58, margin 1.1x (need 1.05x)
+AT THE BATTERY: driving 53 W, lift holding up to 27 W, computer and cameras 19 W, arms holding 120 W (est)
+  ok   hours on a charge, driving a third of the time: 2.19 h, limit 2, margin 1.1x (need 1.0x)
+  ok   battery current: a strip, the lift and the arms at once, near empty (44 V): 12.3 A, limit 30, margin 2.4x (need 1.2x)
+  ok   battery peak: wheels stalled and both arms at their supply limit: 30.8 A, limit 60, margin 1.9x (need 1.2x)
+  ok   power coming back from the wheels while slowing from 0.4 m/s (nothing means none): 2.25 W, limit 20, margin 8.9x (need 1.0x)
+  ok   power coming back from the lift on its way down with the wheels slowing too, against what the resistor on the sixth board burns: 18.8 W, limit 21.2, margin 1.1x (need 1.1x)
+  ok   the resistor, on all the way down, against what it takes screwed to wood (est): 21.2 W, limit 25, margin 1.2x (need 1.1x)
+  ok   wheel speed at 0.7 m/s against the motor at 12 V with no load: 14.6 rad/s, limit 23.4, margin 1.6x (need 1.15x)
+  ok   Pico 2, every pin is on the header
+  ok   Pico 2, no pin is used twice
+  ok   Pico 2, every pulse pin has its own generator and side
+  ok   Pico 2, a motor's two pulses share a generator
+  ok   Pico 2, encoder wires sit next to each other
+  ok   Pico 2, the 12 V sense is on a pin that measures volts
+  ok   Pico 2, pins used: 23 pins, limit 26, margin 1.1x (need 1.0x)
+  ok   planted: one motor's pulses on pins 16 and 17, which repeat 0 and 1: caught
+  the stop switch cuts the 48 V to the arms and the 12 V converter. The 5 V converter (Pi, hub, cameras, Pico) is fed ahead of it, through its own 5 A fuse.
+  the Pico reads the 12 V line through two resistors (10 and 2.2 kilohm, 2.2 V at 12 V). While it is gone every target follows where things are, so letting the switch out moves nothing.
+  the six boards' logic and both kinds of encoder run on the Pico's 3.3 V, so there are no level shifters.
+29 checks, 0 failed

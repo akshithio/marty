@@ -1,0 +1,49 @@
+diff --git a/src/dualMotor.cpp b/src/dualMotor.cpp
+index b1a987b..51b6e45 100644
+--- a/src/dualMotor.cpp
++++ b/src/dualMotor.cpp
+@@ -20,6 +20,8 @@ uint16_t none_joint_goal_pos[NONE_JOINT_NUM] = { 2048, 2048, 2048, 2048,  };
+ uint16_t raw_goal_pos[JOINT_NUM] = { 2048, 2048,  };
+ 
+ #define ACC 100
++#define PITCH 1 // among the joints that are not doubled: yaw, pitch, roll, gripper
++#define PITCH_PAIR 16 // a second servo on the wrist pitch gear, told the same as the first
+ #define MAX_VEL 10000
+ 
+ void read_pos() {
+@@ -109,6 +111,7 @@ void doSetupTorque(int enable) {
+   for (int i = 0; i < NONE_JOINT_NUM; ++i) {
+     sts.EnableTorque(4 + 4 * JOINT_NUM + i, enable);
+   }
++  sts.EnableTorque(PITCH_PAIR, enable);
+ 
+   if (enable == 0) {
+     for (int i = 0; i < 4 * JOINT_NUM; ++i) {
+@@ -292,8 +295,8 @@ void timer_callback(void *arg) {
+ 
+   for (int i = 0; i < 4 * JOINT_NUM; ++i) {
+     int ready_send = -raw_out[i]; // Max: 1000 as servo document
+-    if (ready_send > 800) ready_send = 800;
+-    if (ready_send < -800) ready_send = -800;
++    if (ready_send > 620) ready_send = 620;
++    if (ready_send < -620) ready_send = -620;
+     if (ready_send < 0) ready_send = -(ready_send) + 1024;
+     sts.writeWord(4 + i, SCSCL_GOAL_TIME_L, ready_send);
+   }
+@@ -301,6 +304,7 @@ void timer_callback(void *arg) {
+   for (int i = 0; i < NONE_JOINT_NUM; ++i) {
+     sts.WritePosEx(4 + 4 * JOINT_NUM + i, none_joint_goal_pos[i], config.non_joint_vel_max, config.non_joint_acc);
+   }
++  sts.WritePosEx(PITCH_PAIR, none_joint_goal_pos[PITCH], config.non_joint_vel_max, config.non_joint_acc);
+ 
+   // In timer thread, Racing condition with main thread
+ 
+@@ -359,6 +363,8 @@ void dualMotorSetup() {
+   sts.pSerial = &Serial1;
+ 
+   sts.writeWord(15, SMS_STS_TORQUE_LIMIT_L, 500); // Protect servo
++  sts.writeWord(13, SMS_STS_TORQUE_LIMIT_L, 700); // wrist pitch, keeps the printed gear inside its strength
++  sts.writeWord(PITCH_PAIR, SMS_STS_TORQUE_LIMIT_L, 700); // the second pitch servo, on the same gear
+ 
+   read_pos();
+ 

@@ -1,0 +1,47 @@
+461 parts, 81 machine screws and 205 wood screws
+weight by group, kg: {'frame': 35.45, 'wheel_fl': 0.24, 'wheel_fr': 0.24, 'wheel_rl': 0.24, 'wheel_rr': 0.24, 'tail': 0.65, 'carriage': 3.2, 'load': 7.74}
+screws with a problem: 0
+  ok   shaft past the wheel bearing: 0.50 mm (0.3 to 12.0)
+  ok   shaft inside the outer rail: 4.40 mm (0.3 to 20.0)
+  ok   hub clamp clear of the motor screws: 0.90 mm (0.8 to 15.0)
+  ok   wheel clear of the inner rail: 6.90 mm (3.0 to 20.0)
+  ok   wheel clear of the outer rail: 3.30 mm (2.5 to 12.0)
+  ok   play of hub, spacer and bearing: 0.30 mm (0.1 to 0.8)
+  ok   lift motor shaft past the lift bearing: 4.70 mm (1.0 to 12.0)
+  ok   lift chain clear of the column: 3.43 mm (3.0 to 30.0)
+  ok   lift chain clear of the panel: 17.47 mm (3.0 to 30.0)
+  ok   loose chain clear of the column front, inside: 13.53 mm (3.0 to 30.0)
+  ok   sprocket clear of the carriage panel: 19.25 mm (3.0 to 30.0)
+  ok   sprocket clear of the lid: 5.25 mm (3.0 to 30.0)
+  ok   under the base, to the floor: 24.00 mm (20.0 to 40.0)
+  ok   height of the deck, to slide under a 102 mm toe space: 83.90 mm (60.0 to 98.0)
+  ok   height of the wheels, for the same: 96.00 mm (60.0 to 98.0)
+holes too near an edge or another hole: 0
+shoulders at 1000 mm, parts running into each other: 0
+parts running into each other, all 24 lift heights: 0
+smallest gaps between moving and still parts, mm:
+   2.0 M4x30 #224 | block l top
+   2.0 M4x30 #226 | block l bottom
+   2.0 M4x30 #226 | block l top
+   2.0 M4x30 #227 | block l bottom
+   2.0 M4x30 #227 | block l top
+   2.0 M4x30 #228 | block l bottom
+   2.0 M4x30 #228 | block l top
+   2.0 M4x30 #230 | block l bottom
+   2.0 M4x30 #233 | block r top
+   2.0 M4x30 #235 | block r bottom
+screws a key or driver cannot reach at their turn in the build order: 0
+plain nuts no wrench can reach at their turn: 0
+parts nothing holds: 0
+  planted: carriage panel slid 3 mm sideways: caught, 27 problems
+  planted: an inner rail 3 mm low: caught, 8 problems
+  planted: a wheel 4 mm out: caught, 1 problems
+  planted: a motor screw 35 mm long: caught, 1 problems
+  planted: a wood screw 70 mm long, out through the side: caught, 2 problems
+  planted: a column side 12 mm in, so its screws miss: caught, 87 problems
+  planted: the battery 30 mm forward: caught, 2 problems
+  planted: the lift motor 10 mm in: caught, 1 problems
+  planted: the sprocket 10 mm forward, into the carriage: caught, 1 problems
+  planted: the lift chain 18 mm back, into the column: caught, 1 problems
+  planted: a brace left off the deck: caught, 15 problems
+  planted: no straps on the battery: caught, 1 problems

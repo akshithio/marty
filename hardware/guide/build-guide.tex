@@ -1,0 +1,391 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[lining,tabular]{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage[letterpaper,left=0.9in,right=0.9in,top=0.65in,bottom=0.6in]{geometry}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{./}}
+
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\JustifyingParindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\titleformat{\section}{\fontsize{14pt}{17pt}\selectfont\mdseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\newenvironment{sectioncontent}{\begin{list}{}{%
+  \setlength{\leftmargin}{0.24in}\setlength{\rightmargin}{0.24in}%
+  \setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}%
+  \setlength{\parsep}{4pt}\setlength{\itemsep}{0pt}}\item\relax\justifying}{\end{list}}
+\setlist[itemize]{label=\textbullet,align=left,labelindent=0pt,labelwidth=0.07in,labelsep=0.1in,leftmargin=0.17in,
+  topsep=2pt,itemsep=4pt,parsep=0pt}
+\setlist[enumerate]{align=left,labelindent=0pt,labelwidth=0.2in,labelsep=0.06in,leftmargin=0.27in,
+  topsep=2pt,itemsep=4pt,parsep=0pt}
+
+\emergencystretch=2em
+\begin{document}
+\fontsize{11pt}{14pt}\selectfont
+
+{\fontsize{25pt}{29pt}\selectfont\mdseries Kitchen Robot Build Guide}\par
+\vspace{4pt}
+{\fontsize{10pt}{12pt}\selectfont Two arms on their own lifts, on a base that drives \quad Akshith Garapati}\par
+
+\vspace{8pt}
+\begin{center}
+\begin{minipage}{0.485\linewidth}\includegraphics[width=\linewidth]{../media/front.jpg}\end{minipage}\hfill
+\begin{minipage}{0.485\linewidth}\includegraphics[width=\linewidth]{../media/back.jpg}\end{minipage}
+\end{center}
+
+\section{Before You Start}
+\begin{sectioncontent}
+Read this section first. It lists what to do in order.
+
+\begin{enumerate}
+\item \textbf{Buy} everything in the README's parts list. Order the hoverboard first, because its axle sets the size of a printed part.
+\item \textbf{Measure the hoverboard's axle.} Its block is drawn for a 16 mm axle with one flat, 13.5 mm across and 57 mm long. Put yours in \texttt{WHEEL} in \texttt{robot.py} and run \texttt{export.py}, which redraws the blocks.
+\item \textbf{Print} everything in Cut and Print, one wrist first.
+\item \textbf{Cut} the bars and the plywood.
+\item \textbf{Build one wrist on the bench} (step 10) and hang weights from the hand, 1 kg, then 2, then 3, a minute each.
+\item \textbf{Build} steps 1 to 8, then put both arms on (steps 9 and 10).
+\item \textbf{Wire} it with the fuses out. Check every wire against the table with a meter, then put the fuses in.
+\item \textbf{Flash} the four boards. Build the arm firmware first, and watch servos 13 and 16 turn the same way with no hand on the gear.
+\item \textbf{First power-on}, with the wheels off the floor. Try each lift, each wheel and each arm joint, one at a time.
+\item \textbf{Drive it} on the floor, empty, then with 1 kg in each hand.
+\end{enumerate}
+
+\vspace{4pt}
+\textbf{Tools.} A 3D printer that takes PETG-CF, a miter saw or hacksaw, a drill with a 5.3 mm bit, an M5 tap, clamps, wood glue, hex keys, a soldering iron, a crimper, a multimeter, and a scale that reads grams. A CNC router makes the plywood easier, and a jigsaw works too.
+
+\textbf{Safety.} Keep hands clear of the arms when the stop switch is out, lower both arms before unplugging the battery, and keep the 36 V battery away from a short circuit.
+\end{sectioncontent}
+
+\section{Cut and Print}
+\begin{sectioncontent}
+\textbf{Bars}, cut from the five 1500 mm bars.
+
+\vspace{4pt}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Piece & Qty & Length & Ends \\
+\midrule
+column & 3 & 1500 mm & both ends square \\
+stay & 1 & 970 mm & on its long edge, lower end cut 22 degrees \\
+upper arm & 2 & 300 mm & both ends square \\
+forearm & 2 & 200 mm & both ends square \\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\textbf{Plywood}, 1/2 in, two 2 $\times$ 4 ft panels. The drawing is \texttt{out/wood.dxf}, in millimeters, with each hole's pocket on a layer named for its side.
+
+\vspace{4pt}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Piece & Qty & Layers & Size \\
+\midrule
+deck & 1 & 2 & 540 $\times$ 450 mm \\
+foot cheek & 2 & 1 & 150 $\times$ 130 mm \\
+foot cleat & 2 & 1 & 120 $\times$ 30 mm \\
+carriage & 2 & 2 & 210 $\times$ 97 mm \\
+board panel & 1 & 1 & 240 $\times$ 215 mm \\
+lift board panel & 1 & 1 & 240 $\times$ 215 mm \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\begin{center}\includegraphics[width=0.9\linewidth]{wood.png}\end{center}
+
+\vspace{4pt}
+Cut the two carriage boards as mirror images of each other.
+
+\vspace{4pt}
+\textbf{Prints}, 1.8 kg of PETG-CF, 4 walls, 40\% fill. Files are in \texttt{out/print} (ours) and \texttt{theirs/STL} (AhaRobot's).
+
+\vspace{4pt}
+{\fontsize{9.5pt}{11.5pt}\selectfont
+\noindent\begin{tabular}[t]{@{}L{2.1in}rr@{}}
+\toprule
+Ours & Qty & Each \\
+\midrule
+wrist bracket left & 1 & 78 g \\
+wrist bracket right & 1 & 78 g \\
+wrist gear & 2 & 33 g \\
+wrist pinion & 4 & 7 g \\
+servo cover left & 1 & 10 g \\
+servo cover right & 1 & 10 g \\
+hand camera plate & 2 & 4 g \\
+axle block top left & 1 & 55 g \\
+axle block top right & 1 & 55 g \\
+axle block low & 2 & 38 g \\
+belt clamp & 2 & 4 g \\
+belt clamp back & 2 & 4 g \\
+idler bracket left & 1 & 78 g \\
+idler bracket right & 1 & 78 g \\
+head bracket left & 1 & 33 g \\
+head bracket right & 1 & 33 g \\
+switch holder left & 1 & 9 g \\
+switch holder right & 1 & 9 g \\
+camera mast & 1 & 17 g \\
+stop shelf & 1 & 59 g \\
+\bottomrule
+\end{tabular}\hfill
+\begin{tabular}[t]{@{}L{2.1in}rr@{}}
+\toprule
+AhaRobot's & Qty & Each \\
+\midrule
+ShoulderMotorMount & 4 & 54 g \\
+ShoulderMount & 8 & 41 g \\
+ElbowMotorMount & 4 & 45 g \\
+WristYaw & 2 & 24 g \\
+WristRoll & 1 & 19 g \\
+WristRoll\_Mirrored & 1 & 19 g \\
+Effector & 2 & 41 g \\
+Finger & 2 & 24 g \\
+FingerOppo & 2 & 24 g \\
+Rack & 4 & 4 g \\
+Gear & 2 & 2 g \\
+\bottomrule
+\end{tabular}}
+\end{sectioncontent}
+
+\clearpage
+\section{Build}
+\begin{sectioncontent}
+Screw sizes are in the README's screw table. All bolts use a hex key, and screws into wood nuts stop when they pull the nut tight.
+\end{sectioncontent}
+
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/01.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 1. Column}
+
+\vspace{2pt}
+Lay the three 1500 mm bars side by side, 60 mm wide. Drill 5.3 mm through all three in the rear slot every 240 mm, starting 90 mm from the bottom. Bolt them with M5$\times$65 button heads and thin nuts, all heads on the left. Tap the bores M5, two in the bottom of each bar and two in the top of the middle one.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/02.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 2. Rails}
+
+\vspace{2pt}
+Screw a rail into the front slot of each outer side with M4$\times$14 and T-nuts in every second hole, flush with the bottom. Set the second rail level with the first. Slide two blocks onto each.
+\end{minipage}
+
+\vspace{14pt}
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/03.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 3. Deck}
+
+\vspace{2pt}
+Glue two 540 $\times$ 450 mm layers with the grain crossed and drill from the drawing. Clamp each wheel motor's axle between its two printed blocks with four M6$\times$80. Put a caster with a 2 mm rubber pad at each back corner, flat heads flush with the deck.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/04.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 4. Column on the deck}
+
+\vspace{2pt}
+Screw the column to the deck from below with six M5$\times$40. Cut the stay to 970 mm on its long edge, lower end cut 22 degrees. Screw its foot between the two cheeks, which are glued and screwed to the deck with their cleats, and its head to the two printed brackets.
+\end{minipage}
+
+\vspace{14pt}
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/05.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 5. Lift}
+
+\vspace{2pt}
+Bolt each motor to its steel bracket and the bracket to the deck, pulley toward the column. Put an idler in each printed fork and the fork on top of its bar. Set the bottom switch and a rubber foot under each carriage.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/06.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 6. Carriages}
+
+\vspace{2pt}
+Glue two layers each. Drill one from the drawing and the other as its mirror image. Glue six M5 nuts into the inner pockets and four M4 into the outer ones, then screw each carriage to its blocks with M4$\times$25 over 2 mm washers. Run the belt, clamp both ends, and tighten with the fork's jack screw until a 1 kg pull at the middle of the long run moves it 3 cm. Set the switch so it clicks when the lower block is 14 mm above the deck.
+\end{minipage}
+
+\vspace{14pt}
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/07.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 7. Boards and battery}
+
+\vspace{2pt}
+Screw the two panels to the sides of the stay and mount the boards. Strap the battery across the deck. Put the stop switch on its shelf and a webcam on the mast.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\centering\includegraphics[width=0.82\linewidth]{../media/steps/08.jpg}\par
+
+\justifying\vspace{4pt}
+{\fontsize{12pt}{14pt}\selectfont\bfseries 8. Weight}
+
+\vspace{2pt}
+Stand four bricks on end at each back corner and strap them down.
+\end{minipage}
+
+\vspace{14pt}
+
+\clearpage
+\section{Step 9: Arms}
+\begin{sectioncontent}
+Follow AhaRobot's own guide for the shoulder, elbow and forearm, at \href{https://aharobot.readthedocs.io/en/latest/hardware_assembly.html}{aharobot.readthedocs.io}. Bolt each shoulder to its carriage with six M5$\times$35. Before you start, give every servo its own number from your computer.
+
+\vspace{6pt}
+\noindent\includegraphics[width=0.49\linewidth]{../media/floor.jpg}\hfill\includegraphics[width=0.49\linewidth]{../media/top.jpg}
+\end{sectioncontent}
+
+\section{Step 10: Wrist}
+\begin{sectioncontent}
+Each wrist takes the place of AhaRobot's WristPitch part and goes on before the roll servo and the gripper. Two servos push one 40 tooth gear, so print the bracket with supports under two spots only, the rib beside the first servo and the post between the pinions.
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}
+\node[anchor=south west,inner sep=0] (im) at (0,0) {\includegraphics[width=0.96\linewidth]{../media/wrist-exploded.jpg}};
+\begin{scope}[x={(im.south east)},y={(im.north west)}]
+\foreach \x/\y/\t in {0.24/0.60/bracket, 0.40/0.14/wrist gear, 0.575/0.10/two small gears, 0.69/0.14/cover, 0.89/0.10/two servos}
+  {\node[fill=white,draw,font=\small,inner sep=3pt] at (\x,\y) {\t};}
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}
+\item Screw the bracket's flange to the yaw servo as AhaRobot does with theirs. Put an AXK2035 bearing and two washers on each side of its wall, push the gear's hub through, and screw it to the WristRoll part with four M3$\times$45 and nuts in the gear. Turn it by hand. It should move freely with no rattle. Shim with a paper washer if it rattles.
+\item Press an M3 nut into the cover's outer pocket now, because the servos cover it later.
+\item Screw both servos to the cover with eight M2$\times$6 from the inside, then each small gear to its servo's horn with four M3$\times$20.
+\item Give the second servo number 16 while it is alone on the bus. The first is 13.
+\item Slide the cover on, turning the horns by hand until both small gears mesh. Put in four M3$\times$16, then one M3$\times$35 from the back of the wall into that nut. Grease the teeth.
+\item Hold the hand level and make that the middle of servos 13 and 16, one after the other, without moving the hand between. Use the middle button in Feetech's program, or write 128 to the torque register. Each servo then carries half the load.
+\item Fit the roll servo and the gripper from AhaRobot's guide, and a webcam on the printed plate on top of the gripper.
+\end{enumerate}
+
+\vspace{4pt}
+\begin{center}\includegraphics[width=0.6\linewidth]{../media/wrist.jpg}\end{center}
+\end{sectioncontent}
+
+\clearpage
+\section{Wiring}
+\begin{sectioncontent}
+\begin{center}
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[font=\small,>={Stealth[length=5pt]},b/.style={draw,rounded corners=2pt,align=center,inner sep=4pt,minimum height=16pt},w/.style={font=\scriptsize,inner sep=1pt,fill=white}]
+\node[b] (bat) at (0,0) {36 V battery};
+\node[b] (stop) at (4.4,0) {stop switch};
+\node[b] (lift) at (10.6,2.1) {two lift drivers};
+\node[b] (motors) at (15.4,2.1) {two lift motors};
+\node[b] (mb) at (10.6,0.75) {motor board};
+\node[b] (wheels) at (15.4,0.75) {two drive wheels};
+\node[b] (conv) at (9.4,-1.2) {12 V converter};
+\node[b] (serv) at (15.2,-0.6) {two servo boards};
+\node[b] (arms) at (18.9,-0.6) {two arms};
+\node[b] (five) at (15.2,-2.0) {5 V converter, Pi 5};
+\node[b] (boards) at (18.9,-2.0) {lift boards,\\cameras, CAN};
+\draw[->] (bat.north) |- node[w,pos=0.78,above]{5 A each, 16 AWG} (lift.west);
+\draw[->] (bat) -- node[w,above]{20 A} (stop);
+\draw[->] (stop.east) -- ++(0.5,0) |- node[w,pos=0.8,above]{15 A, 14 AWG} (mb.west);
+\draw[->] (stop.east) -- ++(0.5,0) |- node[w,pos=0.8,above]{20 A, 14 AWG} (conv.west);
+\draw[->] (lift) -- (motors);
+\draw[->] (mb) -- (wheels);
+\draw[->] (conv.east) -- ++(0.4,0) |- node[w,pos=0.85,above]{15 A, 16 AWG} (serv.west);
+\draw[->] (conv.east) -- ++(0.4,0) |- node[w,pos=0.85,above]{5 A, 18 AWG} (five.west);
+\draw[->] (serv) -- (arms);
+\draw[->] (five) -- node[w,above]{USB} (boards);
+\end{tikzpicture}}
+\end{center}
+
+\vspace{6pt}
+{\fontsize{9.5pt}{11.5pt}\selectfont
+\begin{tabular}{@{}L{1.2in}L{2.25in}L{1.4in}L{0.95in}@{}}
+\toprule
+From & To & Fuse & Wire \\
+\midrule
+36 V battery & both lift drivers, before the stop switch & 5 A each, 250 V ceramic & 16 AWG \\
+36 V battery & stop switch & 20 A, 250 V ceramic, at the battery & 12 AWG \\
+stop switch & motor board & 15 A, 250 V ceramic & 14 AWG \\
+stop switch & 12 V converter & 20 A, 250 V ceramic & 14 AWG \\
+12 V & each servo board & 15 A blade & 16 AWG \\
+12 V & 5 V converter, computer & 5 A blade & 18 AWG \\
+motor board & each wheel, three thick wires and five thin ones & & in the wheel's own cable \\
+each of a wheel's three hall wires & ground, through 22 nF, at the motor board & & \\
+motor board CAN & USB to CAN adapter & & twisted pair \\
+lift ESP32 pins 5 and 4 & driver step and direction & & 22 AWG \\
+lift ESP32 pin 14 & bottom switch, to ground when pressed & & 22 AWG \\
+computer USB & two servo boards, two lift boards, CAN, three cameras & & through both hubs \\
+\bottomrule
+\end{tabular}}
+
+\vspace{4pt}
+Set the lift drivers to 800 steps a turn and half current when still. Press the stop switch to stop it. The servo boards' current is limited by the 62\% force limit in the arm firmware, so keep the 15 A fuses.
+\end{sectioncontent}
+
+\section{Software}
+\begin{sectioncontent}
+\begin{enumerate}
+\item Clone the two repositories.
+
+{\ttfamily\fontsize{9pt}{11pt}\selectfont git clone {-}{-}recurse-submodules https://github.com/hilookas/astra\_ws\\
+git clone {-}{-}recurse-submodules https://github.com/hilookas/AstraFirmwares}
+\item Apply our four patches from \texttt{hardware/software}.
+
+{\fontsize{9.5pt}{11.5pt}\selectfont
+\begin{tabularx}{\linewidth}{@{}llX@{}}
+\toprule
+Folder & Version & Patch \\
+\midrule
+AstraFirmwares/AstraArmController & 68fb67f & AstraArmController.patch, the second pitch servo, number 16, and the torque limits \\
+AstraFirmwares/AstraLiftController & 24f9b73 & AstraLiftController.patch, 70 mm a turn, 1300 mm of travel, pins 5 and 4 \\
+astra\_ws/src/astra\_controller & 9c1b96e & astra\_controller.patch, lift travel, wheel size and spacing, the wrist gear, no head \\
+astra\_ws/src/astra\_description & a2791e6 & astra\_description.patch, shoulders and travel \\
+\bottomrule
+\end{tabularx}}
+
+\vspace{4pt}
+{\ttfamily\fontsize{9pt}{11pt}\selectfont cd AstraFirmwares/AstraArmController\\
+git checkout 68fb67f\\
+git apply /path/to/AstraArmController.patch}
+\item Flash the two servo boards and the two lift boards. Build the left lift board with \texttt{STEPPER\_\allowbreak CORRECT\_\allowbreak DIR} reversed, as their page says.
+\item Set up the motor board with their steps and \texttt{pole\_\allowbreak pairs = 15}, \texttt{cpr = 90}, \texttt{current\_\allowbreak lim = 10} and \texttt{requested\_\allowbreak current\_\allowbreak range = 25} for a hoverboard wheel.
+\item Give every servo its own number before the arms go together, and write down which is which.
+\end{enumerate}
+Their guide, with pictures, is at \href{https://aharobot.readthedocs.io/en/latest/flashing_firmware.html}{aharobot.readthedocs.io}.
+\end{sectioncontent}
+
+\section{First Power-On}
+\begin{sectioncontent}
+\begin{enumerate}
+\item Stand the robot on blocks so both wheels spin free.
+\item Put the fuses in one at a time, starting with the computer.
+\item Move each lift 5 cm up and down and check that the bottom switch stops it.
+\item Turn each wheel forward and back at a slow speed, and swap two of a motor's wires if it goes the wrong way.
+\item Move each arm joint a few degrees, one at a time, then both servos of the wrist.
+\item Hold a 1 kg weight at the hand for a minute, then 2 kg, and feel the servos for heat.
+\item Put it on the floor, drive it empty, then with 1 kg in each hand. Keep the stop switch in reach.
+\end{enumerate}
+\end{sectioncontent}
+
+\end{document}

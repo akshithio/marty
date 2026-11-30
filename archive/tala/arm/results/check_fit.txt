@@ -1,0 +1,70 @@
+221 parts: 33 printed, 29 bought, 7 cut from bar or tube, 125 screws, 27 nuts
+screws with a problem: 0
+ALONG THE SHAFTS
+  ok   gear A to left cheek, two 1 mm shims: 2.00 mm (2 to 2)
+  ok   hub to crank gear, two shims: 2.00 mm (2 to 2)
+  ok   crank gear to right cheek, two shims: 2.00 mm (2 to 2)
+  ok   elbow, tongue to left cheek, two shims: 2.00 mm (2 to 2)
+  ok   link pin head to the hub: 1.10 mm (0.8 to 6)
+  ok   eye to crank gear: 4.00 mm (2 to 6)
+  ok   eye to fork: 1.50 mm (1 to 4)
+  ok   lift pinion tooth overlap: 13.50 mm (12 to 15)
+  ok   elbow pinion tooth overlap: 13.50 mm (12 to 15)
+  ok   turn pinion tooth overlap: 12.50 mm (12 to 15)
+  ok   turning gear to bracket: 3.00 mm (2.5 to 5)
+  ok   roll pinion tooth overlap: 14.00 mm (12 to 15)
+  ok   bend pinion tooth overlap: 13.40 mm (12 to 15)
+  ok   grip pinion to rack overlap: 12.00 mm (11 to 15)
+  ok   horn inside its plate, 7 mm plates: 3.60 mm (3 to 4)
+  ok   turn shaft past the low bearing: 5.50 mm (1 to 12)
+  ok   finger travel to the end of the rod blocks: 0.60 mm (0.3 to 2)
+GEAR TEETH
+  ok   turn, 16 and 64 teeth, 60 mm apart: overlap 0.0000 mm2, 1.65 teeth in contact, the pinion can move 1.03 deg, the joint 0.258 deg
+  ok   lift, 16 and 88 teeth, 78 mm apart: overlap 0.0000 mm2, 1.67 teeth in contact, the pinion can move 1.03 deg, the joint 0.188 deg
+  ok   elbow, 16 and 88 teeth, 78 mm apart: overlap 0.0000 mm2, 1.67 teeth in contact, the pinion can move 1.03 deg, the joint 0.188 deg
+  ok   roll, 16 and 40 teeth, 42 mm apart: overlap 0.0000 mm2, 1.61 teeth in contact, the pinion can move 1.03 deg, the joint 0.413 deg
+  ok   bend, 16 and 52 teeth, 51 mm apart: overlap 0.0000 mm2, 1.63 teeth in contact, the pinion can move 1.03 deg, the joint 0.318 deg
+PARTS RUNNING INTO EACH OTHER
+  drawn: 0
+  rest: 0
+  stretched: 0
+  folded: 0
+  high: 0
+  low: 0
+THE WHOLE RANGE OF EVERY JOINT, smallest space between neighbors, mm (points 1.6 mm apart. under 1.0 counts as a hit, or under 0.35 for the five pairs that share a pin or a bearing)
+  ok   base and head: 2.7 over 43 poses
+  ok   head and upper: 2.0 over 33 poses
+  ok   head and crank: 2.0 over 238 poses
+  ok   head and link: 4.6 over 238 poses
+  ok   upper and crank: 1.1 over 28 poses
+  ok   upper and link: 1.8 over 28 poses
+  ok   crank and link: 1.1 over 28 poses
+  ok   link and fore: 0.5 over 28 poses
+  ok   upper and fore: 1.5 over 28 poses
+  ok   fore and roll: 1.0 over 69 poses
+  ok   link and roll: 7.0 over 252 poses
+  ok   roll and cradle: 1.4 over 39 poses
+  ok   cradle and hand: 0.6 over 69 poses
+  ok   roll and hand: 4.5 over 700 poses
+  ok   cradle and finger l: 9.0 over 35 poses
+  ok   cradle and finger r: 3.2 over 35 poses
+  ok   roll and finger l: 9.0 over 700 poses
+  ok   roll and finger r: 3.3 over 700 poses
+of 1200 random poses over the whole range the arm hits itself in 18 (2%), all past the neighbors, which the planner keeps clear of: base hand 1%, base finger r 1%, base finger l 0%, head hand 0%, head finger r 0%, base cradle 0%, head cradle 0%, base roll 0%
+screws a key cannot reach at their turn in the build order: 0
+parts nothing holds: 0
+  planted: a lift servo 3 mm toward the back: caught, 5 problems
+  planted: a cheek 2 mm in: caught, 25 problems
+  planted: a pinion turned the wrong way round, 4 mm into its plate: caught, 6 problems
+  planted: a servo screw 12 mm long: caught, 1 problems
+  planted: a horn screw 25 mm long: caught, 2 problems
+  planted: a tube bolt 30 mm long: caught, 1 problems
+  planted: the gripper servo 2 mm forward: caught, 10 problems
+  planted: the hand bearing 2 mm back: caught, 3 problems
+  planted: gear pairs 1 mm too close: caught, 5 problems
+  planted: gear pairs 1.5 mm too far apart: caught, 5 problems
+  planted: the elbow bent to 172 degrees: caught, 8 problems
+  planted: the wrist bent to 130 degrees: caught, 6 problems
+  planted: the upper arm down to 100 degrees: caught, 9 problems
+  planted: the forearm left without its bearings: caught, 2 problems
+problems: {'screws': 0, 'shafts': 0, 'teeth': 0, 'overlaps': 0, 'range': 0, 'tools': 0, 'loose': 0, 'missed': 0}

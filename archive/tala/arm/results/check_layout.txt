@@ -1,0 +1,41 @@
+WAYS OF BUILDING IT. stretched and jobs are kg held with everything level and at the worst of the 16 kitchen jobs, every motor within its rating. Worst is over the arm 15% heavier and, with springs, 25% weak and strong. Pull is the middle pose, N. Speed is the hand going up at the rated load. Play is sideways, and up and down at most
+  as built, no spring, link elbow: $+0. stretched 2.27, worst 2.08 | jobs 2.50, worst 2.36 | pull 40 | speed 0.18 m/s | play 2.1, 3.5 mm | meets all
+  coil spring on the lift, lift 4:1: $+15. stretched 2.39, worst 2.31 | jobs 2.70, worst 2.63 | pull 38 | speed 0.20 m/s | play 2.1, 4.0 mm | meets all (hooks, cord and 8 more parts)
+  coil spring on the lift, lift 5.5:1: $+15. stretched 2.39, worst 2.31 | jobs 2.70, worst 2.63 | pull 44 | speed 0.18 m/s | play 2.1, 3.5 mm | meets all
+  no spring, lift 4:1: $+0. stretched 1.32, worst 1.14 | jobs 1.52, worst 1.34 | pull 29 | speed 0.20 m/s | play 2.1, 4.0 mm | falls short on stretched, jobs
+  no spring, lift 5:1: $+0. stretched 1.95, worst 1.77 | jobs 2.21, worst 2.03 | pull 38 | speed 0.19 m/s | play 2.1, 3.7 mm | falls short on stretched
+  no spring, lift 6.5:1: $+0. stretched 2.39, worst 2.31 | jobs 2.70, worst 2.63 | pull 44 | speed 0.17 m/s | play 2.1, 3.3 mm | meets all
+  the proposal: springs on both carry the arm and 1 kg, turn one servo at 2, lift and elbow 3, two wrist servos at 2.5: $+31. stretched 2.62, worst 2.14 | jobs 2.80, worst 2.25 | pull 16 | speed 0.34 m/s | play 14.2, 4.4 mm | falls short on side play (two springs)
+  the proposal without its springs: $+0. stretched 0.68, worst 0.50 | jobs 0.84, worst 0.66 | pull 15 | speed 0.34 m/s | play 14.2, 4.4 mm | falls short on stretched, jobs, side play
+  springs on both, lift and elbow 3, the rest as built: $+31. stretched 2.58, worst 2.14 | jobs 2.79, worst 2.25 | pull 20 | speed 0.34 m/s | play 2.1, 5.3 mm | falls short on play up and down (two springs, twice as fast, half the pull)
+  springs on both, ratios as built: $+31. stretched 2.58, worst 2.56 | jobs 3.37, worst 3.35 | pull 42 | speed 0.18 m/s | play 2.1, 3.5 mm | meets all (two springs)
+  counterweight, 2 kg at 120 mm behind the shoulder: $+6. stretched 2.39, worst 2.31 | jobs 2.70, worst 2.63 | pull 43 | speed 0.18 m/s | play 2.1, 3.5 mm | meets all (2 kg more on the base for each arm)
+  elbow motors at the elbow: $-4. stretched 0.61, worst 0.46 | jobs 0.74, worst 0.59 | pull 46 | speed 0.19 m/s | play 2.1, 3.5 mm | falls short on stretched, jobs (no link, 0.30 kg more at the elbow)
+  elbow motors at the elbow, lift 8:1: $-4. stretched 1.34, worst 1.19 | jobs 1.54, worst 1.39 | pull 53 | speed 0.15 m/s | play 2.1, 3.1 mm | falls short on stretched, jobs (the gear would be 192 mm across)
+  one servo at the lift: $-14. stretched 0.53, worst 0.34 | jobs 0.67, worst 0.49 | pull 16 | speed 0.18 m/s | play 2.1, 6.9 mm | falls short on stretched, jobs, play up and down
+  one servo at the lift with the coil spring: $+1. stretched 2.39, worst 1.76 | jobs 2.59, worst 1.89 | pull 27 | speed 0.18 m/s | play 2.1, 6.9 mm | falls short on stretched, jobs, play up and down
+  one servo at the elbow: $-14. stretched 0.91, worst 0.83 | jobs 1.08, worst 0.99 | pull 35 | speed 0.18 m/s | play 2.1, 5.4 mm | falls short on stretched, jobs, play up and down
+  one servo at the turn: $-14. stretched 2.27, worst 2.08 | jobs 2.50, worst 2.36 | pull 33 | speed 0.18 m/s | play 7.1, 3.5 mm | falls short on side play
+  one servo everywhere: $-42. stretched 0.53, worst 0.34 | jobs 0.67, worst 0.49 | pull 16 | speed 0.18 m/s | play 7.1, 8.7 mm | falls short on stretched, jobs, side play, play up and down
+  two servos at the wrist bend: $+14. stretched 2.27, worst 2.08 | jobs 2.50, worst 2.36 | pull 40 | speed 0.18 m/s | play 2.1, 2.5 mm | meets all
+  elbow 4:1: $+0. stretched 1.59, worst 1.50 | jobs 1.83, worst 1.74 | pull 37 | speed 0.22 m/s | play 2.1, 3.8 mm | falls short on stretched, jobs
+  bend 2.5:1: $+0. stretched 1.95, worst 1.92 | jobs 2.46, worst 2.33 | pull 40 | speed 0.18 m/s | play 2.1, 3.9 mm | falls short on stretched
+asked for: 2 kg stretched and at every job in the worst case, side play under 2.5 mm, up and down under 5 mm
+the cheapest that meets all of it: as built, no spring, link elbow
+THE SPRING THAT WAS WEIGHED, Century 5599, $13.52: 57 to 167 N and 212 to 305 mm over the range, 5.87 N m on the upper arm level
+  ok   longest, mm: 305, limit 325
+  ok   coil shear, MPa: 506, limit 863
+  ok   coil shear swinging, MPa, for endless life (Zimmerli): 167, limit 241
+  ok   hook bending, MPa: 964, limit 1438
+  if it breaks, the lift at 4:1 still holds 1.32 kg stretched, 2.39 with it
+A BELT TO THE ELBOW: 60 teeth each end, 95 mm across at the elbow, 188 N stretched with 2 kg and the arm 15% heavier, 328 N at the servos' limit, and as much again in both runs to keep it tight, 657 N on each shaft
+  printed pulley teeth at the limit, 6 in mesh, shear 1.8 of 27 MPa. Belt about $12, two idlers $4, a slotted tensioner (est), against about $7 for the rod, two more 608s and their pins
+  2 kg sinks the hand 2.1 mm from the belt's stretch, 2.1 mm from the rod and its bearings (est)
+LENGTHS AND THE ELBOW, 34 places, % with one hand and with both
+  as built, 300 and 240 mm: 96.3 and 95.2
+  elbow bending both ways, as a belt would allow: 96.9 and 95.7
+  270 and 240: 95.4 and 94.4
+  260 and 220: 93.6 and 92.5
+  240 and 200: 86.2 and 85.7
+  330 and 270: 97.4 and 96.4
+  ok   the arm as built meets all of it and nothing cheaper here does
