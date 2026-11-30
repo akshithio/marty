@@ -14,7 +14,7 @@ import look
 import simulate as S
 from model import Arm, REST, place
 
-OUT = Path(__file__).parent / 'media'
+OUT = Path(__file__).parents[3] / 'media' / 'tala' / 'arm'
 INK, BLUE, PAPER = (40, 40, 44), (20, 80, 170), (245, 245, 247)
 LEVEL = np.array([0, 0, D.LIMITS[2][0], 0, -D.LIMITS[2][0], 0])
 SHOW = np.radians([0, -35, 85, 0, 35, 0])

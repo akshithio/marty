@@ -1,11 +1,13 @@
 """The battery, the 12 V converter, the fuses and the wires, with every servo on the robot counted. Near empty is the hardest, because the battery then gives the most amps for the same watts."""
 import json
+import sys
 from pathlib import Path
 
+HERE = Path(__file__).parent
+sys.path.append(str(HERE.parent))
 import check_parts as C
 import robot as R
 
-HERE = Path(__file__).parent
 SERVO = dict(stall=2.7, rated=0.9, idle=0.18)  # A, one STS3215 at 12 V as DFRobot prints it
 PAIR = len(R.PAIR)  # servos on each wrist's pitch gear
 JOINT = 8  # an arm's servos at the shoulder and the elbow

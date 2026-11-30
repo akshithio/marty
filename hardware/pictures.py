@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 import robot as R
 
 HERE = Path(__file__).parent
-OUT = HERE / 'media'
+OUT = HERE.parent / 'media' / 'hardware'
 FONT = '/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 COLOR = dict(wood='.83 .68 .47 1', bar='.24 .26 .30 1', bought='.30 .33 .38 1', print='.42 .52 .58 1', theirs='.78 .80 .83 1', screw='.2 .2 .22 1')
 SPECIAL = [('axle block', '.42 .52 .58 1'), ('arm bolt', '.2 .2 .22 1'), ('brick', '.62 .30 .24 1'), ('battery', '.16 .42 .26 1'), ('rail', '.86 .87 .90 1'), ('block', '.22 .45 .75 1'), ('belt', '.10 .10 .11 1'), ('drive wheel', '.13 .13 .15 1'), ('caster', '.13 .13 .15 1'), ('wrist gear', '.85 .25 .20 1'), ('wrist pinion', '.20 .40 .85 1'),

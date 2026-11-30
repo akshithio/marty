@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).parent
 W, H, FPS = 1280, 720, 30
-OUT = HERE / 'media' / 'tala.mp4'
+OUT = HERE.parents[1] / 'media' / 'tala' / 'tala.mp4'
 
 
 def modules(folder, names):

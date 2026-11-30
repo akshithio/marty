@@ -2,8 +2,8 @@
 
 One arm costs about $329 when you build two, and it holds 2.27 kg straight out, 0.64 m from the shoulder, on ten $13.99 servos. It has six joints and a gripper, weighs 3.35 kg, reaches all 16 kitchen jobs with both hands, and prints on a 220 mm printer. The pair is $657.09 against $2,526.94 for two Seeed reBot B601-RS kits.
 
-![Lifting 2 kg and holding it straight out](media/lift.gif)
-![Opening a drawer](media/drawer.gif)
+![Lifting 2 kg and holding it straight out](../../../media/tala/arm/lift.gif)
+![Opening a drawer](../../../media/tala/arm/drawer.gif)
 
 It is drawn and checked on the computer. The first real one is still to be built.
 
@@ -28,8 +28,8 @@ It is drawn and checked on the computer. The first real one is still to be built
 | Printed | 33 pieces of 21 shapes, 1.51 kg of PETG, about 60 h |
 | Other parts | 29 bought, 7 cut, 125 screws, 27 nuts and washers, 8 shims |
 
-![The arm](media/arm.jpg)
-![The arm from behind](media/back.jpg)
+![The arm](../../../media/tala/arm/arm.jpg)
+![The arm from behind](../../../media/tala/arm/back.jpg)
 
 ## How it works
 
@@ -52,14 +52,14 @@ Every joint is a small servo slowed down by one pair of printed gears. All nine 
 
 | Shoulder, cut across | Turning shaft, cut along |
 |---|---|
-| ![shoulder](media/cut-shoulder.png) | ![turn](media/cut-turn.png) |
+| ![shoulder](../../../media/tala/arm/cut-shoulder.png) | ![turn](../../../media/tala/arm/cut-turn.png) |
 
 | Elbow, from above | Wrist and hand, from above |
 |---|---|
-| ![elbow](media/cut-elbow.png) | ![hand](media/cut-hand.png) |
+| ![elbow](../../../media/tala/arm/cut-elbow.png) | ![hand](../../../media/tala/arm/cut-hand.png) |
 
-![Sizes in mm](media/drawing.png)
-![Every part, pulled apart](media/exploded.jpg)
+![Sizes in mm](../../../media/tala/arm/drawing.png)
+![Every part, pulled apart](../../../media/tala/arm/exploded.jpg)
 
 ## What changed from the first idea
 
@@ -204,18 +204,18 @@ You need a drill with a 5 mm bit, a hacksaw, a file, hex keys of 2, 2.5, 3, 4 an
 
 | | |
 |---|---|
-| ![1](media/steps/01.jpg) | **1. Bracket.** Bolt the two flange bearings under its plates with four M5x20. Hang the two turn servos with four M2 each and bolt a pinion on each horn with four M3x20. |
-| ![2](media/steps/02.jpg) | **2. Head.** Put two servos and their pinions on each cheek. Clamp the 120 mm shaft in the floor, 1 mm below the top of its collar, with an M4x20. Bolt the cheeks on from below with four M4x25 and two M4x16, and the tie across the back with four M4x20. |
-| ![3](media/steps/03.jpg) | **3. Big gear and link.** Press two 608s in the gear and one in each eye. Screw the threaded rod into both eyes until the bearings are 300.0 mm apart, which the rod's own thread holds. Bolt the near eye to the gear's pin with the M8x25. |
-| ![4](media/steps/04.jpg) | **4. Roll gear.** Bolt it to the yoke with four M4x25, push the 105 mm shaft in and lock it with the M5x12 set screw. |
-| ![5](media/steps/05.jpg) | **5. Fork.** Hang the roll servo and its pinion, press in two 688s, push the roll shaft through and lock the collar with the M5x8 set screw so it turns with no slack. Bolt the far eye on with the M8x16. |
-| ![6](media/steps/06.jpg) | **6. Wrist.** Bend servo and pinion in the yoke. Press the 6805 and the hand servo in the cradle, the 625s in the yoke, and join them with the M5x25 and M5x16. |
-| ![7](media/steps/07.jpg) | **7. Palm.** Bolt it to the hand servo's horn with four M3x8. Hang the grip servo and its pinion. |
-| ![8](media/steps/08.jpg) | **8. Fingers.** Press a slide in each, run the 150 mm rod through both and pinch it with two M3x6. Mesh both racks with the fingers shut, then the cover with two M3x10. Glue on the pads. |
-| ![9](media/steps/09.jpg) | **9. Upper arm.** Press two 608s in the hub and two in the tongue. Slide both on the tube and bolt through with four M5x35. |
-| ![10](media/steps/10.jpg) | **10. Elbow.** Fork over the tongue with two shims on the left and the spacer on the right. Push the 62.5 mm shaft through and close it with two caps. |
-| ![11](media/steps/11.jpg) | **11. Shoulder.** Hold the arm and the big gear between the cheeks with two shims at each of the three gaps, push the 95 mm shaft through and close it with two caps. |
-| ![12](media/steps/12.jpg) | **12. On the base.** Screw the bracket to the panel with four M5x45, drop the head's shaft through both bearings and tighten their set screws. |
+| ![1](../../../media/tala/arm/steps/01.jpg) | **1. Bracket.** Bolt the two flange bearings under its plates with four M5x20. Hang the two turn servos with four M2 each and bolt a pinion on each horn with four M3x20. |
+| ![2](../../../media/tala/arm/steps/02.jpg) | **2. Head.** Put two servos and their pinions on each cheek. Clamp the 120 mm shaft in the floor, 1 mm below the top of its collar, with an M4x20. Bolt the cheeks on from below with four M4x25 and two M4x16, and the tie across the back with four M4x20. |
+| ![3](../../../media/tala/arm/steps/03.jpg) | **3. Big gear and link.** Press two 608s in the gear and one in each eye. Screw the threaded rod into both eyes until the bearings are 300.0 mm apart, which the rod's own thread holds. Bolt the near eye to the gear's pin with the M8x25. |
+| ![4](../../../media/tala/arm/steps/04.jpg) | **4. Roll gear.** Bolt it to the yoke with four M4x25, push the 105 mm shaft in and lock it with the M5x12 set screw. |
+| ![5](../../../media/tala/arm/steps/05.jpg) | **5. Fork.** Hang the roll servo and its pinion, press in two 688s, push the roll shaft through and lock the collar with the M5x8 set screw so it turns with no slack. Bolt the far eye on with the M8x16. |
+| ![6](../../../media/tala/arm/steps/06.jpg) | **6. Wrist.** Bend servo and pinion in the yoke. Press the 6805 and the hand servo in the cradle, the 625s in the yoke, and join them with the M5x25 and M5x16. |
+| ![7](../../../media/tala/arm/steps/07.jpg) | **7. Palm.** Bolt it to the hand servo's horn with four M3x8. Hang the grip servo and its pinion. |
+| ![8](../../../media/tala/arm/steps/08.jpg) | **8. Fingers.** Press a slide in each, run the 150 mm rod through both and pinch it with two M3x6. Mesh both racks with the fingers shut, then the cover with two M3x10. Glue on the pads. |
+| ![9](../../../media/tala/arm/steps/09.jpg) | **9. Upper arm.** Press two 608s in the hub and two in the tongue. Slide both on the tube and bolt through with four M5x35. |
+| ![10](../../../media/tala/arm/steps/10.jpg) | **10. Elbow.** Fork over the tongue with two shims on the left and the spacer on the right. Push the 62.5 mm shaft through and close it with two caps. |
+| ![11](../../../media/tala/arm/steps/11.jpg) | **11. Shoulder.** Hold the arm and the big gear between the cheeks with two shims at each of the three gaps, push the 95 mm shaft through and close it with two caps. |
+| ![12](../../../media/tala/arm/steps/12.jpg) | **12. On the base.** Screw the bracket to the panel with four M5x45, drop the head's shaft through both bearings and tighten their set screws. |
 
 Then set every servo's torque limit to 70% of stall and the two elbow servos to 50%, its temperature limit to 70 C, and its overload cutout to 2 s. Give the second servo of each pair a target a few steps off the first so the two lean on each other.
 
@@ -271,7 +271,7 @@ One USB adapter drives all ten servos on one wire, numbered 1 to 10 from the tur
 | WowRobo's servos come with a horn, M2x6 screws and a lead each, leads of 26 AWG | estimate |
 | shipping, tube, threaded rod, 6805, pads, leads, wire, fuses | estimate, marked in the list |
 | flange bearing sizes and loads, bearing clearance 0.015 mm, 12 g of cable a servo | estimate |
-| opening forces of drawers and doors | [research/idea-alohamini2-and-doors.md](../../research/idea-alohamini2-and-doors.md) |
+| opening forces of drawers and doors | [research/idea-alohamini2-and-doors.md](../../../ref/research/idea-alohamini2-and-doors.md) |
 | print time | 25 g an hour, estimate |
 
 ## Files
@@ -290,5 +290,5 @@ One USB adapter drives all ten servos on one wire, numbered 1 to 10 from the tur
 | [simulate.py](simulate.py) | the arm moving under its servos |
 | [bom.py](bom.py) | the parts list |
 | [export.py](export.py) | [out/arm.step](out/arm.step), [out/print](out/print), [out/cut](out/cut) |
-| [pictures.py](pictures.py), [look.py](look.py) | everything in [media](media) |
+| [pictures.py](pictures.py), [look.py](look.py) | everything in [media](../../../media/tala/arm) |
 | [run_all.py](run_all.py) | all of it, into [results](results) |

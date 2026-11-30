@@ -7,6 +7,7 @@ import numpy as np
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE / 'reach'))
+sys.path.append(str(HERE.parent))
 import kitchen as K
 import places
 import robot as R

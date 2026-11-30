@@ -16,7 +16,7 @@ import film
 import look
 from model import Base
 
-OUT = Path(__file__).parent / 'media'
+OUT = Path(__file__).parents[3] / 'media' / 'tala' / 'base'
 INK, BLUE, WOOD = (40, 40, 44), (20, 80, 170), (226, 190, 140)
 FRONT, BACK = 145, 35
 BELOW = '<light pos="1.2 .8 -2" dir="-.5 -.35 1" diffuse=".45 .45 .45" castshadow="false"/><light pos="-1.2 -.4 -2" dir=".5 .2 1" diffuse=".25 .25 .25" castshadow="false"/>'  # for looking up at the deck

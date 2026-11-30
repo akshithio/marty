@@ -1,16 +1,16 @@
 # Kitchen robot
 
-A two-arm robot that works in a kitchen. Each arm is on its own lift, on a base that drives. It costs **$1,772.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/build-guide.pdf).
+A two-arm robot that works in a kitchen. Each arm is on its own lift, on a base that drives. It costs **$1,772.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
 
 The arms, hands, firmware and software are [AhaRobot's](https://arxiv.org/abs/2503.10070), whose published robot has run six tasks with learned policies (5 to 10 of 10 successes each). The frame, lift and drive are redrawn for parts sold here, with four changes: rails 30 cm taller, a wrist gear, two rear wheels and bricks for weight.
 
 Weight, reach, strength and electrical numbers on this page are calculated from the drawing.
 
-![](hardware/media/robot.gif)
+![](media/hardware/robot.gif)
 
-| <img src="hardware/media/front.jpg" width="400"> | <img src="hardware/media/back.jpg" width="400"> |
+| <img src="media/hardware/front.jpg" width="400"> | <img src="media/hardware/back.jpg" width="400"> |
 |---|---|
-| <img src="hardware/media/floor.jpg" width="400"> | <img src="hardware/media/top.jpg" width="400"> |
+| <img src="media/hardware/floor.jpg" width="400"> | <img src="media/hardware/top.jpg" width="400"> |
 
 ## At a glance
 
@@ -19,7 +19,7 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 | Cost | $1,773 |
 | Weight | 53 kg |
 | Kitchen jobs reached | 14 of 16, both hands |
-| [34 places in a home](hardware/reach/places.py) | 87.1% one hand, 85.6% both |
+| [34 places in a home](hardware/tests/reach/places.py) | 87.1% one hand, 85.6% both |
 | Shoulder height | 0.30 to 1.59 m |
 | Held level in one hand | 2.9 kg for minutes, 1.5 kg for hours |
 | Carried with the hand pointing down | 4.2 kg each, set by the lift motor |
@@ -30,11 +30,11 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 | Driving | forward, back and turning in place |
 | On a charge | 1.1 hours, both arms holding and driving a third of the time |
 
-| <img src="hardware/media/wrist.jpg" width="400"> | <img src="hardware/media/lift.jpg" width="400"> | <img src="hardware/media/drive.jpg" width="400"> |
+| <img src="media/hardware/wrist.jpg" width="400"> | <img src="media/hardware/lift.jpg" width="400"> | <img src="media/hardware/drive.jpg" width="400"> |
 |---|---|---|
 | The wrist gear, red, with both servos' small gears in blue | Lift motors behind the column | Bricks, battery and stop switch |
 
-![The wrist pulled apart](hardware/media/wrist-exploded.jpg)
+![The wrist pulled apart](media/hardware/wrist-exploded.jpg)
 
 The wrist pulled apart. The bracket is orange, the gear red, the two small gears blue, the cover yellow and the servos black.
 
@@ -175,7 +175,7 @@ The hoverboard's axle sets the size of one printed part. The block is drawn for 
 
 ## Wiring and software
 
-The [build guide](hardware/build-guide.pdf) has the wiring table and the order to flash the boards. The patches to AhaRobot's code are in [software](hardware/software), and the electrical check is [check_power.py](hardware/check_power.py).
+The [build guide](hardware/guide/build-guide.pdf) has the wiring table and the order to flash the boards. The patches to AhaRobot's code are in [software](hardware/software), and the electrical check is [check_power.py](hardware/tests/check_power.py).
 
 ## How it was checked
 
@@ -183,11 +183,11 @@ These checks run on the drawing. The robot is not built yet.
 
 | Check | Result |
 |---|---|
-| [Fit](hardware/check_fit.py) | 76 positions of 513 parts, 0 overlaps. The hand touches its own wrist in 5 extreme poses, where AhaRobot's does too |
-| [Reach](hardware/check_reach.py) | 14 of 16 kitchen jobs. The middle and top shelves of an upper cabinet are out of reach |
-| [Tipping](hardware/check_stand.py) | 22 of 22, with doors, fridges, shoves and a 10 degree floor |
-| [Strength](hardware/check_parts.py) | 88 of 89. The one that fails is AhaRobot's shoulder mount, which holds 1.5 kg straight out for hours but 3 kg for minutes |
-| [Electrical](hardware/check_power.py) | 24 of 24, with all 26 servos counted and the battery near empty |
+| [Fit](hardware/tests/check_fit.py) | 76 positions of 513 parts, 0 overlaps. The hand touches its own wrist in 5 extreme poses, where AhaRobot's does too |
+| [Reach](hardware/tests/check_reach.py) | 14 of 16 kitchen jobs. The middle and top shelves of an upper cabinet are out of reach |
+| [Tipping](hardware/tests/check_stand.py) | 22 of 22, with doors, fridges, shoves and a 10 degree floor |
+| [Strength](hardware/tests/check_parts.py) | 88 of 89. The one that fails is AhaRobot's shoulder mount, which holds 1.5 kg straight out for hours but 3 kg for minutes |
+| [Electrical](hardware/tests/check_power.py) | 24 of 24, with all 26 servos counted and the battery near empty |
 
 The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating is 0.98 N m), and that the two servos on each wrist share the load equally.
 
@@ -195,9 +195,11 @@ The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating i
 
 | Folder | What is in it |
 |---|---|
-| [hardware](hardware) | The robot on this page, its drawing, cut files, software patches and checks |
+| [hardware](hardware) | The robot on this page, its drawing, build guide and software patches |
 | [hardware/prints](hardware/prints) | Every part to print, as STL |
 | [hardware/cuts](hardware/cuts) | The plywood and bar cutting drawings |
+| [hardware/tests](hardware/tests) | The five tests, and what they found in [results](hardware/tests/results) |
+| [media](media) | Every picture, GIF and video |
 | [ref](ref) | Reference, AhaRobot's own files in [ref/aharobot](ref/aharobot) and what was read in [ref/research](ref/research) |
 | [archive](archive) | Earlier designs of the base, the arms and the frame |
 

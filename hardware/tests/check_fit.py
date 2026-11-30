@@ -1,15 +1,17 @@
 """Nothing runs into anything: every pair of parts, screws and nuts too, with both carriages at five heights, the hand through its pitch and roll, the wrist through its yaw, and the gear through a tooth."""
 import json
 import multiprocessing as mp
+import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import cadquery as cq
 import numpy as np
 
+HERE = Path(__file__).parent
+sys.path.append(str(HERE.parent))
 import robot as R
 
-HERE = Path(__file__).parent
 SMALL = 4.0  # mm3, what counts as touching
 
 

@@ -2,13 +2,13 @@
 
 A base for two arms, cut from one 4 x 8 ft sheet of 1/2 in plywood, for **$1,305.18** with the computer, battery, charger and shipping. It drives in every direction, lifts both arms from 470 to 1660 mm and weighs 48.0 kg with two Maker Arms on it.
 
-![The lift through its whole travel, front and back](media/travel.gif)
+![The lift through its whole travel, front and back](../../../media/tala/base/travel.gif)
 
-[Clip](media/base.mp4), [STEP](out/base.step)
+[Clip](../../../media/tala/base/base.mp4), [STEP](out/base.step)
 
-| <img src="media/front.jpg" width="400"> | <img src="media/back.jpg" width="400"> |
+| <img src="../../../media/tala/base/front.jpg" width="400"> | <img src="../../../media/tala/base/back.jpg" width="400"> |
 |---|---|
-| <img src="media/carriage.jpg" width="400"> | <img src="media/top.jpg" width="400"> |
+| <img src="../../../media/tala/base/carriage.jpg" width="400"> | <img src="../../../media/tala/base/top.jpg" width="400"> |
 
 ## At a glance
 
@@ -30,7 +30,7 @@ A base for two arms, cut from one 4 x 8 ft sheet of 1/2 in plywood, for **$1,305
 | Size | 578 wide, 618 long, 1.65 m tall, the camera post 440 mm above the shoulders |
 | Deck | 83.9 mm high, goes under a 102 mm toe space |
 
-![Side, front and top views with sizes in mm](media/drawing.png)
+![Side, front and top views with sizes in mm](../../../media/tala/base/drawing.png)
 
 ## How it works
 
@@ -42,10 +42,10 @@ A base for two arms, cut from one 4 x 8 ft sheet of 1/2 in plywood, for **$1,305
 | Ends of the travel | Two blocks on the carriage meet the lid at the top and a stop meets it at the bottom, both with rubber feet. The motor is held to a quarter of its pull, so it finds the top by pressing on it |
 | Weight | Bricks and the battery at the back edge |
 
-| <img src="media/axle.png" width="400"> | <img src="media/under.jpg" width="400"> |
+| <img src="../../../media/tala/base/axle.png" width="400"> | <img src="../../../media/tala/base/under.jpg" width="400"> |
 |---|---|
 | The front left wheel cut through its axle | The ribs, rails and strips under the deck |
-| <img src="media/behind.jpg" width="400"> | <img src="media/wheel.jpg" width="400"> |
+| <img src="../../../media/tala/base/behind.jpg" width="400"> | <img src="../../../media/tala/base/wheel.jpg" width="400"> |
 | Boards, battery and bricks | A wheel in its outer rail, and the braces |
 
 ## Parts
@@ -100,7 +100,7 @@ The list is for Maker Arms. Arms of 6.7 kg take eight bricks in place of four.
 
 Everything comes out of one 2438 x 1219 mm sheet (46 wooden parts, 79 pieces, 2340 mm of its length) with straight cuts, and the grain runs the way the table says. Outlines and holes are in [out/cut](out/cut), one file for each shape with the count in its name. Drill the inside corners of the deck and the carriage panel before sawing to them.
 
-![How every piece comes out of one sheet](media/sheet.png)
+![How every piece comes out of one sheet](../../../media/tala/base/sheet.png)
 
 | Piece | Qty | Layers | Size | Grain |
 |---|---:|---:|---|---|
@@ -131,7 +131,7 @@ Everything comes out of one 2438 x 1219 mm sheet (46 wooden parts, 79 pieces, 23
 | bump block | 2 | 2 | 32 x 40 mm | either way |
 | corner | 4 | 2 | 23.8 x 23.8 mm | either way |
 
-![Every piece with holes, to scale](media/plates.png)
+![Every piece with holes, to scale](../../../media/tala/base/plates.png)
 
 The middle strips are for the outer rails too.
 
@@ -141,12 +141,12 @@ What each step adds is in color.
 
 | | |
 |---|---|
-| <img src="media/steps/01.jpg" width="400"><br>**1. Lift head.** On the bench, stand the two cheeks on the lid with glue and screws from below. Bolt the lift motor to the left cheek with four M4x30. Slide the sprocket on until its teeth line up with the slots, with 1 mm shims beside it, and set the bearing in the right cheek in thick epoxy with the shaft in it. | <img src="media/steps/02.jpg" width="400"><br>**2. Deck.** Upside down. Glue the double inner rails, ribs and ties to the deck, screw them, then glue square strips into the corners, along both sides of the double inner rails, along the outer edges, across the deck behind the front motors, and a short block in each inside corner behind the motors. |
-| <img src="media/steps/03.jpg" width="400"><br>**3. Column.** Glue and screw the front and the two sides into a box, with square strips inside the foot of the front and of each side. Stand it on the deck and screw it from below. The lift head goes on top. Leave the back off. | <img src="media/steps/04.jpg" width="400"><br>**4. Feet.** Glue the two long braces flat to the column and down to the deck, with a double square strip along the foot of each. Screw both from below. The bottom stop and its two rubber feet go in front of the column. |
-| <img src="media/steps/05.jpg" width="400"><br>**5. Wheels.** Bolt a hub to the deep side of each wheel with four M4x12 and each motor to its inner rail with four M4x30. Slide the wheel on, then 12 mm and 8 mm of spacer, then the outer rail. Set the bearing in its 1 in pocket in thick epoxy with the shaft in place, so it lines up. Seen from above, the rollers of the four wheels make an X. | <img src="media/steps/06.jpg" width="400"><br>**6. Rails.** Drill through the rail into the column at every third hole and bolt with M4x30 into tee nuts. Set the second rail level with the first. |
-| <img src="media/steps/07.jpg" width="400"><br>**7. Carriage.** Glue two layers for the panel. Bolt it to the four blocks with M4x30 over 1.5 mm washers, each screw short of the bottom of its 5 mm thread. Glue and screw the two bump blocks behind it. Run the chain from the corner brace, up over the sprocket, down the inside of the column, and hang the 1 lb weight on its end. Screw the cable chain between the cleat and the panel. | <img src="media/steps/08.jpg" width="400"><br>**8. Camera post.** One M5x35 at each of its two holes. |
-| <img src="media/steps/09.jpg" width="400"><br>**9. Back and boards.** Screw the back onto the column, then the boards, converters, resistor and stop switch onto it. | <img src="media/steps/10.jpg" width="400"><br>**10. Bricks and battery.** Four bricks in two layers at the back edge in construction adhesive, the battery flat on a foam mat, and two cam straps round it and the top layer. Arms of 6.7 kg take eight bricks. |
-| <img src="media/steps/11.jpg" width="400"><br>**11. Arms.** Four M5x35 each into tee nuts. |   |
+| <img src="../../../media/tala/base/steps/01.jpg" width="400"><br>**1. Lift head.** On the bench, stand the two cheeks on the lid with glue and screws from below. Bolt the lift motor to the left cheek with four M4x30. Slide the sprocket on until its teeth line up with the slots, with 1 mm shims beside it, and set the bearing in the right cheek in thick epoxy with the shaft in it. | <img src="../../../media/tala/base/steps/02.jpg" width="400"><br>**2. Deck.** Upside down. Glue the double inner rails, ribs and ties to the deck, screw them, then glue square strips into the corners, along both sides of the double inner rails, along the outer edges, across the deck behind the front motors, and a short block in each inside corner behind the motors. |
+| <img src="../../../media/tala/base/steps/03.jpg" width="400"><br>**3. Column.** Glue and screw the front and the two sides into a box, with square strips inside the foot of the front and of each side. Stand it on the deck and screw it from below. The lift head goes on top. Leave the back off. | <img src="../../../media/tala/base/steps/04.jpg" width="400"><br>**4. Feet.** Glue the two long braces flat to the column and down to the deck, with a double square strip along the foot of each. Screw both from below. The bottom stop and its two rubber feet go in front of the column. |
+| <img src="../../../media/tala/base/steps/05.jpg" width="400"><br>**5. Wheels.** Bolt a hub to the deep side of each wheel with four M4x12 and each motor to its inner rail with four M4x30. Slide the wheel on, then 12 mm and 8 mm of spacer, then the outer rail. Set the bearing in its 1 in pocket in thick epoxy with the shaft in place, so it lines up. Seen from above, the rollers of the four wheels make an X. | <img src="../../../media/tala/base/steps/06.jpg" width="400"><br>**6. Rails.** Drill through the rail into the column at every third hole and bolt with M4x30 into tee nuts. Set the second rail level with the first. |
+| <img src="../../../media/tala/base/steps/07.jpg" width="400"><br>**7. Carriage.** Glue two layers for the panel. Bolt it to the four blocks with M4x30 over 1.5 mm washers, each screw short of the bottom of its 5 mm thread. Glue and screw the two bump blocks behind it. Run the chain from the corner brace, up over the sprocket, down the inside of the column, and hang the 1 lb weight on its end. Screw the cable chain between the cleat and the panel. | <img src="../../../media/tala/base/steps/08.jpg" width="400"><br>**8. Camera post.** One M5x35 at each of its two holes. |
+| <img src="../../../media/tala/base/steps/09.jpg" width="400"><br>**9. Back and boards.** Screw the back onto the column, then the boards, converters, resistor and stop switch onto it. | <img src="../../../media/tala/base/steps/10.jpg" width="400"><br>**10. Bricks and battery.** Four bricks in two layers at the back edge in construction adhesive, the battery flat on a foam mat, and two cam straps round it and the top layer. Arms of 6.7 kg take eight bricks. |
+| <img src="../../../media/tala/base/steps/11.jpg" width="400"><br>**11. Arms.** Four M5x35 each into tee nuts. |   |
 
 The screws in the model are 55 M4x30, 16 M4x12, 10 M5x35 and 205 wood screws (177 of 1 1/4 in, 4 of 1 3/4 in and 24 of 2 in).
 
@@ -196,7 +196,7 @@ The Pico turns each wheel by its encoder and gives a stopped wheel 65% of full v
 | The solvers against sums done by hand | all agree | [fea.py](fea.py) |
 | One sheet, straight cuts, grain the right way | fits, 2340 of 2438 mm | [export.py](export.py) |
 
-![Forward, sideways and spin](media/drive.gif)
+![Forward, sideways and spin](../../../media/tala/base/drive.gif)
 
 - Ten turns in place come out 0.03% from the wheels' count, and the middle wanders 4.9 mm. A 2 m square ends 0.7 and 1.0 mm from where it began.
 - The glue joint with the least to spare is rib 3 to the inner rail, 0.58 MPa of 1, 1.7 times over.
@@ -204,9 +204,9 @@ The Pico turns each wheel by its encoder and gives a stopped wheel 65% of full v
 - Every strip it has to cross was laid in eight places over one roller pitch. 128 of 128 crossings succeed, and the hardest hit on one wheel is 1010 N.
 - What stops it is a 13 mm strip with a 1 in 1 slope taken at 0.3 m/s, a 13 mm strip with 6.7 kg arms straight out and 2 kg in each hand, and a 13 mm strip taken sideways.
 
-| <img src="media/strip.gif" width="400"> | <img src="media/lift.gif" width="400"> |
+| <img src="../../../media/tala/base/strip.gif" width="400"> | <img src="../../../media/tala/base/lift.gif" width="400"> |
 |---|---|
-| <img src="media/tilt.gif" width="400"> | <img src="media/push.gif" width="400"> |
+| <img src="../../../media/tala/base/tilt.gif" width="400"> | <img src="../../../media/tala/base/push.gif" width="400"> |
 
 ## Taken as given
 

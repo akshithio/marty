@@ -12,7 +12,7 @@ import simulate as S
 from model import Base
 
 W, H, FPS = 1280, 720, 30
-OUT = Path(__file__).parent / 'media' / 'base.mp4'
+OUT = Path(__file__).parents[3] / 'media' / 'tala' / 'base' / 'base.mp4'
 PARTS = (('drive', 10.4), ('strip', 7.5), ('lift', 9.0), ('tilt', 5.0), ('push', 5.0))  # seconds of each
 
 

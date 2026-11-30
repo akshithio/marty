@@ -1,14 +1,16 @@
 """Does it stay up: every push, tilt and stop it has to take, from the masses in the drawing, with each caster swiveled whichever way is worst."""
 import json
 import math
+import sys
 from pathlib import Path
 
 import cadquery as cq
 import numpy as np
 
+HERE, G = Path(__file__).parent, 9.81
+sys.path.append(str(HERE.parent))
 import robot as R
 
-HERE, G = Path(__file__).parent, 9.81
 DOOR, FRIDGE = 57.5, 35.0  # N, the hardest spring-closed door and the hardest fridge of 31 measured in homes (Jain and others, BioRob 2010)
 SHARE = 0.13  # of the weight, sideways at up to 1.5 m, IEC 62368-1
 WORK, HIGH = 1.1, (R.LOW + R.TRAVEL + R.SHOULDER['up']) / 1000

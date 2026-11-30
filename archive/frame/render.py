@@ -12,7 +12,7 @@ import motion
 import scene
 from arms import ARMS
 
-OUT = Path(__file__).parent.parent / 'media' / 'sim'
+OUT = Path(__file__).parents[2] / 'media' / 'sim'
 W, H, FPS = 1280, 720, 30
 V_JOINT, V_BASE, V_LIFT, HOLD = 1.5, 0.4, 0.25, 0.7  # rad/s, m/s, m/s, s. assumed, the same for every robot
 FONT = '/System/Library/Fonts/Supplemental/Arial Bold.ttf'
