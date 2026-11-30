@@ -1,6 +1,6 @@
 # Kitchen robot
 
-A two-arm robot that drives, lifts its arms and works in a kitchen. Two arms, each on its own lift, on a base that drives, for **$1,642.89** with three cameras, battery, charger and shipping. A Raspberry Pi 5 to run it adds $129.95. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/build-guide.pdf).
+A two-arm robot that works in a kitchen. Each arm is on its own lift, on a base that drives. It costs **$1,772.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/build-guide.pdf).
 
 The arms, hands, firmware and software are [AhaRobot's](https://arxiv.org/abs/2503.10070), whose published robot has run six tasks with learned policies (5 to 10 of 10 successes each). The frame, lift and drive are redrawn for parts sold here, with four changes: rails 30 cm taller, a wrist gear, two rear wheels and bricks for weight.
 
@@ -18,7 +18,7 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 
 |  | This one |
 |---|---|
-| Cost without a computer | $1,643 |
+| Cost | $1,773 |
 | Weight | 53 kg |
 | Kitchen jobs reached | 14 of 16, both hands |
 | [34 places in a home](hardware/reach/places.py) | 87.1% one hand, 85.6% both |
@@ -42,9 +42,9 @@ The wrist pulled apart. The bracket is orange, the gear red, the two small gears
 
 ## Parts
 
-Prices were read on November 30, 2026. `page` was read on the store's own page ($1,279 of the robot), `listing` in a list of search results ($37), and `estimate` is mine ($327).
+Prices were read on November 30, 2026. `page` was read on the store's own page ($1,409 of the total), `listing` in a list of search results ($37), and `estimate` is mine ($327).
 
-|  | Part | Qty | Cost | Price read |
+| | Part | Qty | Cost | Price read |
 |---|---|---:|---:|---|
 | **Arms** | STS3215 servo, 12 V 30 kg, pack of 10 | 2 | $279.80 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) |
 |  | the same, one at a time | 6 | $95.94 | page, [WowRobo](https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100) |
@@ -81,10 +81,9 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 |  | stop switch, 48 V 125 A | 1 | $24.15 | page, [Friday Parts](https://www.fridayparts.com/48v-125a-electric-pallet-truck-emergency-stop-switch-1115-510008-00-for-big-joe-forklift-ez30-e30-d40-ez40) |
 |  | fuses and holders, 12, 14, 16 and 18 AWG wire, plugs, terminal blocks, 12 V to 5 V 5 A | 1 | $56.00 | estimate |
 | **Shipping** | all the stores that charge it | 1 | $85.00 | estimate |
-|  | **The robot** |  | **$1,642.89** |  |
 | **Computer** | Raspberry Pi 5, 4 GB | 1 | $110.00 | page, [PiShop](https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/) |
 |  | 32 GB card | 1 | $19.95 | page, [PiShop](https://www.pishop.us/product/class-10-microsd-card-with-raspberry-pi-os-bookworm-32gb/) |
-|  | **With the computer** |  | **$1,772.84** |  |
+| | **Total** | | **$1,772.84** | |
 
 ## Cut and print
 
@@ -182,24 +181,17 @@ The [build guide](hardware/build-guide.pdf) has the wiring table and the order t
 
 ## How it was checked
 
-| Check | Result | File |
-|---|---|---|
-| Nothing touches anything else, screws and nuts too, with the carriages at five heights, the hand through its pitch at three rolls, the wrist through its yaw, and the gear through a tooth | 76 positions of 513 parts, 0 overlaps. In 5 of them, the hand up 30 degrees or more and rolled outward, AhaRobot's own wrist touches and so does this one, by less. Rolled inward it is clear, and the gripper is the same either way | [check_fit.py](hardware/check_fit.py) |
-| Reach, with the arm kept clear of furniture and of the robot | 14 of 16 jobs, 85.6% of 34 places with both hands | [check_reach.py](hardware/check_reach.py) |
-| Tipping with each caster turned any way, doors, fridges, shoves, a 10 degree floor, stopping | 22 of 22 pass | [check_stand.py](hardware/check_stand.py) |
-| Strength, creep, stiffness, lift motors, gear teeth, ramp, and every screw's length | 88 of 89 pass. The other one is their own shoulder mount with 3 kg straight out for hours, which it holds for minutes, or 1.5 kg for hours | [check_parts.py](hardware/check_parts.py) |
-| Battery, 12 V converter, fuses and wires, with all 26 servos counted, near empty, both arms at their most | 24 of 24 pass, 1.1 hours on a charge | [check_power.py](hardware/check_power.py) |
-| The patches | apply cleanly, and the pitch joint's whole range converts there and back within 0.0008 rad | [software](hardware/software) |
+These checks run on the drawing. The robot is not built yet.
 
-The jobs out of reach are the middle and top shelves of an upper cabinet. The tipping test takes the hardest door, 57.5 N, and fridge, 35 N, of 31 measured in homes (Jain and others, 2010) 1.3 times over. The middle fridge and oven are from arXiv 2611.32967.
+| Check | Result |
+|---|---|
+| [Fit](hardware/check_fit.py) | 76 positions of 513 parts, 0 overlaps. The hand touches its own wrist in 5 extreme poses, where AhaRobot's does too |
+| [Reach](hardware/check_reach.py) | 14 of 16 kitchen jobs. The middle and top shelves of an upper cabinet are out of reach |
+| [Tipping](hardware/check_stand.py) | 22 of 22, with doors, fridges, shoves and a 10 degree floor |
+| [Strength](hardware/check_parts.py) | 88 of 89. The one that fails is AhaRobot's shoulder mount, which holds 1.5 kg straight out for hours but 3 kg for minutes |
+| [Electrical](hardware/check_power.py) | 24 of 24, with all 26 servos counted and the battery near empty |
 
-Taken as given
-- A servo holds 1.47 N m for as long as needed. One was [measured](https://robonine.com/testing-of-feetech-sts3215-servomotor-backlash-repeatability-and-torque/) holding that still for an hour at a steady 48 C. Moving back and forth for two hours it reached 71 C and overheated. Feetech's own rating is 0.98 N m, at which a hand holds 1.9 kg level.
-- A 3 N m lift motor gives 1.5 N m at 257 turns a minute on 36 V, and its shaft takes 285 N of belt. The usual catalog figure for a NEMA 23 is 75 N at 20 mm, and its front bearing lasts 900 million turns at 285 N by its own rating.
-- A hoverboard motor gives 5.2 N m at 10 A.
-- Printed PETG-CF breaks at 42 MPa and holds 15 MPa for months. Two plywood layers break at 30 MPa.
-- A servo's output bearing takes its pinion's 118 N, and the two servos on a wrist gear share the load equally.
-- The arms weigh what their robot description says plus a webcam and the two-servo wrist, 2.58 kg each. Printed parts are taken as 2500 MPa stiff.
+The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating is 0.98 N m), and that the two servos on each wrist share the load equally.
 
 ## Folders
 

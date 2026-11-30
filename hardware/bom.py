@@ -47,24 +47,20 @@ ROWS = [  # group, part, qty, each, store, link, how, what AhaRobot's own list h
 
 
 def total(how=None, group=None):
-    """Without the computer, as AhaRobot counts it, unless a group is named."""
-    return round(sum(q * e for g, _, q, e, _, _, h, _ in ROWS if how in (None, h) and (g == group if group else g != 'Computer')), 2)
+    return round(sum(q * e for g, _, q, e, _, _, h, _ in ROWS if how in (None, h) and group in (None, g)), 2)
 
 
 def table():
-    out, last = ['| | Part | Qty | Cost | Price read | In place of |', '|---|---|---:|---:|---|---|'], ''
-    for g, p, q, e, s, u, h, t in ROWS:
-        if g == 'Computer' != last:
-            out.append(f'| | **The robot** | | **${total():,.2f}** | | |')
+    out, last = ['| | Part | Qty | Cost | Price read |', '|---|---|---:|---:|---|'], ''
+    for g, p, q, e, s, u, h, _ in ROWS:
         where = f'[{s}]({u})' if u else s
-        out.append(f'| {"**" + g + "**" if g != last else ""} | {p} | {q} | ${q * e:,.2f} | {h}{", " + where if where else ""} | {t} |')
+        out.append(f'| {"**" + g + "**" if g != last else ""} | {p} | {q} | ${q * e:,.2f} | {h}{", " + where if where else ""} |')
         last = g
-    out.append(f'| | **With the computer** | | **${total() + total(group="Computer"):,.2f}** | | |')
+    out.append(f'| | **Total** | | **${total():,.2f}** | |')
     return '\n'.join(out)
 
 
 if __name__ == '__main__':
-    groups = list(dict.fromkeys(r[0] for r in ROWS))
-    out = dict(robot=total(), computer=total(group='Computer'), total=round(total() + total(group='Computer'), 2), by_group={g: total(group=g) for g in groups}, robot_read_on_the_page=total('page'), robot_read_in_a_listing=total('listing'), robot_estimated=total('estimate'))
+    out = dict(total=total(), by_group={g: total(group=g) for g in dict.fromkeys(r[0] for r in ROWS)}, read_on_the_page=total('page'), read_in_a_listing=total('listing'), estimated=total('estimate'))
     print(out)
     (HERE / 'results' / 'bom.json').write_text(json.dumps(out, indent=1))
