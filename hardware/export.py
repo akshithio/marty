@@ -10,7 +10,7 @@ import cuts
 import robot as R
 
 HERE = Path(__file__).parent
-OUT, PRINTS = HERE / 'out', HERE / 'prints'
+PRINTS = HERE / 'prints'
 THEIR_PRINTS = {'ShoulderMotorMount': 4, 'ShoulderMount': 8, 'ElbowMotorMount': 4, 'WristYaw': 2, 'WristRoll': 1, 'WristRoll_Mirrored': 1, 'Effector': 2, 'Finger': 2, 'FingerOppo': 2, 'Rack': 4, 'Gear': 2}
 SOLID = 0.55  # 4 walls and 40% fill weigh about 55% of solid
 
@@ -54,14 +54,13 @@ def prints():
 
 
 if __name__ == '__main__':
-    OUT.mkdir(exist_ok=True)
     pr, wd = prints(), cuts.plywood()
     cuts.alum()
     a = cq.Assembly()
     for p in R.build(0.4):
         if p.kind not in ('theirs', 'screw') and not p.name.startswith('wrist servo'):
             a.add(p.shape, name=p.name)
-    a.export(str(OUT / 'robot.step'))
+    a.export(str(HERE / 'robot.step'))
     out = dict(print=[dict(part=n, count=k, grams_each=g, on_the_bed_mm2=z) for n, k, g, z in pr], print_grams=sum(k * g for _, k, g, _ in pr), wood=[dict(piece=n, count=c, layers=l, mm=d) for n, c, l, d in wd], bars=[dict(piece=n, count=c, mm=L, ends=e) for n, c, L, e in cuts.bars()], screws=R.screws())
     print(json.dumps(dict(out, screws=len(out['screws'])), indent=0)[:5000])
     print('bars', sum(c * L for _, c, L, _ in cuts.bars()), 'of 7500 mm')
