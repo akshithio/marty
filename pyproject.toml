@@ -1,7 +1,7 @@
 [project]
 name = "kitchen"
 version = "0.1.0"
-description = "A two-arm kitchen robot, its research, design and simulation"
+description = "A two-arm robot, its research, design and simulation"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "cadquery>=2.8.0",
