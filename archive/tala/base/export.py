@@ -1,5 +1,4 @@
 """The files to build from: the whole base as STEP, a drawing file for every wooden piece, how they come out of one sheet, and the count of every part."""
-import json
 import math
 import sys
 from collections import Counter, defaultdict
@@ -9,9 +8,7 @@ import cadquery as cq
 import ezdxf
 import numpy as np
 
-import dims as D
 import look
-import simulate
 from model import Base
 
 HERE = Path(__file__).parent
@@ -115,15 +112,6 @@ def dxf(r):
     doc.saveas(OUT / 'cut' / f'{r["name"]}-x{r["n"] * r["layers"]}.dxf')
 
 
-def sizes(b):
-    """The sizes that matter, in mm, off the drawn parts."""
-    B = lambda f: np.array([[q.xmin, q.ymin, q.zmin, q.xmax, q.ymax, q.zmax] for q in (p.shape.BoundingBox() for p in b.parts.values() if f(p))])
-    still, rides = B(lambda p: p.group not in ('load', 'carriage', 'tail')), B(lambda p: p.group == 'carriage' and p.kind == 'wood')
-    lo, hi = still[:, :3].min(0), still[:, 3:].max(0)
-    return dict(long=round(hi[0] - lo[0]), wide=round(hi[1] - lo[1]), tall=round(hi[2]), camera_post_above_shoulders=round(rides[:, 5].max() - b.h), deck_top=round(D.TOP, 1), under=D.RAIL_Z0, wheelbase=D.WX_F - D.WX_R, wheels_apart=round(2 * D.TRACK, 1),
-                shoulders_low=D.H_LO, shoulders_high=D.H_HI, shoulders_apart=2 * D.ARM_Y, shoulders_behind_front=round(D.NOSE - D.SHOULDER_X, 1), column=[D.COL_D, D.COL_W, D.COL_L], lift_mm_s=[1000 * simulate.LIFT_V, 1000 * simulate.HEAVY_V])
-
-
 def main():
     (OUT / 'cut').mkdir(parents=True, exist_ok=True)
     for old in (OUT / 'cut').glob('*.dxf'):
@@ -141,7 +129,6 @@ def main():
     c = Counter(p.sku for p in b.parts.values())
     for k in sorted(c):
         print(f'  {c[k]} x {k}')
-    (HERE / 'results' / 'make.json').write_text(json.dumps(dict(pieces=[dict(piece=r['name'], count=r['n'], layers=r['layers'], mm=r['size'].round(1).tolist(), grain_along=None if r['flat']['grain'] is None else float(r['size'].round(1)[r['flat']['grain']]), kg=round(r['kg'], 2)) for r in rows], sizes_mm=sizes(b), sheet_mm=SHEET, used_mm=n and round(n[0]), counts={k: c[k] for k in sorted(c)}), indent=1))
     step(b)
     print('base.step', round((OUT / 'base.step').stat().st_size / 1e6, 1), 'MB')
     return n is None

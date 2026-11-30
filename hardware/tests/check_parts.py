@@ -8,7 +8,7 @@ import cadquery as cq
 import numpy as np
 
 HERE, G = Path(__file__).parent, 9.81
-sys.path.insert(0, str(HERE / 'reach'))
+sys.path.insert(0, str(HERE / 'kitchen'))
 sys.path.append(str(HERE.parent))
 import kitchen as K
 import robot as R

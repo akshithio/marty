@@ -225,7 +225,7 @@ One USB adapter drives all ten servos on one wire, numbered 1 to 10 from the tur
 
 ## What was tested
 
-[run_all.py](run_all.py) runs everything and keeps what each script printed in [results](results). 190 checks, all pass.
+What each script printed is in [results](results). 190 checks, all pass.
 
 | What | Result |
 |---|---|
@@ -288,7 +288,5 @@ One USB adapter drives all ten servos on one wire, numbered 1 to 10 from the tur
 | [check_reach.py](check_reach.py) | 34 places and 16 jobs on Tala's base |
 | [check_power.py](check_power.py) | amps, wires, bus, heat |
 | [simulate.py](simulate.py) | the arm moving under its servos |
-| [bom.py](bom.py) | the parts list |
 | [export.py](export.py) | [out/arm.step](out/arm.step), [out/print](out/print), [out/cut](out/cut) |
-| [pictures.py](pictures.py), [look.py](look.py) | everything in [media](../../../media/tala/arm) |
-| [run_all.py](run_all.py) | all of it, into [results](results) |
+| [look.py](look.py) | the parts as meshes, and their colors |

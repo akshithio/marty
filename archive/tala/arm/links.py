@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE.parent.parent / 'frame'))
+sys.path.insert(0, str(HERE.parents[2] / 'hardware' / 'tests' / 'kitchen'))
 import chain
 import dims as D
 
@@ -53,7 +53,7 @@ def links():
 
 
 def urdf(flip=1, out=OUT):
-    """The arm for frame/chain.py, with its zero at the middle of the panel's four holes. flip = -1 mirrors it, which is how the right arm looks from its own side. The gear and the link at the shoulder are added by Motors."""
+    """The arm for kitchen/chain.py, with its zero at the middle of the panel's four holes. flip = -1 mirrors it, which is how the right arm looks from its own side. The gear and the link at the shoulder are added by Motors."""
     L, name = links(), 'arm' if flip > 0 else 'arm_mirrored'
     hand = [L['cradle'], L['hand'], L['finger l'], L['finger r']]
 
@@ -118,7 +118,7 @@ class Motors:
         return np.where(bad, 0, np.maximum(hi, 0))
 
     def holds(self, c, axes, coms, pts, M, rated, sprung=()):
-        """For frame/kitchen.py and frame/motion.py in place of their own."""
+        """For kitchen/kitchen.py and kitchen/motion.py in place of their own."""
         return self.most(axes, coms, pts, M)
 
 

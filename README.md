@@ -18,8 +18,6 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 |---|---|
 | Cost | $1,773 |
 | Weight | 53 kg |
-| Kitchen jobs reached | 14 of 16, both hands |
-| [34 places in a home](hardware/tests/reach/places.py) | 87.1% one hand, 85.6% both |
 | Shoulder height | 0.30 to 1.59 m |
 | Held level in one hand | 2.9 kg for minutes, 1.5 kg for hours |
 | Carried with the hand pointing down | 4.2 kg each, set by the lift motor |
@@ -184,7 +182,7 @@ These checks run on the drawing. The robot is not built yet.
 | Check | Result |
 |---|---|
 | [Fit](hardware/tests/check_fit.py) | 76 positions of 513 parts, 0 overlaps. The hand touches its own wrist in 5 extreme poses, where AhaRobot's does too |
-| [Reach](hardware/tests/check_reach.py) | 14 of 16 kitchen jobs. The middle and top shelves of an upper cabinet are out of reach |
+| [Reach](hardware/tests/check_reach.py) | Both hands get from the floor to the bottom shelf of an upper cabinet. Its middle and top shelves are out of reach |
 | [Tipping](hardware/tests/check_stand.py) | 22 of 22, with doors, fridges, shoves and a 10 degree floor |
 | [Strength](hardware/tests/check_parts.py) | 88 of 89. The one that fails is AhaRobot's shoulder mount, which holds 1.5 kg straight out for hours but 3 kg for minutes |
 | [Electrical](hardware/tests/check_power.py) | 24 of 24, with all 26 servos counted and the battery near empty |
@@ -199,9 +197,9 @@ The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating i
 | [hardware/prints](hardware/prints) | Every part to print, as STL |
 | [hardware/cuts](hardware/cuts) | The plywood and bar cutting drawings |
 | [hardware/tests](hardware/tests) | The five tests, and what they found in [results](hardware/tests/results) |
-| [media](media) | Every picture, GIF and video |
+| [media](media) | Pictures, GIFs and videos |
 | [ref](ref) | Reference, AhaRobot's own files in [ref/aharobot](ref/aharobot) and what was read in [ref/research](ref/research) |
-| [archive](archive) | Earlier designs of the base, the arms and the frame |
+| [archive](archive) | Earlier designs of the base and the arms |
 
 ## License
 

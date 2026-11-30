@@ -1,5 +1,4 @@
 """The files to build from: the whole arm as STEP, an STL of every printed part turned the way it prints, the tube's drilling file, and what to print and cut."""
-import json
 import sys
 from collections import Counter
 from pathlib import Path
@@ -119,8 +118,6 @@ def main():
         asm.add(same.setdefault(still.hashCode(), still), name=p.name.replace('#', 'n'), loc=cq.Location(p.shape.wrapped.Location()), color=cq.Color(r, gg, bl))
     asm.export(str(OUT / 'arm.step'))
     print('arm.step', round((OUT / 'arm.step').stat().st_size / 1e6, 1), 'MB')
-    (HERE / 'results').mkdir(exist_ok=True)
-    (HERE / 'results' / 'make.json').write_text(json.dumps(dict(print=rows, printed_pieces=c, printed_grams=round(g), print_hours=round(h), cut=cuts, kinds=dict(kinds), counts={k: skus[k] for k in sorted(skus)}), indent=1))
     return len(bad)
 
 

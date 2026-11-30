@@ -63,6 +63,5 @@ if __name__ == '__main__':
             a.add(p.shape, name=p.name)
     a.export(str(OUT / 'robot.step'))
     out = dict(print=[dict(part=n, count=k, grams_each=g, on_the_bed_mm2=z) for n, k, g, z in pr], print_grams=sum(k * g for _, k, g, _ in pr), wood=[dict(piece=n, count=c, layers=l, mm=d) for n, c, l, d in wd], bars=[dict(piece=n, count=c, mm=L, ends=e) for n, c, L, e in cuts.bars()], screws=R.screws())
-    (HERE / 'results' / 'make.json').write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(json.dumps(dict(out, screws=len(out['screws'])), indent=0)[:5000])
     print('bars', sum(c * L for _, c, L, _ in cuts.bars()), 'of 7500 mm')

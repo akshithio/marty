@@ -2,11 +2,11 @@
 
 Nov 29, 2026. Your words, "look for other arms then in that case. like everything here is open to being edited. we're not trying to build an aloha mini, we're trying to build the best possible mvp for a humanoid basically".
 
-Prices were read on the makers' own pages on Nov 29 unless marked. (guess) marks a price nobody checked, (own calculation) marks my sums. The test is frame/kitchen.py and its full output is frame/results/arms.txt. Pictures and videos are in media.
+Prices were read on the makers' own pages on Nov 29 unless marked. (guess) marks a price nobody checked, (own calculation) marks my sums. The test is hardware/tests/kitchen/kitchen.py and its full output is hardware/tests/kitchen/results/arms.txt. Pictures and videos are in media.
 
 ## 1. Full systems
 
-Every tier is the same body. A belt rail moves the shoulders from 0.35 to 1.45 m with a weight hanging behind the mast, the shoulders sit 5 cm behind the front edge of a 0.5 m square four-wheel base, and two 25 lb plates sit on the back. Jobs are from the check that finds a collision-free way in (frame/motion.py). Picture in media/sim/tiers.jpg.
+Every tier is the same body. A belt rail moves the shoulders from 0.35 to 1.45 m with a weight hanging behind the mast, the shoulders sit 5 cm behind the front edge of a 0.5 m square four-wheel base, and two 25 lb plates sit on the back. Jobs are from the check that finds a collision-free way in (hardware/tests/kitchen/motion.py). Picture in hardware/tests/kitchen/media/tiers.jpg.
 
 | | Tier 1 | Tier 2 | Tier 3 |
 |---|---:|---:|---:|
@@ -54,7 +54,7 @@ Where each travel starts relative to the model's zero is not published, and that
 
 16 kitchen jobs (floor, dishwasher rack, drawer, sink, three counter depths, toaster, pot, back burner, microwave over the stove, fridge, three cabinet shelves). Counter 36 in high and 25 in deep, upper cabinets from 54 in. Each arm is the maker's own model with the maker's own joint limits, checked against MuJoCo to under 0.001 mm. One million poses per arm, 72 ways of bolting the arm on, best one kept. A pose counts if the gripper points the needed way within 32 degrees and the arm clears the counter, cabinets, shelves, floor, wall, its own body, the base and itself. Two arms means both hands at the job, 15 cm apart, from one stance and one height.
 
-A second check (frame/motion.py) finds a collision-free way in for the base, lift and both arms, with the arms kept clear of each other. It gets both hands there in 14 of 16 with Unitree arms, 15 with Maker Arms and 2 with stock AlohaMini2. Those motions are the videos in media/sim, at assumed speeds that are the same for every robot (1.5 rad/s, 0.4 m/s, lift 0.25 m/s).
+A second check (hardware/tests/kitchen/motion.py) finds a collision-free way in for the base, lift and both arms, with the arms kept clear of each other. It gets both hands there in 14 of 16 with Unitree arms, 15 with Maker Arms and 2 with stock AlohaMini2. Those motions are the videos in hardware/tests/kitchen/media, at assumed speeds that are the same for every robot (1.5 rad/s, 0.4 m/s, lift 0.25 m/s).
 
 Not modeled are play in the joints, bending of the rail, heat over time, and gripping.
 
@@ -94,7 +94,7 @@ The Maker Arm is the other choice (section 1). 3.9 kg each, RobStride motors wit
 
 ## 6. Body
 
-Simulated in MuJoCo with wheels at 0.6 friction, 1 kg in each hand, a push that grows 1 N a second (frame/results/balance.txt). Sums by hand agree within 3 N. Friction of the real wheels is unknown, and slipping first is not in the table.
+Simulated in MuJoCo with wheels at 0.6 friction, 1 kg in each hand, a push that grows 1 N a second (hardware/tests/kitchen/results/balance.txt). Sums by hand agree within 3 N. Friction of the real wheels is unknown, and slipping first is not in the table.
 
 | Force that tips it | Side push, arms in | Forward push, arms out | Both arms out to one side | Door pull at 0.85 m | Weight with loads, kg |
 |---|---:|---:|---:|---:|---:|
@@ -144,4 +144,4 @@ Hands. Grippers first. Aero Hand Open at $314 and 10 N a fingertip (its maker's 
 
 Measure heat, play and real lifting weight on one arm before the second is bought. Tier 2 is that step.
 
-Files. Arm models are in frame/models, copied from the makers' repos (Unitree BSD-3, OpenArm and Maker Arm Apache-2.0, AM-ARM Apache-2.0, the others as their repos state).
+Files. Arm models are in hardware/tests/kitchen/models, copied from the makers' repos (Unitree BSD-3, OpenArm and Maker Arm Apache-2.0, AM-ARM Apache-2.0, the others as their repos state).

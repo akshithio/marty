@@ -4,12 +4,11 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).parent.parent.parent / 'frame'))
+sys.path.insert(0, str(Path(__file__).parents[3] / 'hardware' / 'tests' / 'kitchen'))
 import dims as D
 import kitchen as k
 import motion
 import places
-import render
 from arms import ARMS
 
 X0 = D.SHOULDER_X
@@ -57,9 +56,10 @@ def main():
     for n in one:
         if min(one[n], two[n]) < 0.995:
             print(f'  {n}: {100 * one[n]:.0f} {100 * two[n]:.0f} {100 * top[n]:.0f}')
-    r, M2 = render.robot('maker-arms')
+    spec, lift, w = ARMS['Maker Arm'], (0.35, 1.45, 0.05), 0.18
+    M2 = dict(k.mounts())[next(iter(k.run(spec, np.random.default_rng(1), {'b': lift}, None, w).values()))[1]]
     motion.touches = touches
-    _, jobs = motion.plan(r['spec'], M2, r['body'], r['w'])
+    _, jobs = motion.plan(spec, M2, lift, w)
     ok = [j for j in jobs if not j['short'] and j['path'] is not None]
     both = sum(bool(j['both']) for j in ok)
     print(f'the 16 kitchen jobs, with the arm moving there and back: {len(ok)} with one hand, {both} with both, misses', [j['job'] for j in jobs if j['short'] or j['path'] is None])

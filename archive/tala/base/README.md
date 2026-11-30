@@ -18,7 +18,7 @@ A base for two arms, cut from one 4 x 8 ft sheet of 1/2 in plywood, for **$1,305
 | Weight with two Maker Arms (3.87 kg each) and 4 bricks | 48.0 kg, 40.3 without the arms |
 | Weight with two 6.7 kg arms and 8 bricks | 61.7 kg, 48.3 without the arms |
 | Kitchen jobs reached | 15 of 16, both hands |
-| [34 places in a home](../../frame/places.py) | 96.2% one hand, 95.2% both |
+| [34 places in a home](../../../hardware/tests/kitchen/places.py) | 96.2% one hand, 95.2% both |
 | Shoulders | 470 to 1660 mm up, 280 mm apart, 98 mm behind the front edge |
 | Driving | forward, sideways and turning, up to 0.7 m/s |
 | Lift | 110 mm/s with 3 kg in each hand, 95 mm/s with 6.7 kg arms and 2 kg in each hand |
@@ -214,10 +214,6 @@ The Pico turns each wheel by its encoder and gives a stopped wheel 65% of full v
 - Plywood 11.9 mm thick, 7000 MPa stiff along the face grain and 5000 across it, breaking at 25 MPa, glue at 1 MPa, the motor shaft at 450 MPa, the outer wheel bearings within 0.1 mm of the shaft's line.
 - A steel chain of this size snaps at 4,400 N and works at 1,180 N. The gearbox bearing takes 120 N at 12 mm out.
 - The motor boards cut their own current at 43 A, the resistor takes 25 W screwed to wood, and two arms draw 120 W holding.
-- A brick weighs 2 kg. The rails and blocks have the sizes of the common HG15 ones and the battery is drawn as big as the 20 Ah pack, because their pages print none. Sizes marked `est` in [dims.py](dims.py) come off the parts when they arrive, and [run_all.py](run_all.py) runs again.
+- A brick weighs 2 kg. The rails and blocks have the sizes of the common HG15 ones and the battery is drawn as big as the 20 Ah pack, because their pages print none. Sizes marked `est` in [dims.py](dims.py) come off the parts when they arrive, and the checks run again.
 - The boards' logic runs on the Pico's 3.3 V. The Maker Arm's plate, screw pattern and first body are read off its mesh.
 - Power cuts are in [simulate.py](simulate.py)'s output for information.
-
-```bash
-../../.venv/bin/python -B run_all.py
-```

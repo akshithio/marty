@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE / 'reach'))
+sys.path.insert(0, str(HERE / 'kitchen'))
 sys.path.append(str(HERE.parent))
 import kitchen as K
 import places
