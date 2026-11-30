@@ -1,0 +1,27 @@
+
+stock, 15.5 kg with loads
+   arms tucked, side push at shoulder height -> tips at 18 N
+   arms out front with 1 kg each, forward push at shoulder height -> tips at 17 N
+   both arms out to one side with 1 kg each -> tips on its own
+   pulled forward by a handle at 0.85 m -> tips at 27 N
+
+60 cm taller, stock base, 16.7 kg with loads
+   arms tucked, side push at shoulder height -> tips at 15 N
+   arms out front with 1 kg each, forward push at shoulder height -> tips at 15 N
+   both arms out to one side with 1 kg each -> tips at 7 N
+   pulled forward by a handle at 0.85 m -> tips at 32 N
+
+60 cm taller, 4 wheels, 17.2 kg with loads
+   arms tucked, side push at shoulder height -> tips at 32 N
+   arms out front with 1 kg each, forward push at shoulder height -> tips at 13 N
+   both arms out to one side with 1 kg each -> tips at 23 N
+   pulled forward by a handle at 0.85 m -> tips at 29 N
+
+60 cm taller, 4 wheels, 18 kg plates at the back, arms at the front edge, 36.5 kg with loads
+   arms tucked, side push at shoulder height -> tips at 61 N
+   arms out front with 1 kg each, forward push at shoulder height -> tips at 58 N
+   both arms out to one side with 1 kg each -> tips at 53 N
+   pulled forward by a handle at 0.85 m -> tips at 114 N
+
+holding 1 kg with the arm straight out, torque at the shoulder joint
+   arm alone 1.8 N m, with 1 kg at 0.52 m 6.9 N m, motor rated 2.2, stall 9.3, software cutoff 4.2

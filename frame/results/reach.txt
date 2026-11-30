@@ -1,0 +1,32 @@
+
+=== joint ranges: narrow ===
+check down 38 of 40 known poses found
+check fwd 39 of 40 known poses found
+stock: one arm 3 of 16, both 3
+   misses: bottom of the sink, counter, front, counter, middle, counter, back, toaster slot, holding bread, stir a pot, pour into a pot, back burner, microwave over the stove, fridge, top shelf, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+40 cm taller: one arm 5 of 16, both 4
+   misses: bottom of the sink, counter, middle, counter, back, toaster slot, holding bread, stir a pot, back burner, microwave over the stove, fridge, top shelf, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller: one arm 6 of 16, both 5
+   misses: bottom of the sink, counter, middle, counter, back, toaster slot, holding bread, stir a pot, back burner, fridge, top shelf, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller, arms moved forward 9 cm: one arm 7 of 16, both 6
+   misses: counter, middle, counter, back, toaster slot, holding bread, stir a pot, back burner, microwave over the stove, fridge, top shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller, arms at the front edge: one arm 9 of 16, both 6
+   misses: counter, back, toaster slot, holding bread, back burner, microwave over the stove, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller, arms at the front edge, links 10 cm longer: one arm 11 of 16, both 10
+   misses: back burner, microwave over the stove, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+
+=== joint ranges: wide ===
+check down 38 of 40 known poses found
+check fwd 40 of 40 known poses found
+stock: one arm 4 of 16, both 3
+   misses: bottom of the sink, counter, middle, counter, back, toaster slot, holding bread, stir a pot, pour into a pot, back burner, microwave over the stove, fridge, top shelf, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+40 cm taller: one arm 7 of 16, both 7
+   misses: bottom of the sink, counter, middle, counter, back, toaster slot, holding bread, stir a pot, back burner, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller: one arm 7 of 16, both 7
+   misses: bottom of the sink, counter, middle, counter, back, toaster slot, holding bread, stir a pot, back burner, cabinet, bottom shelf, cabinet, middle shelf, cabinet, top shelf
+60 cm taller, arms moved forward 9 cm: one arm 11 of 16, both 9
+   misses: counter, back, toaster slot, holding bread, stir a pot, back burner, cabinet, top shelf
+60 cm taller, arms at the front edge: one arm 13 of 16, both 12
+   misses: toaster slot, holding bread, back burner, cabinet, top shelf
+60 cm taller, arms at the front edge, links 10 cm longer: one arm 15 of 16, both 14
+   misses: back burner
