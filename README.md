@@ -8,8 +8,6 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 
 ![](hardware/media/robot.gif)
 
-[Clip](hardware/media/robot.mp4), [STEP](hardware/out/robot.step)
-
 | <img src="hardware/media/front.jpg" width="400"> | <img src="hardware/media/back.jpg" width="400"> |
 |---|---|
 | <img src="hardware/media/floor.jpg" width="400"> | <img src="hardware/media/top.jpg" width="400"> |
