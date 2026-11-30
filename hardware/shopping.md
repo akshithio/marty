@@ -53,5 +53,10 @@ Nothing is ordered. Carts saved (items only; shipping and tax are added at check
 | AliExpress | $107.10 incl. $55.74 shipping | shipping is high; a free-shipping rail + carriage listing ($7.92) may be cheaper. Bearings and CANable not yet added |
 | Pololu | $19.90 (2 x #2258, 66 in stock) | same as table; sale-period shipping TBD |
 | Adafruit | $9.90 (2 x hub 2998) | same as table; free shipping tier needs $139.10 more |
+| Elegoo | $37.98 (2 x PETG-CF, Black) | same as table; Worry-Free Delivery add-on unchecked |
+| Logitech | $59.97 (3 x C270) | same as table (sale price, ends Nov 30) |
+| Gotrax | $98 (Edge, Black) | same as table; free shipping |
+| SEQURE | $59.99 (ODESC 3.6) | same as table |
+| DayGreen | $30 (CN variant) | US-warehouse variant is $38 |
 
-Remaining: RobotDigg (signup pending, quote requested), Elegoo, Logitech, Gotrax, SEQURE, Zoro, DayGreen, Friday Parts, PiShop, and the small estimate-only items.
+Remaining: RobotDigg (signup verification not received, quote requested), Zoro, Friday Parts, Pi 5 4GB (out of stock at PiShop, other seller needed), PiShop 32 GB card, AliExpress bearings and CANable, and the small estimate-only items.
