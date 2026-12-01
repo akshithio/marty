@@ -44,28 +44,31 @@ Small items the README only estimates (no link): M2/M3 screws, nuts and brass in
 
 ## Status
 
-Nothing is ordered. Carts saved (items only; shipping and tax are added at checkout unless noted):
+Nothing is ordered. Last cart readings, Nov 30 2026 (about 10:57 PM EST). "Total" includes the shipping, tax or tariff the cart showed. Not a final price: shipping is missing on 11 carts, tax on 15, and duty is not shown on RobotDigg or the AliExpress China-warehouse lines.
 
-| Supplier | Cart | Change vs table above |
-|---|---|---|
-| WowRobo | $370.74 (26 servos) | 2 x 10-pack + 1 x 5-pack + 1 single, saves $5.00 |
-| Waveshare | $49.96 | ESP32-S3 at $9.59, saves $0.80; shipping TBD |
-| VEVOR | $259.94 | free delivery; sale ends Dec 3 |
-| AliExpress | Existing rails, bearings, CANable and insert kit, plus small-item candidates below | Earlier per-item welcome prices are superseded. The welcome discount applies to one item only; no complete final total yet |
-| RobotDigg | $139.20 items, 6.09 kg, shipping at checkout | 2 x motor $28, 2 x driver $18, belt $36, 2 x pulley $2.80, 2 x idler $2.80 (README $5.60 was per pair); written quote request still open |
-| Pololu | $19.90 (2 x #2258, 66 in stock) | same as table; sale-period shipping TBD |
-| Adafruit | $37.65 items | 2 hubs, 2 lever microswitches, 5 USB-A to USB-C data cables; shipping and tax extra |
-| Elegoo | $37.98 (2 x PETG-CF, Black) | same as table; Worry-Free Delivery add-on unchecked |
-| Logitech | $59.97 (3 x C270) | same as table (sale price, ended Nov 30) |
-| Gotrax | $98 (Edge, Black) | same as table; free shipping |
-| SEQURE | $59.99 (ODESC 3.6) | same as table |
-| DayGreen | $30 (CN variant) | US-warehouse variant is $38 |
-| Zoro | $16.98 (2 x plate caster G5591457, $8.49 each, signed-in account) | caster is 4 1/4 in tall swivel polyurethane with brake, not the 3 in listed; shipping at checkout (free over $50 only) |
-| Friday Parts | $24.15 (stop switch) | same as table; free shipping, 2 to 5 days |
-| PiShop | $19.95 (32 GB SanDisk card, 64-bit OS) | same as table |
-| CanaKit | $110.00 (Raspberry Pi 5 4 GB) | PiShop, Adafruit and SparkFun are out of stock; CanaKit has it |
+| Cart | Items | Shipping | Tax / tariff | Total | Missing |
+|---|---|---|---|---|---|
+| AliExpress (52 lines) | $306.05 | $62.20 | not shown | $368.25 | tax, duty |
+| WowRobo (26 servos) | $370.74 | at checkout | not shown | $370.74 | shipping, tax |
+| VEVOR | $259.94 | free | not shown | $259.94 | tax |
+| RobotDigg | $139.20 | at checkout | not shown | $139.20 | shipping, duty, tax; quote request open |
+| CanaKit (Pi 5 4 GB) | $110.00 | at checkout | not shown | $110.00 | shipping, tax |
+| Gotrax | $98.00 | free | not shown | $98.00 | tax |
+| Zoro (2 casters, grease, 2 busbars) | $68.27 | free (over $50) | $4.78 est. tax | $73.05 | none shown |
+| Logitech (3 x C270) | $59.97 | at checkout | not shown | $59.97 | shipping, tax |
+| SEQURE (ODESC 3.6) | $59.99 | at checkout | not shown | $59.99 | shipping, tax |
+| Waveshare | $49.96 | TBD | not shown | $49.96 | shipping, tax |
+| DigiKey (2 x 03540904ZXGY) | $32.54 | $8.49 FedEx Ground ($4.99 USPS Ground offered) | $2.44 est. tariff | $43.47 | tax |
+| Newark (fuses and ATO holders) | $33.23 (duties included) | $9.99 | included | $43.22 | tax |
+| DayGreen (US variant) | $38.00 | at checkout | not shown | $38.00 | shipping, tax |
+| Elegoo (PETG-CF) | $37.98 | at checkout | not shown | $37.98 | shipping, tax |
+| Adafruit | $27.75 | at checkout | not shown | $27.75 | shipping, tax |
+| Friday Parts | $24.15 | free | not shown | $24.15 | tax |
+| PiShop (32 GB card) | $19.95 | at checkout | not shown | $19.95 | shipping, tax |
+| Pololu | $19.90 | at checkout | not shown | $19.90 | shipping, tax |
 
-Small-item sourcing candidates and remaining checks are listed below.
+18 carts. Sum of the Total column: $1,843.52. With USPS Ground at DigiKey ($39.97) it is $1,840.02.
+
 
 ## Small-item sourcing pass, Nov 30
 
@@ -122,14 +125,16 @@ The three ATO holders are for the two 15 A servo fuses and one 5 A computer fuse
 
 Grease: one Super Lube 21030 3 oz tube added to the existing Zoro cart for $10.99. The cart now has two casters plus grease, $27.97 item subtotal, displayed shipping $5.99, total $33.96 before final tax. The grease product page quoted Dec 2 to the site's selected ZIP. Manufacturer's chart rates synthetic grease compatibility excellent with PET/PBT; test the exact printed polymer. Final check: Zoro is signed in and the grease and two original casters are intact. The earlier Sign In display was a page-loading state. This replaces the unverified generic lithium-grease candidate.
 
-### Still open before ordering
+### Part codes to rebuild the carts
 
-- Two load-rated rubber carriage stops: the tiny adhesive pads are not a verified substitute. Need mounting space and intended stop load.
-- Main high-current connector mating types and 12 V pigtail endpoints are not specified in the short BOM. Match the actual battery, converter and servo-board connectors before buying. The carted 5.5 x 2.1 mm plugs are low-current candidates, not main power wiring.
-- Verify Pi power termination and converter regulation under load; advertised 5 A alone does not establish a correct Pi 5 supply.
-- Wire pack lengths are provisional pending harness layout; verify distribution connectors' current/gauge ratings.
-- AhaRobot arm and hand fasteners are explicitly separate in the README. These candidate kits do not certify coverage of that external guide.
-- No final all-small-items total is claimed until these checks are closed. Nothing ordered.
+Nothing is ordered. These codes recreate the Newark and DigiKey carts if a session is lost.
+
+- Newark: 26K8512 x2 (Littelfuse 0314005.HXP), 42K9704 x1 (0314015.MXP), 42K9705 x2 (0314020.MXP), 56P4171 x3 (FHAC0001ZXJ ATO inline holder). Newark prices include duties and tariffs: $33.23 plus $9.99 shipping.
+- DigiKey (Web ID 380062403): 03540904ZXGY (F4934-ND) x2 at $16.27, tariff $2.44. At checkout choose USPS Ground ($4.99).
+- Single-pole block 03540901ZXGY (F3131-ND), $6.47 each, is not carted: out of stock with a 29 week lead. One pole is broken off the second 4-way block for the battery.
+- The Newark section above predates the move: the 03420012H panel holders (67K1754) are no longer in the cart, and the cart total is $43.22 as in the table.
+- Open: C2 (AliExpress 200 mm rail option) stays as carted unless the listing says it ships two MGN7C blocks. K1 (VEVOR battery stock), checkout-only shipping, and crimp terminals (bought at the hardware store) are the owner's.
+
 
 Source pages:
 - https://www.adafruit.com/product/4474
