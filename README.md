@@ -1,5 +1,7 @@
 # Two-arm robot
 
+<h3 align="center"><a href="https://aharobot.readthedocs.io/en/latest/hardware_assembly.html">How to build it: AhaRobot's assembly guide, with pictures</a></h3>
+
 A robot with two arms, each on its own lift, on a base that drives. It costs **$1,772.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
 
 The arms, hands, firmware and software are [AhaRobot's](https://arxiv.org/abs/2503.10070), whose published robot has run six tasks with learned policies (5 to 10 of 10 successes each). The frame, lift and drive are redrawn for parts sold here, with four changes: rails 30 cm taller, a wrist gear, two rear wheels and bricks for weight.
