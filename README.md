@@ -2,7 +2,7 @@
 
 <h3 align="center"><a href="https://aharobot.readthedocs.io/en/latest/hardware_assembly.html">How to build it: AhaRobot's assembly guide, with pictures</a></h3>
 
-A robot with two arms, each on its own lift, on a base that drives. It costs **$1,772.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
+A robot with two arms, each on its own lift, on a base that drives. It costs **$1,788.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
 
 The arms, hands, firmware and software are [AhaRobot's](https://arxiv.org/abs/2503.10070), whose published robot has run six tasks with learned policies (5 to 10 of 10 successes each). The frame, lift and drive are redrawn for parts sold here, with four changes: rails 30 cm taller, a wrist gear, two rear wheels and bricks for weight.
 
@@ -18,7 +18,7 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 
 |  | This one |
 |---|---|
-| Cost | $1,773 |
+| Cost | $1,789 |
 | Weight | 53 kg |
 | Shoulder height | 0.30 to 1.59 m |
 | Held level in one hand | 2.9 kg for minutes, 1.5 kg for hours |
@@ -40,7 +40,7 @@ The wrist pulled apart. The bracket is orange, the gear red, the two small gears
 
 ## Parts
 
-Prices were read on November 30, 2026. `page` was read on the store's own page ($1,409 of the total), `listing` in a list of search results ($37), and `estimate` is mine ($327).
+Prices were read on November 30, 2026. `page` was read on the store's own page ($1,409 of the total), `listing` in a list of search results ($37), and `estimate` is mine ($343).
 
 | | Part | Qty | Cost | Price read |
 |---|---|---:|---:|---|
@@ -78,10 +78,11 @@ Prices were read on November 30, 2026. `page` was read on the store's own page (
 |  | 36 V to 12 V, 40 A | 1 | $30.00 | page, [DayGreen](https://www.daygreen.com/products/36v-48v-to-12v-40a-480w-dc-dc-step-down-converter-voltage-regulator) |
 |  | stop switch, 48 V 125 A | 1 | $24.15 | page, [Friday Parts](https://www.fridayparts.com/48v-125a-electric-pallet-truck-emergency-stop-switch-1115-510008-00-for-big-joe-forklift-ez30-e30-d40-ez40) |
 |  | fuses and holders, 12, 14, 16 and 18 AWG wire, plugs, terminal blocks, 12 V to 5 V 5 A | 1 | $56.00 | estimate |
+|  | crimp terminals, 14 rings #8 and 12 quick connects 1/4 in for 16-14 AWG, 8 rings #10 and 4 quick connects 1/4 in for 12-10 AWG | 1 | $16.00 | estimate, Hardware store |
 | **Shipping** | all the stores that charge it | 1 | $85.00 | estimate |
 | **Computer** | Raspberry Pi 5, 4 GB | 1 | $110.00 | page, [PiShop](https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/) |
 |  | 32 GB card | 1 | $19.95 | page, [PiShop](https://www.pishop.us/product/class-10-microsd-card-with-raspberry-pi-os-bookworm-32gb/) |
-| | **Total** | | **$1,772.84** | |
+| | **Total** | | **$1,788.84** | |
 
 ## Cut and print
 
