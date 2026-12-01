@@ -51,10 +51,10 @@ Nothing is ordered. Carts saved (items only; shipping and tax are added at check
 | WowRobo | $370.74 (26 servos) | 2 x 10-pack + 1 x 5-pack + 1 single, saves $5.00 |
 | Waveshare | $49.96 | ESP32-S3 at $9.59, saves $0.80; shipping TBD |
 | VEVOR | $259.94 | free delivery; sale ends Dec 3 |
-| AliExpress | $107.10 rails incl. $55.74 shipping, plus $2.47 AXK2035 (10 pcs), $6.32 CANable V2.0, $1.09 brass insert kit, all free shipping | bearings $7.58 cheaper than README, CANable $3.13 cheaper; rail shipping is high, a free-shipping rail + carriage listing ($7.92) may be cheaper; sale ends Dec 3 |
+| AliExpress | Existing rails, bearings, CANable and insert kit, plus small-item candidates below | Earlier per-item welcome prices are superseded. The welcome discount applies to one item only; no complete final total yet |
 | RobotDigg | $139.20 items, 6.09 kg, shipping at checkout | 2 x motor $28, 2 x driver $18, belt $36, 2 x pulley $2.80, 2 x idler $2.80 (README $5.60 was per pair); written quote request still open |
 | Pololu | $19.90 (2 x #2258, 66 in stock) | same as table; sale-period shipping TBD |
-| Adafruit | $9.90 (2 x hub 2998) | same as table; free shipping tier needs $139.10 more |
+| Adafruit | $37.65 items | 2 hubs, 2 lever microswitches, 5 USB-A to USB-C data cables; shipping and tax extra |
 | Elegoo | $37.98 (2 x PETG-CF, Black) | same as table; Worry-Free Delivery add-on unchecked |
 | Logitech | $59.97 (3 x C270) | same as table (sale price, ended Nov 30) |
 | Gotrax | $98 (Edge, Black) | same as table; free shipping |
@@ -65,4 +65,86 @@ Nothing is ordered. Carts saved (items only; shipping and tax are added at check
 | PiShop | $19.95 (32 GB SanDisk card, 64-bit OS) | same as table |
 | CanaKit | $110.00 (Raspberry Pi 5 4 GB) | PiShop, Adafruit and SparkFun are out of stock; CanaKit has it |
 
-Still estimates: M2/M3 screw and nut assortment, T-nuts, USB-C cables and 12 V leads, switches, rubber and grease, 22 nF capacitors, fuses, wire, plugs, terminal blocks and 12 V to 5 V. Nothing is carted for these.
+Small-item sourcing candidates and remaining checks are listed below.
+
+## Small-item sourcing pass, Nov 30
+
+Status: candidate carts only, no order. This is not yet a purchase-ready kit. The detailed build guide adds electrical requirements that the short estimate does not show. Keep the checks below before ordering.
+
+### Consolidation and delivery
+
+The existing AliExpress cart holds most mechanical consumables and wire; the signed-in Adafruit cart holds USB data cables and bottom switches. A signed-in Newark account cart below handles documented-brand fuses and holders. The signed-in Zoro cart holds grease alongside the existing casters. AliExpress is one marketplace, not one seller or a promise of one parcel. The listings inspected generally quoted Dec 9-15 or fastest delivery in 7 days. Adafruit normally dispatches in 1-2 business days, with expedited services available; actual shipping cost and arrival date are not quoted yet.
+
+Important price correction: AliExpress's new-shopper $1.09 prices apply to ONE eligible item, not the whole cart. Selecting items together repriced the other items. Do not sum the individual welcome offers. Prices below are the observed regular/sale cart figures where available, before tax, with the new-shopper offer excluded.
+
+### Candidate cart rows
+
+| Item | Source and selected variant | Observed item price | Coverage / remaining check |
+|---|---|---|---|
+| M2 screws and nuts | AliExpress item 3256807092650644, M2 x 482 pcs | $4.39 | Product diagram includes 30 M2x6, covering the 16 listed in this repo; AhaRobot arm/hand guide requirements remain separate |
+| M3 screws and nuts | Same item, M3 x 392 pcs | $8.42 | Diagram includes 30 M3x8, 15 M3x16 and 15 M3x20. Extra 20/35/45 mm packs below close this repo's count/length gaps, not the separate AhaRobot arm/hand BOM |
+| T-nuts | AliExpress item 3256807341076184, M4 100 pcs; M5 100 + 50 pcs | $7.62 + $7.25 + $4.65 | Covers counts of 30 M4 and 130 M5 with spares. Listing diagrams show 10 mm width and a 6 mm neck, matching the requested slot size; final extrusion cross-section fit still should be checked |
+| USB data cables | Adafruit 4474, USB-A to USB-C, 1 m, qty 5 | $24.75 | For two servo boards, two lift boards and CAN. Check connector on final CAN variant |
+| Bottom limit switches | Adafruit 818, normally-open lever microswitch, qty 2 | $3.00 | Signal switch to ground, not a power rocker. Confirm mounting envelope |
+| 2 mm rubber | AliExpress item 3256805809768314, black 500 x 500 x 2 mm | $15.23 | Larger sheet than necessary; a smaller sheet may save money |
+| Small rubber pads | AliExpress item 3256812594849695, 10 x 2 mm, 100 pcs | $2.99 | Candidate pads only. Load-bearing carriage feet still need suitable size and load rating |
+| 22 nF capacitors | AliExpress item 3256809474153810, 223 / 22 nF, 50 V, 100 pcs | $5.88 | Six required, pack leaves spares |
+| 12 / 14 AWG wire | AliExpress item 3256811992723374, one red + one black metre of each gauge | $4.69 / $3.39 | Lengths remain provisional pending wiring layout |
+| 16 / 18 AWG wire | AliExpress item 3256808747290917, 3 m red + 3 m black of each gauge | $6.42 / $4.05 | Lengths remain provisional |
+| 22 AWG signal wire | Same wire listing, 3 m red + 3 m black | $2.85 | Carted, length provisional |
+| Extra M3 fasteners | AliExpress 2251832780910689, M3 50 pcs each in 20 / 35 / 45 mm | $2.16 / $2.89 / $3.39 | This repo needs 20 M3x20, 2 M3x35, 8 M3x45. ISO7380 button head candidates, confirm head clearance against final prints |
+| Braided sleeve | AliExpress item 3256811880823088, black 10 mm, 5 m | $3.45 | Check bundle diameter |
+| DC barrel plugs | AliExpress item 3256813340588021, 5 male screw-terminal plugs | $2.79 | Low-current branch candidate only; not approved for battery/servo high-current wiring. Female leads and connector matching remain open |
+| Lever connectors | AliExpress item 3256810341049178, PCT-211O 10 pcs | $2.59 | Candidate only; current rating and conductor compatibility not verified for power distribution |
+| 12 V to 5 V converter | AliExpress item 3256807386916928, 12/24 V to 5 V 5 A | $7.39 | Correct advertised output, but Pi power connection and electrical performance still need checking. A 3 A alternative was removed |
+
+Adafruit cart is saved signed in with ***@gmail.com: 2 hubs (existing), 2 microswitches, 5 data cables. Item subtotal $37.65, including $27.75 newly added. Shipping and tax not included.
+
+AliExpress has 26 lines, including all five original rows. With every row selected, observed subtotal is $189.81 plus $55.74 shipping, estimated total $245.55. This is the ENTIRE AliExpress cart including rails, bearings, CANable and insert kit, not just small items. It is not a final tax-inclusive checkout quote. Per-line promotional prices can shift with selection; use this reconciled all-selected snapshot rather than adding individual welcome offers.
+
+### Ceramic fuses and holders: Newark candidate cart
+
+The build guide specifies 250 V ceramic fuses on the 36 V side. A Newark personal account cart is saved (signed in as ***@gmail.com) at https://www.newark.com/cart:
+
+| Part | Newark code | Qty | Unit | Extended |
+|---|---|---:|---:|---:|
+| Littelfuse 0314005.HXP, 5 A ceramic | 26K8512 | 2 | $1.69 | $3.38 |
+| Littelfuse 0314015.MXP, 15 A ceramic | 42K9704 | 1 | $1.73 | $1.73 |
+| Littelfuse 0314020.MXP, 20 A ceramic | 42K9705 | 2 | $2.45 | $4.90 |
+| Littelfuse 03420012H, 20 A / 250 VDC panel holders | 67K1754 | 5 | $5.26 | $26.30 |
+| Littelfuse FHAC0001ZXJ, 20 A / 32 VDC ATO inline holders, 16 AWG leads | 56P4171 | 3 | $7.74 | $23.22 |
+
+Item subtotal $59.53. Cart displays shipping $9.99 and total $74.58. The extra amount is not itemized in this preview, and final tax/address terms are not verified. All five rows showed in stock and same-day shipping, but Newark warns of holiday-volume delays. Saved signed in under the masked account; part codes above preserve the selection if the cart ever needs rebuilding.
+
+The five ceramic fuses cover two lift branches, main battery, motor board and 12 V converter. Manufacturer ratings are 250 VAC / 125 VDC, 6.3 x 32 mm. The five holders have a manufacturer 250 VDC / 20 A rating and solder lugs. These need a mounting panel and insulated terminations, not an unplanned loose inline installation.
+
+The three ATO holders are for the two 15 A servo fuses and one 5 A computer fuse on the 12 V side ONLY. Confirm the blade assortment's standard ATO size or use known-brand matching fuses. Never use a 32 V blade fuse or holder on a nominal 36 V battery.
+
+Grease: one Super Lube 21030 3 oz tube added to the existing Zoro cart for $10.99. The cart now has two casters plus grease, $27.97 item subtotal, displayed shipping $5.99, total $33.96 before final tax. The grease product page quoted Dec 2 to the site's selected ZIP. Manufacturer's chart rates synthetic grease compatibility excellent with PET/PBT; test the exact printed polymer. Final check: Zoro is signed in and the grease and two original casters are intact. The earlier Sign In display was a page-loading state. This replaces the unverified generic lithium-grease candidate.
+
+### Still open before ordering
+
+- Two load-rated rubber carriage stops: the tiny adhesive pads are not a verified substitute. Need mounting space and intended stop load.
+- Main high-current connector mating types and 12 V pigtail endpoints are not specified in the short BOM. Match the actual battery, converter and servo-board connectors before buying. The carted 5.5 x 2.1 mm plugs are low-current candidates, not main power wiring.
+- Verify Pi power termination and converter regulation under load; advertised 5 A alone does not establish a correct Pi 5 supply.
+- Wire pack lengths are provisional pending harness layout; verify distribution connectors' current/gauge ratings.
+- AhaRobot arm and hand fasteners are explicitly separate in the README. These candidate kits do not certify coverage of that external guide.
+- No final all-small-items total is claimed until these checks are closed. Nothing ordered.
+
+Source pages:
+- https://www.adafruit.com/product/4474
+- https://www.adafruit.com/product/818
+- https://www.adafruit.com/shipping
+- https://www.aliexpress.us/p/shoppingcart/index.html
+- https://github.com/akshithio/kitchen/blob/main/hardware/guide/build-guide.tex
+- https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/cartridge-fuses/3ab-3ag-6-3x32mm-fuses-cartridge-fuses/314/0314005
+- https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/cartridge-fuses/3ab-3ag-6-3x32mm-fuses-cartridge-fuses/314/0314015
+- https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/cartridge-fuses/3ab-3ag-6-3x32mm-fuses-cartridge-fuses/314/0314020
+
+- https://www.newark.com/littelfuse/0314005-hxp/cartridge-fuse-fast-acting-5a/dp/26K8512
+- https://www.newark.com/littelfuse/0314015-mxp/cartridge-fuse-fast-acting-15a/dp/42K9704
+- https://www.newark.com/littelfuse/0314020-mxp/cartridge-fuse-fast-acting-20a/dp/42K9705
+- https://www.newark.com/littelfuse/03420012h/fuseholder-cartridge-1-fuse-20/dp/67K1754
+- https://www.newark.com/littelfuse/fhac0001zxj/fuse-holder-in-line/dp/56P4171
+- https://www.zoro.com/super-lube-multi-purpose-synthetic-grease-3-oz-tube-h1-food-grade-nlgi-2-21030/i/G5124366/
+- https://www.super-lube.com/resources/compatibility-charts/
