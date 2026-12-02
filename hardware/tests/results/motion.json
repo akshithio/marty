@@ -1,0 +1,204 @@
+[
+ {
+  "name": "pull ahead at 1.05 m that lifts the casters, shoulders at 1.2 m, against the standing check",
+  "got_N": 96.0,
+  "standing_check_N": 98.8
+ },
+ {
+  "name": "stopping from 0.5 m/s, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 58.6,
+  "which": "caster_l",
+  "standing_N": 77.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.1,
+  "ok": true
+ },
+ {
+  "name": "stopping from 0.5 m/s, lift up, arms home",
+  "lightest_wheel_N": 93.8,
+  "which": "caster_l",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.15,
+  "ok": true
+ },
+ {
+  "name": "stopping from 1.0 m/s, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 58.6,
+  "which": "caster_l",
+  "standing_N": 77.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.1,
+  "ok": true
+ },
+ {
+  "name": "stopping from 1.0 m/s, lift up, arms home",
+  "lightest_wheel_N": 93.7,
+  "which": "caster_l",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.15,
+  "ok": true
+ },
+ {
+  "name": "stopping from 1.5 m/s, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 58.6,
+  "which": "caster_l",
+  "standing_N": 77.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.1,
+  "ok": true
+ },
+ {
+  "name": "stopping from 1.5 m/s, lift up, arms home",
+  "lightest_wheel_N": 93.7,
+  "which": "caster_l",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.15,
+  "ok": true
+ },
+ {
+  "name": "stopping from 1.0 m/s backing up, lift up, arms home",
+  "lightest_wheel_N": 59.8,
+  "which": "caster_l",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 10.0,
+  "most_tilt_deg": 0.21,
+  "ok": true
+ },
+ {
+  "name": "turning in place, wheels at 0.3 m/s, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 57.2,
+  "which": "caster_r",
+  "standing_N": 77.3,
+  "longest_off_floor_ms": 3.5,
+  "most_tilt_deg": 0.13,
+  "ok": true
+ },
+ {
+  "name": "turning in place, wheels at 0.5 m/s, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 54.6,
+  "which": "caster_l",
+  "standing_N": 77.2,
+  "longest_off_floor_ms": 6.5,
+  "most_tilt_deg": 0.13,
+  "ok": true
+ },
+ {
+  "name": "left arm swinging 90 degrees out and back as fast as it goes, lift up, 1.5 kg in each hand",
+  "lightest_wheel_N": 55.2,
+  "which": "caster_l",
+  "standing_N": 77.2,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.15,
+  "ok": true
+ },
+ {
+  "name": "the lift all the way up and back down at 0.3 m/s, 4 kg in each hand",
+  "lightest_wheel_N": 68.2,
+  "which": "caster_l",
+  "standing_N": 74.0,
+  "longest_off_floor_ms": 0.0,
+  "most_tilt_deg": 0.08,
+  "ok": true,
+  "lift_N": 93.6,
+  "lift_can_N": 134.6,
+  "lag_mm": 7.6
+ },
+ {
+  "name": "a 1/2 in sill beveled 1 in 2 at 0.2 m/s, drive wheels first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "caster_l",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 86.0,
+  "most_tilt_deg": 1.65,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": 1.458
+ },
+ {
+  "name": "a 1/2 in sill beveled 1 in 2 at 0.5 m/s, drive wheels first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 110.0,
+  "most_tilt_deg": 1.91,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": 2.215
+ },
+ {
+  "name": "a 1/2 in sill beveled 1 in 2 at 0.2 m/s, backing up, casters first, lift up, arms home",
+  "lightest_wheel_N": 0.6,
+  "which": "caster_r",
+  "standing_N": 109.2,
+  "longest_off_floor_ms": 18.0,
+  "most_tilt_deg": 1.7,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": -1.433
+ },
+ {
+  "name": "a 1/2 in sill beveled 1 in 2 at 0.5 m/s, backing up, casters first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 300.5,
+  "most_tilt_deg": 1.97,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": -2.2
+ },
+ {
+  "name": "a 1/2 in sill with square edges at 0.2 m/s, drive wheels first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 94.5,
+  "most_tilt_deg": 1.65,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": 1.425
+ },
+ {
+  "name": "a 1/2 in sill with square edges at 0.5 m/s, drive wheels first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 125.0,
+  "most_tilt_deg": 1.94,
+  "ok": true,
+  "got_past": true,
+  "ended_at_m": 2.212
+ },
+ {
+  "name": "a 1/2 in sill with square edges at 0.2 m/s, backing up, casters first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 21.0,
+  "most_tilt_deg": 0.13,
+  "ok": false,
+  "got_past": false,
+  "ended_at_m": -0.312
+ },
+ {
+  "name": "a 1/2 in sill with square edges at 0.5 m/s, backing up, casters first, lift up, arms home",
+  "lightest_wheel_N": 0.0,
+  "which": "wheel_l",
+  "standing_N": 151.5,
+  "longest_off_floor_ms": 148.5,
+  "most_tilt_deg": 0.66,
+  "ok": false,
+  "got_past": false,
+  "ended_at_m": -0.312
+ },
+ {
+  "name": "stopping from 1.0 m/s with all the wheel motors give, past the motor board's limit, lift up, arms ahead with 1.5 kg each",
+  "lightest_wheel_N": 0.0,
+  "which": "caster_l",
+  "longest_off_floor_ms": 141.0,
+  "most_tilt_deg": 0.1
+ }
+]

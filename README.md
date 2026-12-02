@@ -189,6 +189,7 @@ These checks run on the drawing. The robot is not built yet.
 | [Tipping](hardware/tests/check_stand.py) | 22 of 22, with doors, fridges, shoves and a 10 degree floor |
 | [Strength](hardware/tests/check_parts.py) | 88 of 89. The one that fails is AhaRobot's shoulder mount, which holds 1.5 kg straight out for hours but 3 kg for minutes |
 | [Electrical](hardware/tests/check_power.py) | 24 of 24, with all 26 servos counted and the battery near empty |
+| [Motion](hardware/tests/check_motion.py) | 17 of 19, in MuJoCo with every motor held to what it can give. With 1.5 kg in each hand up high, stopping from 1.5 m/s, turning in place and an arm swinging as fast as it goes all keep every wheel on the floor. It gets over a 1/2 in sill front first, and over a beveled one backing up too. The two that fail are backing into a square-edged sill, where the 3 in casters stop it. [Film](media/hardware/motion.mp4) |
 
 The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating is 0.98 N m), and that the two servos on each wrist share the load equally.
 

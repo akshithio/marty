@@ -369,7 +369,7 @@ astra\_ws/src/astra\_description & a2791e6 & astra\_description.patch, shoulders
 git checkout 68fb67f\\
 git apply /path/to/AstraArmController.patch}
 \item Flash the two servo boards and the two lift boards. Build the left lift board with \texttt{STEPPER\_\allowbreak CORRECT\_\allowbreak DIR} reversed, as their page says.
-\item Set up the motor board with their steps and \texttt{pole\_\allowbreak pairs = 15}, \texttt{cpr = 90}, \texttt{current\_\allowbreak lim = 10} and \texttt{requested\_\allowbreak current\_\allowbreak range = 25} for a hoverboard wheel.
+\item Set up the motor board with their steps and \texttt{pole\_\allowbreak pairs = 15}, \texttt{cpr = 90}, \texttt{current\_\allowbreak lim = 10} and \texttt{requested\_\allowbreak current\_\allowbreak range = 25} for a hoverboard wheel. Keep their \texttt{accel\_\allowbreak limit} and \texttt{decel\_\allowbreak limit} of 1. Stopping harder lifts the casters when the hands are high and full.
 \item Give every servo its own number before the arms go together, and write down which is which.
 \end{enumerate}
 Their guide, with pictures, is at \href{https://aharobot.readthedocs.io/en/latest/flashing_firmware.html}{aharobot.readthedocs.io}.
