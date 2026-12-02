@@ -1,5 +1,5 @@
 [project]
-name = "kitchen"
+name = "marty"
 version = "0.1.0"
 description = "A two-arm robot, its research, design and simulation"
 requires-python = ">=3.12,<3.13"

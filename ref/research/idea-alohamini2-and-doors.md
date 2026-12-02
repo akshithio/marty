@@ -100,7 +100,7 @@ Depth and compute
 
 Plan, one arm first
 
-The wishlist at ~/Developer/Projects/ml/robotics/kitchen/wishlist.md (read only, 2026-11-29) has the arms at $260, which is the $243.33 parts list plus a $17 camera, and the base at $456, which is $440.68 plus $14.55. It lists the two arms and base at $976. Bought part by part from the arm's own parts list, two arms, two wrist cameras, base and glue come to $975.89. The full parts list without leader arms comes to $934.37, so the plan is $41.52 over it (own sums). Your no-training rule means you do not need the leader arms, which are for recording demonstrations.
+The wishlist at ~/Developer/Projects/ml/robotics/marty/archive/wishlist.md (read only, 2026-11-29) has the arms at $260, which is the $243.33 parts list plus a $17 camera, and the base at $456, which is $440.68 plus $14.55. It lists the two arms and base at $976. Bought part by part from the arm's own parts list, two arms, two wrist cameras, base and glue come to $975.89. The full parts list without leader arms comes to $934.37, so the plan is $41.52 over it (own sums). Your no-training rule means you do not need the leader arms, which are for recording demonstrations.
 
 - Is any step wasted? Little. The $41.52 is two 12V wall supplies, $27.52, and two USB-C cables, $14.00. The robot runs the arms from batteries, so neither supply is used once both arms are on it, though the first arm needs its own on the table. The cables are used, and the robot's list prices them only in yuan.
 - Which arm first. The wheels and the lift are motors 8 to 11 on the left arm's board, so the left arm is the one that also drives the base, and a second board for the base needs a code change. Build the left arm first.
