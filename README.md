@@ -1,8 +1,8 @@
-# Two-arm robot
+# Marty
 
 <h3 align="center"><a href="https://aharobot.readthedocs.io/en/latest/hardware_assembly.html">How to build it: AhaRobot's assembly guide, with pictures</a></h3>
 
-A robot with two arms, each on its own lift, on a base that drives. It costs **$1,788.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
+Marty is a robot with two arms, each on its own lift, on a base that drives. It costs **$1,788.84** in all, with its computer, three cameras, battery, charger and shipping. It weighs 53 kg. The build steps, with pictures, are in the [build guide](hardware/guide/build-guide.pdf).
 
 The arms, hands, firmware and software are [AhaRobot's](https://arxiv.org/abs/2503.10070), whose published robot has run six tasks with learned policies (5 to 10 of 10 successes each). The frame, lift and drive are redrawn for parts sold here, with four changes: rails 30 cm taller, a wrist gear, two rear wheels and bricks for weight.
 
@@ -16,7 +16,7 @@ Weight, reach, strength and electrical numbers on this page are calculated from 
 
 ## At a glance
 
-|  | This one |
+|  | Marty |
 |---|---|
 | Cost | $1,789 |
 | Weight | 53 kg |
@@ -196,7 +196,7 @@ The numbers assume a servo can hold 1.47 N m for an hour (Feetech's own rating i
 
 | Folder | What is in it |
 |---|---|
-| [hardware](hardware) | The robot on this page, its drawing, build guide and software patches |
+| [hardware](hardware) | Marty, its drawing, build guide and software patches |
 | [hardware/prints](hardware/prints) | Every part to print, as STL |
 | [hardware/cuts](hardware/cuts) | The plywood and bar cutting drawings |
 | [hardware/tests](hardware/tests) | The five tests, and what they found in [results](hardware/tests/results) |
