@@ -79,10 +79,13 @@ def hand_at(job):
     plate = R.Part('hand camera plate', 'print', R.hand_camera())
     cam = R.Part('hand camera', 'bought', R.webcam())
     h = [turned(p, (*ROLL, roll)) if p.name in rolls or p.name.startswith('hand') else p for p in hand + [plate, cam]]
-    found = hits([(turned(p, (*PITCH, a)), f) for p in h for f in fixed] + [(turned(ours[n], (*PITCH, a)), f) for n in ours if moves(n) for f in fixed if f.name[:-2] != 'wrist pinion'])
+    # each part turned once, so its boxes are worked out once
+    h = [turned(p, (*PITCH, a)) for p in h]
+    gear = [turned(ours[n], (*PITCH, a)) for n in ours if moves(n)]
+    found = hits([(p, f) for p in h for f in fixed] + [(p, f) for p in gear for f in fixed if f.name[:-2] != 'wrist pinion'])
     if found:  # does their own wrist touch there too
         stock = [R.Part(f'their own {i}', 'stock', s) for i, s, pitch in R.whole_arm() if pitch]
-        theirs = hits((turned(p, (*PITCH, a)), f) for p in h if p.kind == 'theirs' for f in stock)
+        theirs = hits((p, f) for p in h if p.kind == 'theirs' for f in stock)
         if sum(v for *_, v in theirs) >= sum(v for *_, v in found):
             found = [('as theirs', sum(v for *_, v in found), sum(v for *_, v in theirs))]
     return f'pitch {a} roll {roll}', found
@@ -91,7 +94,8 @@ def hand_at(job):
 def yaw_at(a):
     ours, arm = wrist_parts()
     yaw = ((R.W['yaw'][0], 0, R.W['yaw'][1]), (0, 1, 0), a)
-    return f'yaw {a}', hits((turned(p, yaw), q) for p in ours.values() for q, b in arm if b[2] > 530 and b[1] > 30)
+    turning = [turned(p, yaw) for p in ours.values()]
+    return f'yaw {a}', hits((p, q) for p in turning for q, b in arm if b[2] > 530 and b[1] > 30)
 
 
 def tooth(k, n=8):
